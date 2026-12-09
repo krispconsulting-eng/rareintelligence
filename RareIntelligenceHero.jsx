@@ -59,8 +59,8 @@ export default function RareIntelligenceHero() {
     <div
       className="flex min-h-screen flex-col antialiased"
       style={{
-        /* midnight floor + the zebra whisper pinstripe, just visible */
-        background: `repeating-linear-gradient(125deg, transparent 0 9px, rgba(194,245,238,0.06) 9px 11px), ${C.midnight}`,
+        /* midnight floor */
+        background: C.midnight,
         fontFamily: F.body,
       }}
     >
