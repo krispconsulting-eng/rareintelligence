@@ -18,8 +18,10 @@
   --seafoam:       #80EAD8;  /* labels, eyebrows, soft accent */
   --pale-mint:     #C2F5EE;  /* on-gradient text, highlights */
   --ghost:         #EEF8F7;  /* default body text on dark */
-  --warm-grey:     #8BA8A5;  /* secondary / muted text */
-  --hairline:      #1D2F4D;  /* borders on dark surfaces */
+  --cool-grey:     #8BA8A5;  /* secondary / muted text — large or bold only on cobalt/ocean */
+  --warm-grey:     var(--cool-grey); /* legacy name from the brand PDF; the colour is cool */
+  /* No hairline token: Deep Signal separates surfaces by navy tone
+     (midnight → card → lift) and shadow, never by outlines or rules. */
 
   /* ---- Brand gradient (indigo → cobalt → ocean → teal) ---- */
   --grad-strip: linear-gradient(90deg,  #2D3580 0%, #1A4FBF 38%, #0E7FA8 72%, #00C9B1 100%);
