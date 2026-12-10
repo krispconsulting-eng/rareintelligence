@@ -30,7 +30,7 @@ Tokens live in `assets/css/brand.css` (single source of truth); components in
 
 - **Colour** — Midnight Navy `#080F1E` base → Deep Indigo `#2D3580` → Cobalt `#1A4FBF`
   → Ocean `#0E7FA8` → **Vivid Teal `#00C9B1`** (the one accent). Ghost `#EEF8F7` text,
-  Warm Grey `#8BA8A5` muted. No warm hues — restraint is the brand.
+  Cool Grey `#8BA8A5` muted. No warm hues — restraint is the brand.
 - **Gradient** — indigo → cobalt → ocean → teal, used as *punctuation only* (bands,
   headers, footers), never full-page wallpaper.
 - **Type** — Bricolage Grotesque (800, wordmark/headlines), Instrument Sans (body/UI),

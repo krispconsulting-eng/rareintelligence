@@ -138,14 +138,14 @@
     .tdeck-toggle {
       flex: 0 0 auto;
       width: 52px; height: 52px; border-radius: 50%;
-      border: 1px solid var(--hairline);
+      border: 0;
       background: var(--navy-lift);
       color: var(--ghost);
       display: grid; place-items: center;
       cursor: pointer;
-      transition: border-color .25s var(--ease), transform .15s var(--ease);
+      transition: background .25s var(--ease), color .25s var(--ease), transform .15s var(--ease);
     }
-    .tdeck-toggle:hover { border-color: var(--tdeck-accent); }
+    .tdeck-toggle:hover { background: #1B3254; color: var(--tdeck-accent); }
     .tdeck-toggle:active { transform: scale(.94); }
     .tdeck-toggle svg { width: 18px; height: 18px; fill: currentColor; }
     .tdeck-toggle .icon-play { display: none; }
