@@ -142,9 +142,23 @@ Easings: standard `cubic-bezier(0.2, 0, 0, 1)`; out `cubic-bezier(0.16, 1, 0.3, 
 
 **Charts:** use Ink, Blue and Sky, with Slate for context series. Label series directly. No gridlines beyond a faint baseline. Every chart carries its source.
 
-**Illustration:** none for now.
+**Abstract imagery:** glass ribbons rendered in 3D in brand colours, used for anything conceptual and as the stand-in for photography until photos exist (Kris, 11 December 2026). Rendered in code with three.js, not by an AI image model, so they are exact brand colours and need no AI label. Files: `assets/img/abstract/`. Hero: ribbons right, calm left for type. Tiles: ribbons in the top half, clear lower half for the glass panel. No other illustration.
 
-No photographs have been commissioned or licensed. Image briefs come with the website build.
+No photographs have been commissioned or licensed yet.
+
+### Photography brief
+
+For a photographer or a stock search, not an AI image generator (no AI-generated people presented as real).
+
+Documentary photograph, natural window light, slightly cool colour grade, muted palette with no saturated colour except incidental blue. Subjects: two people in conversation across a table with papers; a panel discussion seen from the side; a person presenting to a small group; hands annotating a printed report. Australian setting. People shown as experts at work, mid-action, not posed and not looking at the camera. Shallow depth of field. Leave the lower third or one side clear for a text panel. Portrait 4:5 for cards, landscape 3:2 for features. On the website, photos are tinted towards Blue.
+
+Exclude: DNA helixes, glowing brains, circuit imagery, hospital beds, hands holding pills, lab coats posed with arms folded, anything resembling a medicine advertisement.
+
+### Chart and statistic tile spec
+
+**Chart:** series in Ink #0E1726, Blue #2A4FD6 and Sky #9DB4FF, with Slate #454B57 for context series. White background. Label each series directly at the end of its line or bar; no legend. No gridlines except a faint baseline. Axis labels Geist 14 px Slate; title Instrument Serif 38 px Ink, sentence case. Source line beneath, Geist 13 px Slate. No shadows or gradients.
+
+**Statistic tile (social), 1080 × 1080:** White background, generous padding. Top: Geist Mono 12 px uppercase label in Blue. Centre: one number in Instrument Serif at about 150 px, Blue. Beneath: a one-line serif headline at 30 px with one italic Blue word. Bottom: logo left, source right in 11 px Slate. Nothing else. Every number is real and sourced.
 
 ## 9. Applications
 
@@ -190,7 +204,7 @@ The dot field (the signal) is retired (Kris, 11 December 2026). Layouts carry th
 
 ## 11a. Website style, v2 (11 December 2026)
 
-Kris asked for a more vibrant site in the register of bcg.com. The site now uses: a full-screen Ink hero with a slow Blue and Sky colour field; a Blue focus band; rounded corners (24 px panels, 16 px chips) and pill buttons; frosted-glass panels over colour fields, standing in for brand-tinted photography until photos exist; and full-width Blue, pale-blue and Ink sections. Still no borders or rules. When photography arrives, it replaces the colour fields, tinted towards Blue.
+Kris asked for a more vibrant site in the register of bcg.com. The site now uses: a full-screen Ink hero with a slow Blue and Sky colour field; a Blue focus band; one corner radius, 16 px on panels, tiles and images, 8 px on small chips, with pill-shaped buttons and inputs; frosted-glass panels (about 70% Paper with background blur) over imagery; 3D glass-ribbon renders standing in for photography until photos exist; headlines revealed line by line, 80 ms apart; and full-width Blue, pale-blue and Ink sections. Still no borders or rules. When photography arrives, it replaces the colour fields, tinted towards Blue.
 
 ## 12. CSS tokens
 

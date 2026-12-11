@@ -9,6 +9,36 @@
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
   }
 
+  // Headlines: split into words, group by line, reveal line by line (80 ms stagger)
+  var heads = document.querySelectorAll('.rl');
+  if (!reduce && 'IntersectionObserver' in window) {
+    heads.forEach(function (h) {
+      var wrap = function (node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+          if (c.nodeType === 3) {
+            var frag = document.createDocumentFragment();
+            c.textContent.split(/(\s+)/).forEach(function (part) {
+              if (!part) return;
+              if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+              var w = document.createElement('span'); w.className = 'w'; w.textContent = part; frag.appendChild(w);
+            });
+            node.replaceChild(frag, c);
+          } else if (c.nodeType === 1) { wrap(c); }
+        });
+      };
+      wrap(h);
+      var top = null, line = -1;
+      h.querySelectorAll('.w').forEach(function (w) {
+        if (w.offsetTop !== top) { top = w.offsetTop; line++; }
+        w.style.transitionDelay = (line * 80) + 'ms';
+      });
+    });
+    var ho = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); ho.unobserve(e.target); } });
+    }, { threshold: 0.2 });
+    heads.forEach(function (h) { ho.observe(h); });
+  }
+
   // Reveal on scroll, 80 ms stagger within a group
   var items = document.querySelectorAll('.reveal');
   if (reduce || !('IntersectionObserver' in window)) {

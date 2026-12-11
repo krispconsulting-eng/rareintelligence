@@ -11,7 +11,7 @@
   --ri-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ri-dur-fast: 200ms; --ri-dur-reveal: 800ms;
   --ri-margin: 96px; --ri-header: 88px;
-  --ri-radius: 24px; --ri-radius-sm: 16px;
+  --ri-radius: 16px; --ri-radius-sm: 8px;
   --ri-glass: rgba(246,244,239,.72); --ri-pale: #E6ECFF;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -29,6 +29,7 @@ a { color: var(--ri-blue); }
 h1, h2 { font-family: var(--ri-font-serif); font-weight: 400; letter-spacing: -0.02em; margin: 0; }
 h2 { font-size: clamp(44px, 6vw, 96px); line-height: 1; }
 h1 em, h2 em { color: var(--ri-blue); }
+h1, h2 { text-wrap: balance; }
 h3 { font: 600 20px/1.3 var(--ri-font-sans); margin: 0 0 12px; }
 p { margin: 0 0 16px; }
 .lead { font-size: 21px; line-height: 1.6; color: var(--ri-slate); max-width: 680px; }
@@ -76,18 +77,12 @@ section { padding: 144px 0; }
 .hero-foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 48px; margin-top: 56px; flex-wrap: wrap; }
 .hero .lead { color: var(--ri-mist); margin: 0; max-width: 560px; }
 .hero-ctas { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
-.aurora { position: absolute; inset: 0; filter: blur(80px); opacity: .9; }
-.aurora i { position: absolute; border-radius: 50%; }
-.aurora i:nth-child(1) { width: 62vw; height: 62vw; right: -14vw; top: -22vw; background: radial-gradient(circle, var(--ri-blue) 0%, transparent 65%); animation: drift1 22s ease-in-out infinite alternate; }
-.aurora i:nth-child(2) { width: 44vw; height: 44vw; right: 14vw; top: 18vh; background: radial-gradient(circle, rgba(157,180,255,.55) 0%, transparent 65%); animation: drift2 28s ease-in-out infinite alternate; }
-.aurora i:nth-child(3) { width: 50vw; height: 50vw; left: -16vw; bottom: -30vw; background: radial-gradient(circle, var(--ri-blue-deep) 0%, transparent 65%); animation: drift3 26s ease-in-out infinite alternate; }
-@keyframes drift1 { to { transform: translate(-10vw, 8vh) scale(1.1); } }
-@keyframes drift2 { to { transform: translate(12vw, -6vh) scale(.9); } }
-@keyframes drift3 { to { transform: translate(14vw, -10vh) scale(1.15); } }
+.hero-art { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,23,38,.95) 0%, rgba(14,23,38,.8) 40%, rgba(14,23,38,.2) 72%, rgba(14,23,38,0) 85%), url(../img/abstract/ri-ribbons-hero.jpg) center right / cover no-repeat; animation: drift 30s ease-in-out infinite alternate; transform-origin: 70% 50%; }
+@keyframes drift { to { transform: scale(1.06) translateX(-1.5%); } }
 
 /* Glass and chips */
 .glass { background: var(--ri-glass); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-radius: var(--ri-radius-sm); }
-.chip { align-self: flex-end; margin-bottom: auto; background: rgba(255,255,255,.14); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-radius: var(--ri-radius-sm); padding: 18px 22px; font: 500 12px/1.4 var(--ri-font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ri-mist); text-align: center; }
+.chip { align-self: flex-end; margin-bottom: auto; background: rgba(14,23,38,.6); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-radius: var(--ri-radius-sm); padding: 18px 22px; font: 500 12px/1.4 var(--ri-font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ri-mist); text-align: center; }
 .chip strong { display: block; font: 400 44px/1 var(--ri-font-serif); letter-spacing: -0.02em; text-transform: none; color: var(--ri-white); margin-bottom: 6px; }
 
 /* Focus band */
@@ -116,13 +111,13 @@ section { padding: 144px 0; }
 .section-head .lead { margin: 0; }
 .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .tile { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; min-height: 580px; padding: 24px; border-radius: var(--ri-radius); text-decoration: none; color: var(--ri-ink); transition: transform 500ms var(--ri-ease-out); }
-.tile::before { content: ""; position: absolute; inset: -20%; transition: transform 900ms var(--ri-ease-out); }
+.tile::before { content: ""; position: absolute; inset: 0; transition: transform 900ms var(--ri-ease-out); }
 .tile:hover { transform: translateY(-8px); }
-.tile:hover::before { transform: scale(1.08) rotate(-2deg); }
+.tile:hover::before { transform: scale(1.03); }
 .tile > * { position: relative; }
-.tile-blue::before { background: radial-gradient(circle at 20% 15%, var(--ri-sky) 0%, transparent 45%), radial-gradient(circle at 85% 70%, var(--ri-blue-deep) 0%, transparent 55%), var(--ri-blue); }
-.tile-ink::before { background: radial-gradient(circle at 75% 20%, var(--ri-blue) 0%, transparent 50%), radial-gradient(circle at 15% 85%, #26324A 0%, transparent 55%), var(--ri-ink); }
-.tile-sky::before { background: radial-gradient(circle at 80% 20%, var(--ri-white) 0%, transparent 45%), radial-gradient(circle at 20% 80%, var(--ri-blue) 0%, transparent 55%), var(--ri-sky); }
+.tile-blue::before { background: url(../img/abstract/ri-ribbons-intelligence.jpg) center / cover,  radial-gradient(circle at 20% 15%, var(--ri-sky) 0%, transparent 45%), radial-gradient(circle at 85% 70%, var(--ri-blue-deep) 0%, transparent 55%), var(--ri-blue); }
+.tile-ink::before { background: url(../img/abstract/ri-ribbons-education.jpg) center / cover,  radial-gradient(circle at 75% 20%, var(--ri-blue) 0%, transparent 50%), radial-gradient(circle at 15% 85%, #26324A 0%, transparent 55%), var(--ri-ink); }
+.tile-sky::before { background: url(../img/abstract/ri-ribbons-capability.jpg) center / cover,  radial-gradient(circle at 80% 20%, var(--ri-white) 0%, transparent 45%), radial-gradient(circle at 20% 80%, var(--ri-blue) 0%, transparent 55%), var(--ri-sky); }
 .tile-num { align-self: flex-start; background: rgba(255,255,255,.18); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-radius: var(--ri-radius-sm); padding: 14px 18px; font: 400 40px/1 var(--ri-font-serif); color: var(--ri-white); }
 .tile-sky .tile-num { color: var(--ri-ink); background: rgba(255,255,255,.4); }
 .tile-body { display: block; padding: 32px 28px 28px; }
@@ -182,12 +177,14 @@ section { padding: 144px 0; }
 .foot-meta { margin-top: 48px; color: var(--ri-grey); font-size: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
 
 /* Motion */
+.rl .w { display: inline-block; opacity: .15; transform: translateY(16px); transition: opacity 700ms var(--ri-ease-out), transform 700ms var(--ri-ease-out); }
+.rl.in .w { opacity: 1; transform: none; }
 .reveal { opacity: 0; transform: translateY(32px); transition: opacity var(--ri-dur-reveal) var(--ri-ease-out), transform var(--ri-dur-reveal) var(--ri-ease-out); }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .reveal { opacity: 1; transform: none; }
+  .reveal, .rl .w { opacity: 1; transform: none; }
 }
 
 /* Policy pages */
@@ -210,6 +207,7 @@ section { padding: 144px 0; }
   :root { --ri-margin: 24px; --ri-header: 72px; }
   .home .site-header .wrap { height: 60px; width: calc(100% - 24px); padding: 0 8px 0 20px; margin-top: 12px; }
   .chip { display: none; }
+  .hero-art { background: linear-gradient(180deg, rgba(14,23,38,.55) 0%, rgba(14,23,38,.9) 45%, rgba(14,23,38,.97) 100%), url(../img/abstract/ri-ribbons-hero.jpg) 70% top / auto 60% no-repeat; }
   section { padding: 96px 0; }
   .stat-grid, .section-head, .nl-grid, .work-grid { grid-template-columns: 1fr; gap: 40px; }
   .hero-foot { margin-top: 40px; }
