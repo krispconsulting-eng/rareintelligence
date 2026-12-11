@@ -10,9 +10,13 @@ Two versions below. The **full brief** is for a designer or a design-capable AI 
 
 Redesign the Rare Intelligence logo so it reads as contemporary, confident and senior. Keep the name, the palette and the meaning. Replace the execution.
 
-Rare Intelligence teaches leaders of rare disease organisations, parent carers, consumer advocates and health not-for-profit managers to put AI to practical use. The audience has spent years being underestimated. The brand earns trust by looking like it knows what it's doing: calm, current and unambiguously serious. It does not perform empathy and it does not sell AI as magic.
+Rare Intelligence is a specialist intelligence, education and capacity-building initiative for the rare disease sector, with an Australian perspective and a global outlook. It provides intelligence briefings, publications, masterclasses, training and commissioned education across research, genomics and advanced therapies, clinical evidence, regulatory policy and HTA, patient engagement, and responsible AI.
 
-Tagline: *Rare by nature. Intelligent by design.*
+Its clients span patient organisations, biotechnology and pharmaceutical companies, research institutions, healthcare, government and the not-for-profit sector. The logo has to hold its own on a regulator's agenda, a pharmaceutical company's training portal and a patient organisation's newsletter, so it must read as independent and senior first. It does not perform empathy and it does not sell AI as magic.
+
+- **Brand statement:** Knowledge. Insight. Capability.
+- **Tagline:** Rare disease intelligence, education, AI innovation and sector capacity building.
+- **Endorsement:** An initiative of Kris Pierce Consulting.
 
 ### What exists now, and why it's dated
 
@@ -37,7 +41,7 @@ Problems to solve:
 - **Survives at 16px.** It must still be recognisable as a browser tab icon.
 - **Calm, not clever.** One idea, executed precisely. Not a visual pun stacked on a visual pun.
 
-Reference territory for tone (not to copy): Stripe, Linear, Wellcome Trust, Monzo, the UK Government Digital Service. These are senior, quiet and precise.
+Reference territory for tone (not to copy): Wellcome Trust, the Economist Intelligence Unit, Stripe, Linear, the UK Government Digital Service. These are senior, independent, quiet and precise.
 
 ### The idea to carry
 
@@ -68,7 +72,7 @@ Push for a clearly different answer in each route. Don't submit three variations
 | Vivid Teal | `#00C9B1` | The single accent: one element of the mark, at most |
 | Deep Indigo to Vivid Teal | `#2D3580` → `#1A4FBF` → `#0E7FA8` → `#00C9B1` | Optional, for large hero placements only, never the only version |
 
-**Typography.** The wordmark may start from Bricolage Grotesque (the brand's display face) but should be redrawn or adjusted, not typed. Consider sentence case ("Rare Intelligence") rather than all capitals: it reads calmer and more current. Tagline lockups use DM Mono.
+**Typography.** The wordmark may start from Bricolage Grotesque (the brand's display face) but should be redrawn or adjusted, not typed. Consider sentence case ("Rare Intelligence") rather than all capitals: it reads calmer and more current. The brand statement lockup uses DM Mono; the endorsement line uses Instrument Sans.
 
 **One mark across every variant.** The symbol stays identical across every colourway. Only the wordmark colour and the background change. Do not produce a different-coloured badge for each background.
 
@@ -83,7 +87,9 @@ Match the existing file structure in `assets/logo/` so files can be swapped in d
 | Horizontal (primary) | on navy, on white, on gradient, one-colour |
 | Stacked | on navy, on white |
 | Inline / wordmark only | on navy, on white |
-| Tagline lockup ("AI for Rare Disease Leaders") | on navy, on white |
+| Brand statement lockup ("Knowledge. Insight. Capability.") | on navy, on white |
+| Endorsed lockup ("An initiative of Kris Pierce Consulting") | on navy, on white |
+| LinkedIn page logo | 400 × 400, symbol on navy |
 | Symbol only | full colour, one-colour, reversed |
 | Favicons | SVG, ICO, PNG at 16, 32, 48, 180, 192 and 512, plus a 512 maskable PNG with the symbol at about 80% of the canvas for Android |
 
@@ -107,7 +113,7 @@ Also supply a one-page construction sheet showing the grid, clear space, minimum
 1. Recognisable as a 16px browser tab icon.
 2. Works in one flat colour, on dark and on light.
 3. Someone in the rare disease community sees the zebra; someone outside sees a strong, clean shape.
-4. Sits comfortably next to NHMRC, a university crest or a pharmaceutical logo on a conference slide without looking like a start-up.
+4. Sits comfortably next to NHMRC, a university crest, a regulator or a pharmaceutical logo on a conference slide without looking like a start-up, and reads as independent of all of them.
 5. Could be drawn from memory.
 
 ---
@@ -116,6 +122,6 @@ Also supply a one-page construction sheet showing the grid, clear space, minimum
 
 Use for exploring directions only. Rebuild any chosen direction as clean vector artwork.
 
-> Minimal contemporary logo for "Rare Intelligence", an AI education brand for rare disease leaders. A flat geometric symbol built from two or three solid diagonal bars at a 35 degree angle, an abstract reference to zebra stripes, paired with a refined sans-serif wordmark in sentence case. Single flat colour, vivid teal #00C9B1 symbol and off-white #EEF8F7 wordmark on midnight navy #080F1E. Precise, calm, senior, Swiss-influenced, generous spacing. Vector logo on a plain background, centred, no mockup. No gradient, no outline ring, no texture, no shadow, no 3D, no literal animal, no brain, no circuitry, no sparkles, no ribbon.
+> Minimal contemporary logo for "Rare Intelligence", a specialist intelligence and education organisation for the rare disease sector. A flat geometric symbol built from two or three solid diagonal bars at a 35 degree angle, an abstract reference to zebra stripes, paired with a refined sans-serif wordmark in sentence case. Single flat colour, vivid teal #00C9B1 symbol and off-white #EEF8F7 wordmark on midnight navy #080F1E. Precise, calm, senior, Swiss-influenced, generous spacing. Vector logo on a plain background, centred, no mockup. No gradient, no outline ring, no texture, no shadow, no 3D, no literal animal, no brain, no circuitry, no sparkles, no ribbon.
 
 Variants to run: swap "two or three solid diagonal bars" for "a letter R with a single diagonal cut at 35 degrees" (Route 2), or "a custom wordmark only, with one letter cut by a diagonal stripe" (Route 3).
