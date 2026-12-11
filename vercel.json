@@ -4,20 +4,126 @@
     {
       "source": "/(.*)\\.(css|js)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     },
     {
       "source": "/(.*)\\.(png|jpg|jpeg|webp|svg|ico)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     },
     {
       "source": "/(.*)\\.html",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/brand",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/brand.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/impact",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/impact.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/logo-options",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/logo-options.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/membership",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/membership.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resources.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/work-with-me",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/work-with-me.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/logo/:path*",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }

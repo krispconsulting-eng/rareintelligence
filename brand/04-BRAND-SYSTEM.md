@@ -6,7 +6,7 @@
 - Type option 2: Instrument Serif with Geist.
 - White-led balance, in line with the McKinsey and BCG reference.
 
-**Logo:** Route B, an italic Blue "Rare" and a roman Ink "Intelligence". See section 10. The dot field from Route D is kept as a supporting graphic, the signal (section 11), and is never part of the logo.
+**Logo:** Route B, an italic Blue "Rare" and a roman Ink "Intelligence". See section 10. The dot field from Route D was tried as a supporting graphic and retired (section 11).
 
 **Visual reference:** `brand/system/brand-system.html` and its nine `brand-system-*.png` pages
 **Voice:** `brand/03-BRAND-VOICE.md`
@@ -156,7 +156,7 @@ No photographs have been commissioned or licensed. Image briefs come with the we
 | Reports and briefings | A4 | White cover with statistic; Ink back cover; serif headings, Geist body |
 | Email signature | HTML | Name in Geist 600, role in Slate, logo image, no lines |
 
-LinkedIn and social avatar: `ri-icon-blue.svg`, chosen by Kris for presence in a feed (11 December 2026). LinkedIn cover: Paper, primary logo left, signal right. Favicon: `ri-favicon.svg`.
+LinkedIn and social avatar: `ri-icon-blue.svg`, chosen by Kris for presence in a feed (11 December 2026). LinkedIn cover: Paper, primary logo left, headline right. Favicon: `ri-favicon.svg`.
 
 ## 10. Logo
 
@@ -180,15 +180,13 @@ Transparent PNGs of every file are in `brand/logo/png/`. The full sheet is `bran
 
 **Colour pairs:** Blue and Ink on White, Paper or Stone. Sky and Paper on Ink or Ink 2. Single colour Ink, or single colour White on Ink or Blue. Nothing else.
 
-**Never:** swap the colours between the words; set both words in italic; recolour outside the pairs above; stretch, rotate, outline or add effects; place it on photographs without a solid panel; put the signal next to it as if it were a symbol.
+**Never:** swap the colours between the words; set both words in italic; recolour outside the pairs above; stretch, rotate, outline or add effects; place it on photographs without a solid panel.
 
-**The icon's point:** the icon is the italic R followed by one Sky point, a full stop that doubles as the signal in miniature. This is the only place the point joins a logo element. The wordmark never carries it.
+**The icon's point:** the icon is the italic R followed by one Sky point, a full stop. This is the only place a point joins a logo element. The wordmark never carries it.
 
-## 11. The signal
+## 11. Supporting graphics
 
-A field of quiet dots with one in Blue (Sky on Ink). Rare is the one that differs; intelligence is noticing it. This came from logo Route D, which failed as a logo at small sizes but works well large.
-
-Use it on LinkedIn covers, slide section dividers, report covers and event banners, at 200 px tall or more, usually bleeding off one edge. Dots are `#DAD6CC` on light and `#26324A` on Ink. Exactly one accent dot. Never behind text, never animated as a field (the accent dot may fade in once), never in the wordmark. The single Sky point in the icon is the one sanctioned use of the dot inside the identity. Files: `brand/logo/ri-signal-pattern-light.svg`, `ri-signal-pattern-dark.svg`.
+The dot field (the signal) is retired (Kris, 11 December 2026). Layouts carry the brand through type, colour and space alone. The Sky point on the icon stays. Any future supporting graphic is an open decision (section 13).
 
 ## 12. CSS tokens
 
@@ -220,5 +218,6 @@ Use it on LinkedIn covers, slide section dividers, report covers and event banne
 
 1. **Trademark search:** not done yet, by your decision. It's a risk: complete a search on "Rare Intelligence" (IP Australia, class 41 education and class 35/42 as relevant) before the logo is used publicly or printed.
 2. **Photography:** commissioned, or licensed documentary stock.
+3. **Zebra:** Kris likes it (11 December 2026), reopening the earlier "no zebra" call. Recommendation: social and awareness-day content only, never in the logo or on the website. Awaiting Kris's decision on where it goes.
 
-Settled: no zebra, anywhere; logo v1 approved (Kris, 11 December 2026).
+Settled: logo v1 approved; dot field retired (Kris, 11 December 2026).
