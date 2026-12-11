@@ -1,0 +1,14 @@
+/* Rare Intelligence design tokens. Source of truth: brand/04-BRAND-SYSTEM.md, section 12. */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap');
+:root {
+  --ri-white: #FFFFFF;  --ri-paper: #F6F4EF;  --ri-stone: #ECE8DF;
+  --ri-ink: #0E1726;    --ri-ink-2: #1A2538;
+  --ri-blue: #2A4FD6;   --ri-blue-deep: #1E3BA8; --ri-sky: #9DB4FF; --ri-pale: #E6ECFF;
+  --ri-slate: #454B57;  --ri-mist: #C9CDD6;    --ri-grey: #8A90A0;
+  --ri-font-serif: 'Instrument Serif', Georgia, serif;
+  --ri-font-sans: 'Geist', Arial, system-ui, sans-serif;
+  --ri-font-mono: 'Geist Mono', Consolas, ui-monospace, monospace;
+  --ri-radius: 16px; --ri-radius-sm: 8px;
+  --ri-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ri-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
