@@ -142,9 +142,23 @@ Easings: standard `cubic-bezier(0.2, 0, 0, 1)`; out `cubic-bezier(0.16, 1, 0.3, 
 
 **Charts:** use Ink, Blue and Sky, with Slate for context series. Label series directly. No gridlines beyond a faint baseline. Every chart carries its source.
 
-**Illustration:** none for now.
+**Abstract imagery:** none. 3D glass-ribbon renders were tried and retired the same day (Kris, 11 December 2026): one motif repeated read as wallpaper and as generic AI and tech styling. Until photography exists, type is the image: oversized italic serif words in brand colour on solid panels.
 
-No photographs have been commissioned or licensed. Image briefs come with the website build.
+No photographs have been commissioned or licensed yet.
+
+### Photography brief
+
+For a photographer or a stock search, not an AI image generator (no AI-generated people presented as real).
+
+Documentary photograph, natural window light, slightly cool colour grade, muted palette with no saturated colour except incidental blue. Subjects: two people in conversation across a table with papers; a panel discussion seen from the side; a person presenting to a small group; hands annotating a printed report. Australian setting. People shown as experts at work, mid-action, not posed and not looking at the camera. Shallow depth of field. Leave the lower third or one side clear for a text panel. Portrait 4:5 for cards, landscape 3:2 for features. On the website, photos are tinted towards Blue.
+
+Exclude: DNA helixes, glowing brains, circuit imagery, hospital beds, hands holding pills, lab coats posed with arms folded, anything resembling a medicine advertisement.
+
+### Chart and statistic tile spec
+
+**Chart:** series in Ink #0E1726, Blue #2A4FD6 and Sky #9DB4FF, with Slate #454B57 for context series. White background. Label each series directly at the end of its line or bar; no legend. No gridlines except a faint baseline. Axis labels Geist 14 px Slate; title Instrument Serif 38 px Ink, sentence case. Source line beneath, Geist 13 px Slate. No shadows or gradients.
+
+**Statistic tile (social), 1080 × 1080:** White background, generous padding. Top: Geist Mono 12 px uppercase label in Blue. Centre: one number in Instrument Serif at about 150 px, Blue. Beneath: a one-line serif headline at 30 px with one italic Blue word. Bottom: logo left, source right in 11 px Slate. Nothing else. Every number is real and sourced.
 
 ## 9. Applications
 
@@ -187,6 +201,10 @@ Transparent PNGs of every file are in `brand/logo/png/`. The full sheet is `bran
 ## 11. Supporting graphics
 
 The dot field (the signal) is retired (Kris, 11 December 2026). Layouts carry the brand through type, colour and space alone. The Sky point on the icon stays. Any future supporting graphic is an open decision (section 13).
+
+## 11a. Website style, v2 (11 December 2026)
+
+Kris asked for a more vibrant site in the register of bcg.com. The site now uses: a full-screen Ink hero with a slow Blue and Sky colour field; a Blue band of rolling italic words under the hero; a row of three figure tiles with proportion bars (every figure sourced); a centre-focus carousel of the six areas RI follows (auto-advances every 5 seconds, with pause, previous and next buttons, and stopped for reduced-motion visitors); one corner radius, 16 px on panels, tiles and images, 8 px on small chips, with pill-shaped buttons and inputs; frosted-glass panels (about 70% Paper with background blur) over imagery; oversized italic serif words on solid colour panels standing in for photography until photos exist; headlines revealed line by line, 80 ms apart; and full-width Blue, pale-blue and Ink sections. Still no borders or rules. When photography arrives, it replaces the colour fields, tinted towards Blue.
 
 ## 12. CSS tokens
 

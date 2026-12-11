@@ -81,3 +81,21 @@ A single page is the right call for now. It loads fast, has nothing half-finishe
 4. **Photo of you:** include one in "Who we are", or keep it text only for now?
 5. **Independence policy:** shall I draft it for you to edit? It should be live when the site is.
 6. **Domain and ABN:** which domain, and the KPC ABN for the footer.
+
+## Part 3: Website backlog
+
+Things to add when the content exists. Each one waits for a trigger; none should go live with empty or invented content. Check this list whenever new content is published.
+
+| Add | Trigger | Notes |
+| --- | --- | --- |
+| **Photography** in the hero, founder panel and programme tiles (currently colour and type) | First commissioned or licensed photos | Use the photography brief in the brand system (section 8). Tint towards Blue. Photo of Kris first. |
+| **Photos on the "What we follow" carousel** | Licensed or commissioned photos, one per area | Set each card's `data-photo` in index.html; the big word then hides behind the photo's glass panel. |
+| **Latest briefings row**: three cards, centre card larger, previous and next buttons | First monthly briefing published | Each card: image, glass panel with label, date and serif title. If it ever auto-plays, add a pause button (WCAG 2.2.2). |
+| **Work and impact row**: the active card widens to show a summary and button | First client work that can be named | Only with the client's permission. |
+| **Figure badges** on case-study cards (for example "3 programmes delivered") | Real, sourced results | Never estimated or rounded up. |
+| **Independence page** linked from the footer and Work with us | Kris supplies the policy | Replaces the "Policy to come" placeholder. |
+| **ABN** in the footer | Kris supplies it | Replaces the placeholder. |
+| **Newsletter provider** connected to the form | Kris chooses the tool | Set `data-endpoint` and name the provider on the privacy page. |
+| **Zebra** in social and awareness-day content | Kris's decision | Recommendation: never in the logo or on the website. |
+
+Deliberately not adopted from bcg.com: bouncy button easing, a split two-capsule header.

@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://rareintelligence.vercel.app/">
   <link rel="canonical" href="https://rareintelligence.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#FFFFFF">
+  <meta name="theme-color" content="#0E1726">
   <link rel="icon" type="image/svg+xml" href="assets/img/ri-favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/ri-icon-32.png">
   <link rel="apple-touch-icon" href="assets/img/ri-icon-180.png">
@@ -22,12 +22,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/ri.css">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header">
+<header class="site-header over-dark" id="site-header">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Rare Intelligence, back to top"><img src="assets/img/ri-logo-small.svg" alt="Rare Intelligence" width="200" height="26"></a>
+    <a class="logo" href="#top" aria-label="Rare Intelligence, back to top">
+      <img class="logo-dark" src="assets/img/ri-logo-small.svg" alt="Rare Intelligence" width="200" height="26">
+      <img class="logo-light" src="assets/img/ri-logo-small-reversed.svg" alt="" width="200" height="26">
+    </a>
     <nav class="nav" aria-label="Main">
       <a href="#who">Who we are</a>
       <a href="#objectives">Objectives</a>
@@ -40,55 +43,132 @@
 
 <main id="main">
 
-  <!-- 1. Who we are -->
-  <section class="hero" id="who" aria-labelledby="who-h">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-h">
     <span id="top"></span>
-    <div class="wrap">
-      <p class="label">Who we are</p>
-      <div class="hero-grid">
-        <div>
-          <h1 id="who-h" class="reveal">The rare disease sector, <em>understood.</em></h1>
-          <p class="lead reveal">Rare Intelligence is an independent intelligence and education initiative for the whole rare disease sector. We connect science, policy, community and new technology in one view, and help organisations build the capability to act on it.</p>
-        </div>
-        <div class="reveal" aria-label="More than 300 million people live with a rare disease">
-          <div class="stat-num" aria-hidden="true"><span data-count="300">300</span>M</div>
-          <p class="stat-cap">More than 300 million people live with a rare disease</p>
-          <p class="stat-src">Nguengang Wakap et al., European Journal of Human Genetics, 2020</p>
-        </div>
-      </div>
-
-      <div class="founder">
-        <div><h2 class="reveal">Led from <em>inside the system.</em></h2></div>
-        <div class="reveal">
-          <p class="lead">Rare Intelligence is led by Kris Pierce. Kris brings senior national advisory experience across health technology assessment and genomics, and more than twenty years of lived experience as a carer in the rare disease community.</p>
-          <p class="muted">That combination is the point: the evidence, the assessment process and the reality of living with a rare disease, understood together. Rare Intelligence is an initiative of Kris Pierce Consulting.</p>
-          <p><span class="tbc">Photo of Kris to come</span></p>
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap hero-inner">
+      <div class="chip reveal" aria-hidden="true"><strong>300M+</strong>people living with<br>a rare disease</div>
+      <p class="label reveal">Rare Intelligence</p>
+      <h1 id="hero-h" class="rl">The rare disease sector, <em>understood.</em></h1>
+      <div class="hero-foot">
+        <p class="lead reveal">Independent intelligence and education for the whole rare disease sector. Science, policy, community and new technology in one view.</p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-sky" href="#work">Work with us</a>
+          <a class="link-arrow" href="#newsletter">Get the monthly briefing <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 2. Objectives -->
-  <section class="paper" id="objectives" aria-labelledby="obj-h">
+  <!-- Focus band -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Science</span><span>Policy</span><span>Access</span><span>Community</span><span>Genomics</span><span>Responsible AI</span>
+      <span>Science</span><span>Policy</span><span>Access</span><span>Community</span><span>Genomics</span><span>Responsible AI</span>
+    </div>
+  </div>
+
+  <!-- Who we are -->
+  <section class="paper" id="who" aria-labelledby="who-h">
+    <div class="wrap">
+      <p class="label">Who we are</p>
+      <div class="stat-grid">
+        <div class="reveal" aria-label="More than 300 million people live with a rare disease">
+          <div class="stat-num" aria-hidden="true"><span data-count="300">300</span>M</div>
+          <p class="stat-cap">People living with a rare disease worldwide</p>
+          <p class="stat-src">Nguengang Wakap et al., European Journal of Human Genetics, 2020</p>
+        </div>
+        <div>
+          <h2 id="who-h" class="rl">One sector. <em>Seen whole.</em></h2>
+          <p class="lead reveal">Rare Intelligence is an independent intelligence and education initiative for the whole rare disease sector. We connect science, policy, community and new technology in one view, and help organisations build the capability to act on it.</p>
+        </div>
+      </div>
+
+      <!-- Figures: proportion graphics. Every number carries its source. -->
+      <ul class="figs" aria-label="Rare disease in figures">
+        <li class="fig reveal">
+          <p class="fig-num">72%</p>
+          <div class="fig-bar" role="img" aria-label="72 in every 100"><span style="--v:72%"></span></div>
+          <p class="fig-cap">of rare diseases are genetic</p>
+          <p class="fig-src">Nguengang Wakap et al., EJHG 2020</p>
+        </li>
+        <li class="fig reveal">
+          <p class="fig-num">70%</p>
+          <div class="fig-bar" role="img" aria-label="70 in every 100"><span style="--v:70%"></span></div>
+          <p class="fig-cap">begin in childhood</p>
+          <p class="fig-src">Nguengang Wakap et al., EJHG 2020</p>
+        </li>
+        <li class="fig fig-ink reveal">
+          <p class="fig-num">1 in 12</p>
+          <div class="fig-seg" role="img" aria-label="One person in twelve"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="fig-cap">Australians live with a rare disease, around two million people</p>
+          <p class="fig-src">National Strategic Action Plan for Rare Diseases, 2020</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- What we follow: centre-focus carousel -->
+  <section class="follow" aria-labelledby="follow-h">
+    <div class="wrap">
+      <p class="label center">What we follow</p>
+      <h2 id="follow-h" class="rl center">Six areas, <em>one view.</em></h2>
+    </div>
+    <div class="carousel" id="carousel" aria-roledescription="carousel" aria-label="Areas we follow">
+      <ul class="car-track" id="car-track">
+        <li class="car-card car-blue" data-photo="">
+          <span class="car-word" aria-hidden="true">Science</span>
+          <span class="car-panel"><span class="car-label">Science</span><span class="car-text">Research, trials and the evidence behind new treatments.</span></span>
+        </li>
+        <li class="car-card car-ink" data-photo="">
+          <span class="car-word" aria-hidden="true">Policy</span>
+          <span class="car-panel"><span class="car-label">Policy</span><span class="car-text">Health technology assessment, regulation and government strategy.</span></span>
+        </li>
+        <li class="car-card car-sky" data-photo="">
+          <span class="car-word" aria-hidden="true">Access</span>
+          <span class="car-panel"><span class="car-label">Access</span><span class="car-text">How treatments reach people: funding, pricing and timing.</span></span>
+        </li>
+        <li class="car-card car-paper" data-photo="">
+          <span class="car-word" aria-hidden="true">Community</span>
+          <span class="car-panel"><span class="car-label">Community</span><span class="car-text">Patient organisations, carers and lived experience.</span></span>
+        </li>
+        <li class="car-card car-blue" data-photo="">
+          <span class="car-word" aria-hidden="true">Genomics</span>
+          <span class="car-panel"><span class="car-label">Genomics</span><span class="car-text">Diagnosis, newborn screening and genomic medicine.</span></span>
+        </li>
+        <li class="car-card car-ink" data-photo="">
+          <span class="car-word" aria-hidden="true">Responsible AI</span>
+          <span class="car-panel"><span class="car-label">Responsible AI</span><span class="car-text">Using AI well in research, care and organisations.</span></span>
+        </li>
+      </ul>
+    </div>
+    <div class="wrap car-controls">
+      <button class="car-btn" id="car-pause" type="button" aria-label="Pause carousel" aria-pressed="false"><span aria-hidden="true">&#10074;&#10074;</span></button>
+      <button class="car-btn" id="car-prev" type="button" aria-label="Previous area"><span aria-hidden="true">&larr;</span></button>
+      <button class="car-btn" id="car-next" type="button" aria-label="Next area"><span aria-hidden="true">&rarr;</span></button>
+      <p class="sr" id="car-live" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- Objectives -->
+  <section class="white" id="objectives" aria-labelledby="obj-h">
     <div class="wrap">
       <p class="label">Objectives</p>
-      <div class="section-head">
-        <h2 id="obj-h" class="reveal">Knowledge. Insight. <em>Capability.</em></h2>
-        <p class="lead reveal">Three objectives, one for each part of what we do.</p>
-      </div>
-      <div class="cols">
-        <article class="card reveal">
-          <div class="kicker">Knowledge</div>
+      <h2 id="obj-h" class="sr">Our objectives</h2>
+      <div class="obj-grid">
+        <article class="obj reveal">
+          <div class="obj-word">Knowledge.</div>
           <h3>Independent intelligence</h3>
           <p>Give the sector accurate, current and sourced analysis of rare disease science, policy and access, free of any sponsor's agenda.</p>
         </article>
-        <article class="card reveal">
-          <div class="kicker">Insight</div>
+        <article class="obj reveal">
+          <div class="obj-word">Insight.</div>
           <h3>Whole-system understanding</h3>
           <p>Connect what researchers, regulators, clinicians and communities mean for each other, so decisions are made with the whole system in view.</p>
         </article>
-        <article class="card reveal">
-          <div class="kicker">Capability</div>
+        <article class="obj reveal">
+          <div class="obj-word"><em>Capability.</em></div>
           <h3>Practical learning</h3>
           <p>Build skills people use the next day, including the confident and responsible use of AI, so organisations can act on what they know.</p>
         </article>
@@ -96,79 +176,90 @@
     </div>
   </section>
 
-  <!-- 3. Programmes -->
-  <section class="white" id="programmes" aria-labelledby="prog-h">
+  <!-- Programmes -->
+  <section class="white programmes" id="programmes" aria-labelledby="prog-h">
     <div class="wrap">
-      <p class="label">Programmes</p>
       <div class="section-head">
-        <h2 id="prog-h" class="reveal">Three ways to <em>work with us.</em></h2>
+        <div>
+          <p class="label">Programmes</p>
+          <h2 id="prog-h" class="rl">Three ways to <em>work with us.</em></h2>
+        </div>
         <p class="lead reveal">Dates and details are being set now. Register your interest and you'll hear first.</p>
       </div>
-      <div class="cols">
-        <article class="card reveal">
-          <div class="num">01</div>
-          <h3>Intelligence</h3>
-          <p>Briefings and publications on rare disease science, policy and access: what changed, and what it means for you.</p>
-          <a class="more" href="mailto:info@krispierce.com.au?subject=Rare%20Intelligence%3A%20interest%20in%20Intelligence">Register your interest</a>
-        </article>
-        <article class="card reveal">
-          <div class="num">02</div>
-          <h3>Education</h3>
-          <p>Masterclasses, tailored training and workshops for teams and individuals working across the sector.</p>
-          <a class="more" href="mailto:info@krispierce.com.au?subject=Rare%20Intelligence%3A%20interest%20in%20Education">Register your interest</a>
-        </article>
-        <article class="card reveal">
-          <div class="num">03</div>
-          <h3>Capability</h3>
-          <p>Commissioned programmes that build lasting capability inside an organisation, including the responsible use of AI.</p>
-          <a class="more" href="mailto:info@krispierce.com.au?subject=Rare%20Intelligence%3A%20interest%20in%20Capability">Register your interest</a>
-        </article>
+      <div class="tiles">
+        <a class="tile tile-blue reveal" href="mailto:info@krispierce.com.au?subject=Rare%20Intelligence%3A%20interest%20in%20Intelligence">
+          <span class="tile-num">01</span>
+          <span class="tile-word" aria-hidden="true">Know.</span>
+          <span class="tile-body"><span class="tile-title">Intelligence</span>
+          <span class="tile-text">Briefings and publications on rare disease science, policy and access: what changed, and what it means for you.</span>
+          <span class="tile-cta pill">Register your interest <span aria-hidden="true">&rarr;</span></span></span>
+        </a>
+        <a class="tile tile-ink reveal" href="mailto:info@krispierce.com.au?subject=Rare%20Intelligence%3A%20interest%20in%20Education">
+          <span class="tile-num">02</span>
+          <span class="tile-word" aria-hidden="true">Learn.</span>
+          <span class="tile-body"><span class="tile-title">Education</span>
+          <span class="tile-text">Masterclasses, tailored training and workshops for teams and individuals working across the sector.</span>
+          <span class="tile-cta pill">Register your interest <span aria-hidden="true">&rarr;</span></span></span>
+        </a>
+        <a class="tile tile-sky reveal" href="mailto:info@krispierce.com.au?subject=Rare%20Intelligence%3A%20interest%20in%20Capability">
+          <span class="tile-num">03</span>
+          <span class="tile-word" aria-hidden="true">Act.</span>
+          <span class="tile-body"><span class="tile-title">Capability</span>
+          <span class="tile-text">Commissioned programmes that build lasting capability inside an organisation, including the responsible use of AI.</span>
+          <span class="tile-cta pill">Register your interest <span aria-hidden="true">&rarr;</span></span></span>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- 4. Newsletter -->
-  <section class="paper newsletter" id="newsletter" aria-labelledby="nl-h">
-    <div class="wrap">
-      <div class="nl-grid">
-        <div>
-          <p class="label">Newsletter</p>
-          <h2 id="nl-h" class="reveal">The monthly <em>briefing.</em></h2>
-          <p class="lead reveal" style="margin-top:24px">One email a month: what changed in rare disease science, policy and access, and why it matters.</p>
-        </div>
-        <div class="reveal">
-          <form class="nl-form" id="nl-form" data-endpoint="" novalidate>
-            <label class="sr" for="nl-email">Email address</label>
-            <input id="nl-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
-            <button class="btn" type="submit">Subscribe</button>
-          </form>
-          <p class="nl-status" id="nl-status" role="status" aria-live="polite"></p>
-          <p class="nl-note">By subscribing you agree to receive the monthly briefing from Rare Intelligence. Unsubscribe at any time. See our <a href="privacy.html">privacy policy</a>.</p>
-        </div>
+  <!-- Founder -->
+  <section class="founder" aria-labelledby="founder-h">
+    <div class="founder-photo reveal"><span class="tbc">Photo of Kris to come</span></div>
+    <div class="founder-copy">
+      <p class="label">Leadership</p>
+      <h2 id="founder-h" class="rl">Led from <em>inside the system.</em></h2>
+      <p class="lead reveal">Rare Intelligence is led by Kris Pierce. Kris brings senior national advisory experience across health technology assessment and genomics, and more than twenty years of lived experience as a carer in the rare disease community.</p>
+      <p class="muted reveal">That combination is the point: the evidence, the assessment process and the reality of living with a rare disease, understood together. Rare Intelligence is an initiative of Kris Pierce Consulting.</p>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter" id="newsletter" aria-labelledby="nl-h">
+    <div class="wrap nl-grid">
+      <div>
+        <p class="label">Newsletter</p>
+        <h2 id="nl-h" class="rl">The monthly <em>briefing.</em></h2>
+        <p class="lead reveal">One email a month: what changed in rare disease science, policy and access, and why it matters.</p>
+      </div>
+      <div class="reveal">
+        <form class="nl-form" id="nl-form" data-endpoint="" novalidate>
+          <label class="sr" for="nl-email">Email address</label>
+          <input id="nl-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+          <button class="btn btn-ink" type="submit">Subscribe</button>
+        </form>
+        <p class="nl-status" id="nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-note">By subscribing you agree to receive the monthly briefing from Rare Intelligence. Unsubscribe at any time. See our <a href="privacy.html">privacy policy</a>.</p>
       </div>
     </div>
   </section>
 
-  <!-- 5. Work with us -->
-  <section id="work" aria-labelledby="work-h">
+  <!-- Work with us -->
+  <section class="work" id="work" aria-labelledby="work-h">
     <div class="wrap">
       <p class="label">Work with us</p>
+      <h2 id="work-h" class="rl">Tell us what you need to <em>understand.</em></h2>
       <div class="work-grid">
-        <div>
-          <h2 id="work-h" class="reveal">Tell us what you need to <em>understand.</em></h2>
-          <p class="lead reveal" style="margin-top:28px">We work with organisations across the rare disease sector. Tell us what you need to understand or build, and we'll talk it through with you.</p>
-          <ul class="who-list reveal">
-            <li>Patient organisations<span>Evidence, assessment and capability</span></li>
-            <li>Biotech and pharma<span>Community and HTA understanding</span></li>
-            <li>Government<span>Independent sector intelligence</span></li>
-            <li>Research and clinical teams<span>Consumer involvement and translation</span></li>
-          </ul>
-        </div>
-        <div class="contact-block reveal">
-          <p class="label" style="margin-bottom:8px">Email</p>
+        <ul class="who-list">
+          <li class="reveal">Patient organisations<span>Evidence, assessment and capability</span></li>
+          <li class="reveal">Biotech and pharma<span>Community and HTA understanding</span></li>
+          <li class="reveal">Government<span>Independent sector intelligence</span></li>
+          <li class="reveal">Research and clinical teams<span>Consumer involvement and translation</span></li>
+        </ul>
+        <div class="contact reveal">
+          <p>We work with organisations across the rare disease sector. Tell us what you need to understand or build, and we'll talk it through with you.</p>
           <a class="email" href="mailto:info@krispierce.com.au?subject=Working%20with%20Rare%20Intelligence">info@krispierce.com.au</a>
-          <a class="btn" href="mailto:info@krispierce.com.au?subject=Working%20with%20Rare%20Intelligence">Start a conversation</a>
-          <p class="muted" style="margin-top:24px;font-size:15px">Independence matters to us. Our independence policy sets out how we work with industry. <span class="tbc">Policy to come</span></p>
+          <a class="btn btn-sky" href="mailto:info@krispierce.com.au?subject=Working%20with%20Rare%20Intelligence">Start a conversation</a>
+          <p class="indep">Independence matters to us. Our independence policy sets out how we work with industry. <span class="tbc">Policy to come</span></p>
         </div>
       </div>
     </div>

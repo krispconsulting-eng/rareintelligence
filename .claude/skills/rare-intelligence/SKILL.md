@@ -1,0 +1,192 @@
+---
+name: rare-intelligence
+description: Brand voice and visual system for Rare Intelligence, the rare disease intelligence and education initiative of Kris Pierce Consulting. Use for ANY Rare Intelligence asset - website copy or pages, LinkedIn posts and images, intelligence briefings, reports, slide decks, masterclass and training material, proposals, emails, newsletters, social graphics, statistic tiles and charts. Triggers on "Rare Intelligence", "RI brand", "rareintelligence", "briefing", "Knowledge. Insight. Capability." Do NOT use for Kris Pierce Consulting, krispierce.com.au or SCN2A Australia content, which have their own voices.
+---
+
+# Rare Intelligence brand
+
+Rare Intelligence is an independent intelligence and education initiative for the whole rare disease sector. This skill makes anything produced for it sound and look like one organisation.
+
+**Scope.** Rare Intelligence only. Never borrow the Kris Pierce Consulting or SCN2A Australia voice, colours or logos. The only link to the parent is the endorsement line, "An initiative of Kris Pierce Consulting", used in footers, About sections and formal documents, never in headlines.
+
+**If the context is unclear, ask which brand the work is for before writing.**
+
+## How to use this skill
+
+1. Writing anything: follow "Voice" below. For audience and channel tone tables, the full avoid list, compliance rules and before/after examples, read `references/voice.md`.
+2. Designing anything: follow "Visual system" below. For the type scale, contrast table, logo file guide, photography brief and chart spec, read `references/visual-system.md`.
+3. Use the real logo files in `assets/logo/`. Never retype or redraw the logo.
+4. For HTML or CSS output, start from `assets/ri-tokens.css`.
+5. Run the pre-publish checklist at the end before handing anything over.
+
+## Voice
+
+**In one line:** the calm, independent specialist who understands the whole rare disease system and tells you plainly what it means for you.
+
+Authoritative, independent, clear, specific, calm, grounded, practical, forward-looking. Never academic, salesy, alarmist, sentimental or excited about AI.
+
+**Brand statement:** Knowledge. Insight. Capability. Always three words, three full stops, title case.
+- Knowledge: independent intelligence
+- Insight: whole-system understanding
+- Capability: practical learning
+
+**Speak as "we".** Kris appears as named proof on About and founder material, not in product copy.
+
+### Hard rules
+
+- UK and Australian English: organisation, analyse, centre, programme.
+- **Never use em dashes.** Use a colon, semicolon, comma or a new sentence.
+- Sentence case for headings. The brand statement is the one exception.
+- Never abbreviate the name to "RI" in public copy.
+- Prose over bullets unless the content is a list. No emoji in formal material. Bold sparingly.
+- **Every number has a source, shown next to it.** If there is no source, leave a visible placeholder such as "[figure and source to come]". Never invent a statistic, claim, client or testimonial.
+- Define terms on first use: HTA, PBAC, MSAC, TGA.
+- End with something the reader can use, not "Thoughts?".
+
+### Words to avoid
+
+| Avoid | Use instead |
+|---|---|
+| transformative, revolutionary, game-changing, groundbreaking | say what changed, and by how much |
+| leverage, synergy, unlock, empower, seamless, cutting-edge, powerful, supercharge | use, combine, enable, simple, new |
+| stakeholders | name them: patients, sponsors, assessors, clinicians |
+| AI-powered (as a selling point) | say what the tool does |
+| suffering from, victims, battling | living with, affected by |
+| cure, breakthrough (unless the evidence says so) | approved; showed X in a phase 2 trial |
+| patient voice (as a slogan) | say whose voice, and how it was heard |
+
+### Retired, never use
+
+"Rare by nature. Intelligent by design." · "AI for Rare Disease Leaders" · R·A·R·E · SIGNAL Method · Signal Circle · Deep Signal · the AI membership offer · the teal palette · the dot-grid "signal" pattern · 3D ribbon renders.
+
+### Independence and compliance
+
+Independence is a brand pillar. Until the independence and conflict-of-interest policy is published, describe it as a method ("we say what the evidence shows, whoever funds the work"), not a credential.
+
+- Name any sponsor or funder in the first line, in plain words.
+- Never promote a product. Discuss therapies by evidence and access status only: no brand-name endorsement, no comparative claims. Treat the Medicines Australia Code of Conduct as applying to anything pharma-adjacent.
+- Keep "The evidence shows" and "Our view is" in separate sentences.
+- Consumer-facing material carries "Information, not medical advice."
+- Describe the founder's experience ("sits on national HTA and genomics advisory bodies"); never imply a committee endorses Rare Intelligence.
+- Government and HTA-facing outputs wait for the conflict-of-interest policy. Flag this rather than drafting around it.
+
+### Tone by audience (summary)
+
+One voice; two dials: technical depth and warmth.
+
+| Audience | Depth | Warmth | Lead with |
+|---|---|---|---|
+| Patient organisations | Medium, define terms | Higher | What changes for their community |
+| Biotech and pharma | High | Lower, respectful | The community and HTA reality they can't see from inside |
+| Government and HTA | High | Neutral | Independent analysis and implications |
+| Research and clinical | High | Medium | Translating evidence; real consumer involvement |
+| Healthcare services | Medium to high | Medium | What's new and what it means for practice |
+| Individual professionals | Medium | Medium | Staying current |
+
+### Length by channel
+
+Website: short sections, one idea each. LinkedIn: 80 to 200 words, lead with the finding. Briefings: what happened, why it matters, what to do; every claim sourced. Email: short; close with "Kind regards".
+
+## Visual system
+
+**Theme:** composed, authoritative intelligence. Type, colour and space carry the brand. No decoration.
+
+### Two rules above all
+
+1. **No lines.** No borders, rules, dividers or outlines. Separate with space or a change of surface. The keyboard focus ring is the only exception.
+2. **Every number is sourced**, with the source directly under the figure.
+
+### Colour
+
+| Name | Hex | Role |
+|---|---|---|
+| White | #FFFFFF | Default surface |
+| Paper | #F6F4EF | Alternate light surface |
+| Stone | #ECE8DF | Raised surface on Paper |
+| Ink | #0E1726 | Text on light; dark panels |
+| Ink 2 | #1A2538 | Raised surface on Ink |
+| Blue | #2A4FD6 | Buttons, links, labels, statistics, italic emphasis |
+| Blue Deep | #1E3BA8 | Hover and pressed |
+| Sky | #9DB4FF | Accent on Ink or Blue only |
+| Pale | #E6ECFF | Soft blue panel; chart track |
+| Slate | #454B57 | Secondary text on light |
+| Mist | #C9CDD6 | Secondary text on Ink |
+
+Never: Sky or Mist text on a light surface; Blue text on Ink; Ink text on Blue.
+
+### Type
+
+- **Instrument Serif** (Regular and Italic): display, headings, statistics. One weight only: never bold it. Never below 28 px.
+- **Geist** (400, 500, 600): body, card headings, buttons, tables.
+- **Geist Mono** (500, uppercase, +16% tracking, 12 px): small labels only.
+- All three are free Google Fonts. Fallbacks for Word, PowerPoint and email: Georgia, Arial, Consolas.
+- **One italic emphasis per headline**, in Blue on light or Sky on dark. Example: "The rare disease sector, *understood.*"
+- Tight display tracking (about −2.5%), line height near 0.95 for headlines, 1.65 for body.
+
+### Two registers
+
+| | Web and social | Documents and slides |
+|---|---|---|
+| Lead surface | Ink hero with a soft Blue glow, then White, Paper and full-width Blue bands | White-led; Ink once per document or per deck section |
+| Corners | 16 px on panels and images, 8 px on chips, pill buttons | Square |
+| Imagery | Oversized italic serif words on solid colour panels until photography exists | Type and one statistic |
+| Motion | Things arrive once and stay; headline lines reveal 80 ms apart; honour reduced motion | None |
+
+### The statistic
+
+One hero statistic per view, in Instrument Serif, very large, Blue on light or White on Ink. Label caption beneath, then the source.
+
+Approved figures:
+- More than 300 million people worldwide live with a rare disease. Nguengang Wakap et al., European Journal of Human Genetics, 2020.
+- On the website, pending Kris's check against the sources: 72% of rare diseases are genetic; 70% begin in childhood (same paper); 1 in 12 Australians, around two million people (National Strategic Action Plan for Rare Diseases, 2020).
+
+Any other figure needs a source before use.
+
+### Charts and figure tiles
+
+Ink, Blue and Sky for series; Slate for context. Label directly; no legend for one series; no gridlines beyond a faint baseline; no shadows or gradients. Proportions as a thick rounded bar: Blue on a Pale track. Source line under every chart.
+
+### Logo
+
+The name in Instrument Serif: italic Blue "Rare", roman Ink "Intelligence". Files are in `assets/logo/`.
+
+| Need | File |
+|---|---|
+| On White or Paper | `ri-logo-primary.svg` |
+| On Ink | `ri-logo-reversed.svg` |
+| Under 200 px wide | `ri-logo-small.svg`, `ri-logo-small-reversed.svg` |
+| Square or tall space | `ri-logo-stacked.svg`, `ri-logo-stacked-reversed.svg` |
+| Proposals, contracts, About, footers | `ri-logo-endorsed.svg`, `ri-logo-endorsed-reversed.svg` |
+| One colour | `ri-logo-mono-ink.svg`, `ri-logo-mono-white.svg` |
+| Avatar, app icon | `ri-icon-blue.svg` (also `-ink`, `-white`) |
+| Browser tab | `ri-favicon.svg` |
+
+Clear space: the height of the R on every side. Never swap the word colours, italicise both words, recolour, stretch, add effects, or place it on a photograph without a solid panel.
+
+### Imagery
+
+Documentary photographs of the sector at work, natural light, slightly cool grade, people shown as experts and not as cases, consent recorded. Never: DNA helices, glowing brains, circuit-board heads, robots, hospital beds, hands holding pills, puzzle pieces, AI-generated people presented as real. The zebra is undecided: do not use it without asking.
+
+### Common formats
+
+| Asset | Size | Pattern |
+|---|---|---|
+| LinkedIn square post | 1200 × 1200 or 1080 × 1080 | Ink with Blue glow or White; one headline or one statistic; logo; source if a number appears |
+| LinkedIn portrait | 1080 × 1350 | As above |
+| Slides | 16:9 | White content slides; Ink section dividers; mono label top left; small logo bottom right |
+| Report or briefing | A4 | White cover with a statistic; serif headings, Geist body; endorsed logo on the back |
+| Email signature | HTML | Name in Geist 600, role in Slate, small logo, no lines |
+
+## Pre-publish checklist
+
+1. Could a regulator and a parent both read this without wincing?
+2. Is every number specific, real and sourced? Are gaps shown as visible placeholders?
+3. Is any sponsor named at the top, with no product promotion?
+4. No em dashes, no banned or retired words, Australian spelling?
+5. No borders or lines? One italic emphasis per headline? Correct logo file for the background?
+6. Does it end with something the reader can use?
+7. Is it clearly Rare Intelligence, and not Kris Pierce Consulting or SCN2A Australia?
+
+## Keeping this current
+
+The source of truth is the `brand/` folder of the rareintelligence repository. `references/voice.md` and `references/visual-system.md` are copies of `brand/03-BRAND-VOICE.md` and `brand/04-BRAND-SYSTEM.md`: when those change, copy them across again.
