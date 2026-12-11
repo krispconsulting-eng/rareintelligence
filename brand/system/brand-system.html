@@ -1,0 +1,194 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><title>Rare Intelligence · Brand system v1</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<style>
+:root{--ink:#0E1726;--ink2:#1A2538;--paper:#F6F4EF;--stone:#ECE8DF;--white:#FFFFFF;--blue:#2A4FD6;--blue-deep:#1E3BA8;--sky:#9DB4FF;--slate:#454B57;--mist:#C9CDD6;--grey:#8A90A0;
+--serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}body{margin:0;background:#D9D7D1;font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+.pg{width:1440px;margin:0 auto 60px;padding:88px 96px;background:var(--paper);position:relative;min-height:900px}
+.pg.dark{background:var(--ink);color:var(--paper)}.pg.white{background:var(--white)}
+.lab{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}.dark .lab{color:var(--sky)}
+h1{font:500 76px/1.02 var(--serif);letter-spacing:-.025em;margin:16px 0 0}
+h2{font:500 44px/1.08 var(--serif);letter-spacing:-.02em;margin:14px 0 0}
+h3{font:600 22px/1.25 var(--serif);margin:0 0 10px}
+p{font-size:17px;line-height:1.65;color:var(--slate);margin:0}.dark p{color:var(--mist)}
+.lead{font-size:21px;line-height:1.55;max-width:760px;margin-top:22px}
+.num{font-variant-numeric:lining-nums tabular-nums}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:32px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.tile{padding:48px;display:flex;align-items:center;justify-content:center;min-height:260px}
+.cap{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--slate);margin-top:12px}.dark .cap{color:var(--grey)}
+.foot{position:absolute;left:96px;right:96px;bottom:40px;display:flex;justify-content:space-between;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+.stat{font:500 176px/0.9 var(--serif);letter-spacing:-.035em;font-variant-numeric:lining-nums}
+.statcap{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-top:14px}
+.sw i{display:block;height:150px}.sw b{display:block;font:600 16px var(--sans);margin-top:14px}.sw span{display:block;font:500 12px var(--mono);color:var(--slate);margin-top:4px;letter-spacing:.04em}
+.sw small{display:block;font-size:14px;line-height:1.5;color:var(--slate);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:12px 16px;text-align:left}th{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--slate)}
+tbody tr:nth-child(odd){background:var(--stone)}
+.btn{display:inline-block;padding:16px 28px;font:600 15px var(--sans)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="pg dark" id="p1" style="display:flex;flex-direction:column;justify-content:space-between">
+ <div style="display:flex;justify-content:space-between;align-items:center"><img src="../logo/ri-wordmark-paper.svg" style="height:44px" alt="Rare Intelligence"><span class="lab">Brand system · v1 · December 2026</span></div>
+ <div><div class="lab">Theme</div>
+ <div style="font:500 112px/0.98 var(--serif);letter-spacing:-.03em;margin-top:18px">Composed,<br>authoritative<br><em style="color:var(--sky)">intelligence.</em></div>
+ <p class="lead">Editorial Authority, with one bold device: the oversized, sourced statistic. Ink and paper, one confident blue, a serif that publishes, and a lot of air. No borders or dividing lines anywhere.</p></div>
+ <div style="display:flex;gap:56px;align-items:flex-end"><div><div class="stat num" style="font-size:120px">01</div><div class="statcap" style="color:var(--grey)">Logo · Colour · Type · Statistic</div></div><div><div class="stat num" style="font-size:120px;color:var(--sky)">02</div><div class="statcap" style="color:var(--grey)">Layout · Motion · Imagery · Use</div></div></div>
+</section>
+
+<!-- 2 LOGO -->
+<section class="pg" id="p2">
+ <div class="lab">01 · Logo</div><h2>A serif wordmark closed with a full stop.</h2>
+ <p class="lead">The full stop says the brand's attitude: a clear statement, finished. It is the only coloured element in the logo. Blue on light surfaces, Sky on Ink. Never set the wordmark in live text: use the outlined files.</p>
+ <div class="g2" style="margin-top:48px">
+  <div><div class="tile" style="background:var(--white)"><img src="../logo/ri-wordmark-ink.svg" style="width:440px" alt=""></div><div class="cap">Primary · on White or Paper</div></div>
+  <div><div class="tile" style="background:var(--ink)"><img src="../logo/ri-wordmark-paper.svg" style="width:440px" alt=""></div><div class="cap">Reversed · on Ink</div></div>
+  <div><div class="tile" style="background:var(--stone)"><img src="../logo/ri-endorsed-ink.svg" style="width:440px" alt=""></div><div class="cap">Endorsed · proposals, contracts, About page</div></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px"><div><div class="tile" style="background:var(--white);padding:24px"><img src="../logo/ri-monogram-ink.svg" style="width:176px" alt=""></div><div class="cap">Monogram · avatar, favicon</div></div><div><div class="tile" style="background:var(--white);padding:24px"><img src="../logo/ri-monogram-paper.svg" style="width:176px" alt=""></div><div class="cap">Monogram · light</div></div></div>
+ </div>
+ <div class="g3" style="margin-top:48px">
+  <div><h3>Clear space</h3><p>Keep a margin equal to the height of the capital R on every side. Nothing enters it: no text, no image edge, no other logo.</p></div>
+  <div><h3>Minimum size</h3><p>Wordmark 120 px wide on screen, 30 mm in print. Below that, use the monogram. Monogram minimum 24 px.</p></div>
+  <div><h3>Never</h3><p>Recolour the letters, change the full stop's colour outside the two set pairs, stretch, outline, add a shadow, or place it on a busy photograph.</p></div>
+ </div>
+</section>
+
+<!-- 3 COLOUR -->
+<section class="pg" id="p3">
+ <div class="lab">02 · Colour</div><h2>Ink and paper share the page. Blue points.</h2>
+ <p class="lead">Balanced, by design: roughly 45% light surfaces, 40% Ink, 15% accent. A page never stacks two Ink sections together, and Blue is never a background for more than a button or a single statistic band.</p>
+ <div style="display:flex;height:56px;margin-top:40px"><i style="flex:25;background:var(--white)"></i><i style="flex:20;background:var(--paper)"></i><i style="flex:40;background:var(--ink)"></i><i style="flex:10;background:var(--blue)"></i><i style="flex:5;background:var(--sky)"></i></div>
+ <div class="cap">Proportion across a typical page or deck</div>
+ <div class="g4" style="margin-top:44px">
+  <div class="sw"><i style="background:var(--ink)"></i><b>Ink</b><span>#0E1726</span><small>Heroes, anchor sections, all body text on light.</small></div>
+  <div class="sw"><i style="background:var(--paper)"></i><b>Paper</b><span>#F6F4EF</span><small>Main reading surface. Text on Ink.</small></div>
+  <div class="sw"><i style="background:var(--white);box-shadow:none;outline:0"></i><b>White</b><span>#FFFFFF</span><small>Alternate light surface. Forms, data, documents.</small></div>
+  <div class="sw"><i style="background:var(--stone)"></i><b>Stone</b><span>#ECE8DF</span><small>Raised surface on Paper, in place of a border.</small></div>
+  <div class="sw"><i style="background:var(--blue)"></i><b>Blue</b><span>#2A4FD6</span><small>Links, buttons, labels and the full stop. Text on light only.</small></div>
+  <div class="sw"><i style="background:var(--sky)"></i><b>Sky</b><span>#9DB4FF</span><small>The accent on Ink. Never on light surfaces.</small></div>
+  <div class="sw"><i style="background:var(--slate)"></i><b>Slate</b><span>#454B57</span><small>Secondary text on light.</small></div>
+  <div class="sw"><i style="background:var(--mist)"></i><b>Mist</b><span>#C9CDD6</span><small>Secondary text on Ink.</small></div>
+ </div>
+</section>
+
+<!-- 4 CONTRAST -->
+<section class="pg" id="p4">
+ <div class="lab">02 · Colour · readability</div><h2>Every pairing is measured.</h2>
+ <p class="lead">WCAG 2.2 AA needs 4.5:1 for body text and 3:1 for large text and interface graphics. These are the only text pairings allowed.</p>
+ <table style="margin-top:40px" class="num"><thead><tr><th>Text</th><th>Surface</th><th>Ratio</th><th>Use</th></tr></thead><tbody>
+ <tr><td>Ink</td><td>White · Paper · Stone</td><td>18.0 · 16.3 · 14.7</td><td>All text</td></tr>
+ <tr><td>Slate</td><td>White · Paper · Stone</td><td>8.8 · 8.0 · 7.2</td><td>Secondary text</td></tr>
+ <tr><td>Blue</td><td>White · Paper · Stone</td><td>6.6 · 6.0 · 5.4</td><td>Links, labels, statistics</td></tr>
+ <tr><td>Paper</td><td>Ink · Ink 2</td><td>16.3 · 14.0</td><td>All text on dark</td></tr>
+ <tr><td>Mist</td><td>Ink · Ink 2</td><td>11.3 · 9.7</td><td>Secondary text on dark</td></tr>
+ <tr><td>Sky</td><td>Ink · Ink 2</td><td>8.9 · 7.6</td><td>Accent text on dark</td></tr>
+ <tr><td>Grey</td><td>Ink · Ink 2</td><td>5.6 · 4.8</td><td>Captions and metadata on dark</td></tr>
+ <tr><td>White</td><td>Blue</td><td>6.6</td><td>Primary buttons</td></tr>
+ </tbody></table>
+ <p style="margin-top:28px"><b style="color:var(--ink)">Banned pairings:</b> Sky or Mist on any light surface (1.3 to 2.0), Blue on Ink (2.7), Ink on Blue (2.7), Grey on light (2.6 to 3.2).</p>
+</section>
+
+<!-- 5 TYPE -->
+<section class="pg white" id="p5">
+ <div class="lab">03 · Typography</div><h2>A serif that publishes. A sans that works.</h2>
+ <div class="g3" style="margin-top:44px;align-items:end">
+  <div><div style="font:500 96px/1 var(--serif);letter-spacing:-.03em">Aa</div><h3 style="margin-top:16px">Fraunces</h3><p>Display and headings. Weights 500 and 600, italic 500 for one emphasised word. Optical sizing on.</p></div>
+  <div><div style="font:500 96px/1 var(--sans);letter-spacing:-.03em">Aa</div><h3 style="margin-top:16px">Inter</h3><p>Body, interface, tables, captions. Weights 400, 500, 600.</p></div>
+  <div><div style="font:500 72px/1.1 var(--mono);letter-spacing:-.02em">Aa</div><h3 style="margin-top:16px">JetBrains Mono</h3><p>Labels, numbering and data captions only. Uppercase, tracked. Never for sentences.</p></div>
+ </div>
+ <table style="margin-top:48px" class="num"><thead><tr><th>Token</th><th>Face</th><th>Desktop · mobile</th><th>Line height</th><th>Tracking</th><th>Specimen</th></tr></thead><tbody>
+ <tr><td>display</td><td>Fraunces 500</td><td>104 · 48</td><td>0.98</td><td>−3%</td><td style="font:500 36px/1 var(--serif);letter-spacing:-.03em">The sector, <em>understood.</em></td></tr>
+ <tr><td>stat</td><td>Fraunces 500</td><td>176 · 88</td><td>0.90</td><td>−3.5%</td><td style="font:500 36px/1 var(--serif)" class="num">300M</td></tr>
+ <tr><td>h1</td><td>Fraunces 500</td><td>76 · 40</td><td>1.02</td><td>−2.5%</td><td style="font:500 28px var(--serif)">Page title</td></tr>
+ <tr><td>h2</td><td>Fraunces 500</td><td>48 · 32</td><td>1.08</td><td>−2%</td><td style="font:500 24px var(--serif)">Section heading</td></tr>
+ <tr><td>h3</td><td>Fraunces 600</td><td>26 · 22</td><td>1.25</td><td>−1%</td><td style="font:600 20px var(--serif)">Card heading</td></tr>
+ <tr><td>lead</td><td>Inter 400</td><td>21 · 19</td><td>1.55</td><td>0</td><td style="font-size:19px">Opening paragraph</td></tr>
+ <tr><td>body</td><td>Inter 400</td><td>17 · 17</td><td>1.65</td><td>0</td><td>Body text, maximum 72 characters per line</td></tr>
+ <tr><td>small</td><td>Inter 500</td><td>14 · 14</td><td>1.5</td><td>0</td><td style="font-size:14px">Captions, sources, footnotes</td></tr>
+ <tr><td>label</td><td>Mono 500</td><td>12 · 12</td><td>1.4</td><td>+16%</td><td style="font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--blue)">01 · Knowledge</td></tr>
+ </tbody></table>
+ <p style="margin-top:20px">Sentence case everywhere, except the brand statement "Knowledge. Insight. Capability." Figures are always lining.</p>
+</section>
+
+<!-- 6 STATISTIC -->
+<section class="pg dark" id="p6">
+ <div class="lab">04 · The statistic</div><h2 style="max-width:900px">One number, very large, always sourced.</h2>
+ <p class="lead">Borrowed from Direction B and set in Fraunces so it belongs to A. It is the brand's bold moment: used once per page, slide or post, never as decoration.</p>
+ <div class="g2" style="margin-top:56px;gap:0">
+  <div style="background:var(--ink2);padding:56px"><div class="stat num">300M</div><div class="statcap" style="color:var(--mist)">More than 300 million people live with a rare disease</div><div style="font-size:13px;color:var(--grey);margin-top:8px">Nguengang Wakap et al., European Journal of Human Genetics, 2020</div></div>
+  <div style="background:var(--paper);padding:56px;color:var(--ink)"><div class="stat num" style="color:var(--blue)">7,000</div><div class="statcap" style="color:var(--ink)">Known rare diseases</div><div style="font-size:13px;color:var(--slate);margin-top:8px">[SOURCE TO CONFIRM BEFORE USE]</div></div>
+ </div>
+ <div class="g3" style="margin-top:48px">
+  <div><h3>Rules</h3><p>One statistic per view. The source sits directly under it, every time. No source, no statistic.</p></div>
+  <div><h3>Colour</h3><p>Paper or Sky on Ink; Ink or Blue on light. No plus signs or decorative symbols: say "more than" in the caption.</p></div>
+  <div><h3>Motion</h3><p>Counts up once, over 1.2 seconds, when it first scrolls into view. Shown final at once for reduced motion.</p></div>
+ </div>
+</section>
+
+<!-- 7 LAYOUT -->
+<section class="pg" id="p7">
+ <div class="lab">05 · Layout</div><h2>Fewer things, more space.</h2>
+ <p class="lead">The strategy-firm register without the density: one idea per section, wide margins, and space doing the work that lines usually do.</p>
+ <div style="display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-top:44px;height:120px">
+  <i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i><i style="background:var(--stone)"></i></div>
+ <div class="cap">12 columns · 24 px gutter · 96 px margins at 1440 · content max 1248 px</div>
+ <div class="g3" style="margin-top:48px">
+  <div><h3>Spacing</h3><p class="num">8 px base: 4, 8, 12, 16, 24, 32, 48, 64, 96, 120, 160. Sections breathe at 120 px on desktop, 72 px on mobile.</p></div>
+  <div><h3>No lines</h3><p>No borders, rules or dividers. Separate with space, a change of surface (Paper, White, Stone, Ink) or a label. The keyboard focus ring is the one exception, for accessibility.</p></div>
+  <div><h3>Rhythm</h3><p>Ink hero, then light content sections, with one Ink anchor further down (a statistic or call to action). Never two Ink sections in a row.</p></div>
+ </div>
+ <div class="g3" style="margin-top:40px">
+  <div><h3>Corners</h3><p>Square. Buttons, images and surfaces have no rounding. It reads as print and as precise.</p></div>
+  <div><h3>Measure</h3><p>Body text at 60 to 72 characters per line. Headlines span at most eight columns.</p></div>
+  <div><h3>Breakpoints</h3><p class="num">480, 768, 1024, 1280, 1440. Mobile first. Statistic and display type scale down by half.</p></div>
+ </div>
+</section>
+
+<!-- 8 MOTION -->
+<section class="pg white" id="p8">
+ <div class="lab">06 · Motion</div><h2>Slow, editorial, once.</h2>
+ <p class="lead">Motion makes the page feel considered, not busy. Things arrive once and then stay still. Nothing loops, auto-plays or follows the cursor.</p>
+ <div class="g4" style="margin-top:48px">
+  <div style="background:var(--ink);padding:32px;color:var(--paper);height:210px"><div style="font:500 30px/1.05 var(--serif);opacity:.25">The rare<br>disease sector,</div><div class="cap" style="margin-top:58px;color:var(--grey)">0 ms</div></div>
+  <div style="background:var(--ink);padding:32px;color:var(--paper);height:210px"><div style="font:500 30px/1.05 var(--serif)">The rare<br><span style="opacity:.3">disease sector,</span></div><div class="cap" style="margin-top:58px;color:var(--grey)">80 ms · line 1 in</div></div>
+  <div style="background:var(--ink);padding:32px;color:var(--paper);height:210px"><div style="font:500 30px/1.05 var(--serif)">The rare<br>disease sector,<br><em style="color:var(--sky);opacity:.4">understood.</em></div><div class="cap" style="margin-top:22px;color:var(--grey)">160 ms · line 2 in</div></div>
+  <div style="background:var(--ink);padding:32px;color:var(--paper);height:210px"><div style="font:500 30px/1.05 var(--serif)">The rare<br>disease sector,<br><em style="color:var(--sky)">understood.</em></div><div class="cap" style="margin-top:22px;color:var(--grey)">700 ms · settled</div></div>
+ </div>
+ <table style="margin-top:44px" class="num"><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody>
+ <tr><td>fast</td><td>200 ms · standard ease</td><td>Hover and focus colour changes</td></tr>
+ <tr><td>base</td><td>400 ms · out ease</td><td>Sections and images fading up 16 px</td></tr>
+ <tr><td>reveal</td><td>700 ms · out ease · 80 ms stagger</td><td>Headlines line by line</td></tr>
+ <tr><td>count</td><td>1200 ms · out ease</td><td>The statistic counting up, once</td></tr>
+ <tr><td>Easing</td><td>standard cubic-bezier(0.2, 0, 0, 1) · out cubic-bezier(0.16, 1, 0.3, 1)</td><td>Everything</td></tr>
+ </tbody></table>
+ <p style="margin-top:20px"><b style="color:var(--ink)">Reduced motion:</b> when the reader's device asks for it, everything appears in its final state at once. No counting, no fades, no movement.</p>
+</section>
+
+<!-- 9 IMAGERY -->
+<section class="pg" id="p9">
+ <div class="lab">07 · Imagery</div><h2>Real work, real people, natural light.</h2>
+ <p class="lead">Photography shows the sector at work: people in conversation, at a table, presenting, in a lab or a clinic. Calm, natural light, a slightly cool grade, room around the subject for type.</p>
+ <div class="g2" style="margin-top:44px">
+  <div style="background:var(--white);padding:40px"><h3>Use</h3><p>Documentary moments with consent recorded · working sessions and panels · hands on real materials (papers, screens, lab work) · the Australian context where it matters · diverse people, shown as experts, not as cases.</p></div>
+  <div style="background:var(--white);padding:40px"><h3>Avoid</h3><p>DNA helixes, glowing brains and circuit-board heads · stock "patient in hospital bed" · hands holding pills · anything that reads as a medicine advertisement · AI-generated people presented as real.</p></div>
+ </div>
+ <div class="g2" style="margin-top:32px">
+  <div><h3>Charts and data</h3><p>Ink, Blue and Sky, with Slate for context series. Label lines directly, no legends where avoidable, no gridlines beyond a faint baseline. Every chart carries its source.</p></div>
+  <div><h3>Illustration</h3><p>None for now. Typography and the statistic carry the identity. Decide later whether a diagram style is needed for publications.</p></div>
+ </div>
+ <p style="margin-top:28px;font-size:14px">No photographs are shown here on purpose: none have been commissioned or licensed yet. Briefs come with the website build.</p>
+</section>
+
+<!-- 10 APPLICATIONS -->
+<section class="pg dark" id="p10" style="padding-bottom:96px">
+ <div class="lab">08 · In use</div><h2>The same system, everywhere.</h2>
+ <div style="margin-top:44px;background:var(--ink2);padding:40px 48px;height:420px;position:relative">
+  <div style="display:flex;justify-content:space-between;align-items:center"><img src="../logo/ri-wordmark-paper.svg" style="height:26px" alt=""><div style="display:flex;gap:32px;font-size:14px;color:var(--mist)"><span>Intelligence</span><span>Education</span><span>Programmes</span><span>About</span></div></div>
+  <div style="position:absolute;left:48px;bottom:48px"><div style="font:500 72px/0.98 var(--serif);letter-spacing:-.03em">The rare disease sector,<br><em style="color:var(--sky)">understood.</em></div><span class="btn" style="background:var(--paper);color:var(--ink);margin-top:28px">Read the latest briefing</span></div>
+  <div style="position:absolute;right:48px;bottom:48px;text-align:right"><div class="stat num" style="font-size:120px">300M</div><div class="statcap" style="color:var(--mist);font-size:11px">More than 300 million people live with a rare disease · Nguengang Wakap 2020</div></div>
+ </div><div class="cap">Website hero · 1440</div>
+ <div style="display:grid;grid-template-columns:400px 1fr;gap:32px;margin-top:32px">
+  <div><div style="background:var(--paper);color:var(--ink);height:400px;padding:36px;display:flex;flex-direction:column;justify-content:space-between"><div class="lab" style="color:var(--blue)">Briefing · December 2026</div><div><div class="stat num" style="font-size:112px;color:var(--blue)">1 in 12</div><div style="font:500 24px/1.2 var(--serif);margin-top:14px">[Statistic headline, sourced]</div></div><img src="../logo/ri-wordmark-ink.svg" style="height:20px;align-self:flex-start" alt=""></div><div class="cap">LinkedIn post · 1080 × 1080</div></div>
+  <div><div style="background:var(--white);color:var(--ink);height:400px;padding:44px;display:flex;flex-direction:column;justify-content:space-between"><div style="display:flex;justify-content:space-between"><div class="lab" style="color:var(--blue)">Masterclass · Module 2</div><span style="font:500 12px var(--mono);color:var(--slate)" class="num">07</span></div><div style="font:500 52px/1.04 var(--serif);letter-spacing:-.02em;max-width:640px">How HTA committees weigh <em style="color:var(--blue)">consumer evidence.</em></div><div style="display:flex;justify-content:space-between;align-items:flex-end"><p style="font-size:14px;color:var(--slate)">Knowledge. Insight. Capability.</p><img src="../logo/ri-wordmark-ink.svg" style="height:20px" alt=""></div></div><div class="cap">Slide · 16:9</div></div>
+ </div>
+</section>
+</body></html>
