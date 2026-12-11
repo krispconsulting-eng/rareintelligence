@@ -136,20 +136,18 @@ section { position: relative; }
   letter-spacing: -0.01em;
 }
 .brand:hover { color: var(--ghost); }
-/* The RI badge — gradient disc + vivid-teal ring */
+/* The RI badge: gradient disc, no ring (no lines) */
 .brand .mark {
   position: relative;
   width: 40px; height: 40px;
   border-radius: 50%;
   background: var(--grad-hero);
-  border: 2px solid var(--vivid-teal);
   display: grid; place-items: center;
   color: var(--ghost);
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 0.95rem;
   letter-spacing: 0.02em;
-  box-shadow: 0 0 0 3px rgba(0, 201, 177, 0.12);
   overflow: hidden;
 }
 .brand .mark span { transform: translateY(-1px); }
@@ -157,7 +155,7 @@ section { position: relative; }
    When the img loads it covers the badge and hides the RI; if it errors,
    onerror removes it and the RI monogram shows through. */
 .brand .mark .mark-img {
-  position: absolute; inset: -2px;
+  position: absolute; inset: 0;
   width: calc(100% + 4px); height: calc(100% + 4px);
   object-fit: cover; border-radius: 50%;
   background: var(--midnight-navy);

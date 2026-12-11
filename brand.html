@@ -39,18 +39,12 @@
     .colorways{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
     .cw{border-radius:var(--radius-sm);min-height:120px;display:grid;place-items:center;box-shadow:var(--shadow-sm)}
     .cw span{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}
-    .cw .badge-mini{width:64px;height:64px;border-radius:50%;border:2px solid var(--vivid-teal);background:var(--grad-hero);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;color:var(--ghost)}
+    .cw .badge-mini{width:64px;height:64px;border-radius:50%;background:var(--grad-hero);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;color:var(--ghost)}
     .logo-sheet{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
     .ls-cell{border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);min-height:120px;display:flex;align-items:center;justify-content:center;padding:18px}
     .ls-cell img{max-width:100%;max-height:70px;height:auto;display:block}
-    .zebra-demo{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:32px}
-    .zd{border-radius:var(--radius-sm);min-height:150px;display:flex;align-items:flex-end;padding:16px 18px;box-shadow:var(--shadow-sm)}
-    .zd span{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}
-    .zd-grad{background:var(--zebra-hero),var(--grad-hero)} .zd-grad span{color:var(--ghost)}
-    .zd-navy{background:var(--zebra-light),var(--navy-lift)} .zd-navy span{color:var(--seafoam)}
-    .zd-light{background:var(--zebra-on-light),var(--ghost)} .zd-light span{color:var(--navy-card)}
     .ls-dark{background:var(--midnight-navy)} .ls-light{background:var(--ghost)} .ls-plain{background:var(--navy-card)}
-    @media(max-width:760px){.zebra-demo{grid-template-columns:1fr}.swatch-grid,.colorways,.logo-sheet{grid-template-columns:repeat(2,1fr)}.logo-grid,.vt{grid-template-columns:1fr}.type-row{grid-template-columns:1fr}}
+    @media(max-width:760px){.swatch-grid,.colorways,.logo-sheet{grid-template-columns:repeat(2,1fr)}.logo-grid,.vt{grid-template-columns:1fr}.type-row{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -185,11 +179,6 @@
       <div class="container">
         <div class="section-head reveal"><span class="eyebrow">06 · Texture &amp; do / don’t</span><h2>The zebra is for print and social.</h2>
           <p class="lead">A fine 35° diagonal stripe: the universal symbol of rare disease, for the people who know. It belongs on slides, social tiles, print and banners, where it reads at scale. The website stays flat.</p></div>
-        <div class="zebra-demo reveal">
-          <div class="zd zd-grad"><span>On gradient · white 12%</span></div>
-          <div class="zd zd-navy"><span>On navy · white 8%</span></div>
-          <div class="zd zd-light"><span>On light · navy 8%</span></div>
-        </div>
         <p style="color:var(--cool-grey);margin:0 0 36px;max-width:62ch">Thin lines at 35°. White stripes at 8–15% on dark surfaces, navy stripes at 6–10% on light. Never on web pages, never behind body text, never as a literal zebra.</p>
         <div class="grid grid-2 reveal">
           <article class="card"><h3 style="color:var(--vivid-teal)">Do</h3><ul style="color:var(--ghost);padding-left:18px;display:grid;gap:8px"><li>Keep navy as the primary background</li><li>Spend teal as a single accent per view</li><li>Use the gradient on bands &amp; headers only</li><li>Reserve Lora italic for taglines &amp; quotes</li><li>Separate surfaces with tone and shadow</li><li>Use the zebra on slides, social and print</li><li>Write peer-to-peer, concrete, calm</li></ul></article>
