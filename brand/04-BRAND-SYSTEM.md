@@ -1,6 +1,6 @@
 # Rare Intelligence · Brand system v1
 
-**Status:** draft for Kris's approval · 11 December 2026
+**Status:** APPROVED as v1 by Kris, 11 December 2026. Next: step 2, the logo.
 **Decisions so far (Kris, 11 December 2026):**
 - Direction A, Editorial Authority, with Direction B's oversized statistic.
 - Type option 2: Instrument Serif with Geist.
@@ -186,7 +186,7 @@ Logo-dependent specifications, such as the favicon, the LinkedIn avatar and cove
 
 ## 11. Open decisions
 
-1. **Approve this system** as v1, or name what to change. Then go to step 2, the logo.
+1. **Step 2: design the logo** against this system.
 2. **Zebra.** An earlier instruction kept the zebra for print and social. Your later answer was "nothing, fully fresh", so it's excluded. Confirm, or say where it belongs.
 3. **Trademark search** on "Rare Intelligence" before any logo is used publicly.
 4. **Photography:** commissioned, or licensed documentary stock.
