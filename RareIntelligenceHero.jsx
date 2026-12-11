@@ -116,7 +116,7 @@ export default function RareIntelligenceHero() {
           {/* Circular zebra logo badge */}
           <span
             className="grid h-10 w-10 place-items-center overflow-hidden rounded-full"
-            style={{ border: `2px solid ${C.teal}`, background: C.midnight }}
+            style={{ background: C.midnight }}
           >
             <img
               src="/logo-circle.png"

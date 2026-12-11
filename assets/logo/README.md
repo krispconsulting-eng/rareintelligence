@@ -4,7 +4,7 @@ The complete logo package for the **Deep Signal** identity. Every file comes in 
 (vector, with the Bricolage Grotesque / DM Mono fonts embedded so it renders anywhere —
 no font install needed) and **PNG** (high-resolution, transparent background unless noted).
 
-> *Rare by nature. Intelligent by design.*
+> *Knowledge. Insight. Capability.*
 
 ## Folder structure
 
@@ -32,7 +32,7 @@ any SVG or PDF in Illustrator or Inkscape (the SVGs are the editable source of t
 | `ri-horizontal-*` | Horizontal | **Default** — headers, documents, email signatures |
 | `ri-stacked-*` | Stacked | Centred layouts, social profiles, covers |
 | `ri-inline-*` | Inline | Single-line wide placements, footers, banners |
-| `ri-tagline-*` | Tagline lockup | Introductions — adds “AI for Rare Disease Leaders” |
+| `ri-tagline-*` | Tagline lockup | Introductions. Currently reads “AI for Rare Disease Leaders”, which no longer matches the positioning: replace with “Knowledge. Insight. Capability.” in the logo refresh (see `LOGO-REFRESH-PROMPT.md`) |
 | `ri-mark-*` | Badge only | App icons, avatars, favicons, tight spaces |
 
 ## Colourways

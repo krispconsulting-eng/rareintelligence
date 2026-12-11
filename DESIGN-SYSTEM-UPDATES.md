@@ -2,7 +2,7 @@
 
 **Rare Intelligence · amendment to Deep Signal v2**
 **Date:** 11 December 2026
-**Status:** Live on the website (merged in pull request 20). Not yet reflected in the philosophy document or the brand guidelines page.
+**Status:** Live on the website (merged in pull request 20). Brand guidelines page updated. Philosophy document still to update.
 
 ---
 
@@ -94,7 +94,11 @@ Usage rule, unchanged from the critique notes: **Cool Grey is secondary text onl
 
 ---
 
-## 5. Decision needed: is the zebra still part of the brand?
+## 5. Decision: the zebra stays, for print and social
+
+**Decided 11 December 2026: Option B.** The zebra stays in the brand for slides, social tiles, print and banners. The website stays flat. The brand page (section 06) and the `--zebra` tokens now say so, and the tokens are set to the philosophy document's spec: white 8 to 15% on dark, navy 6 to 10% on light.
+
+The options as originally considered:
 
 The website no longer carries the stripe. The philosophy document still treats it as core. These need to agree before the document goes to a designer, or the designer will build the texture back in.
 
@@ -160,5 +164,23 @@ Any deliverable that shows cards, panels or tables should say: **no outlines, no
 
 ## 8. Other open items from the review
 
-- **White testimonial cards.** `testimonials.html` uses pure white cards (`#FFFFFF`). Deep Signal says white is "never a panel ground". Recommend Navy Lift cards with Ghost text, keeping the quote mark in vivid teal.
+- **White testimonial cards.** Resolved by section 8: white is now a sanctioned surface, so the white cards stay.
 - **Zebra opacity disagreement.** Three different figures across the brand page (10 to 20%), the philosophy document (8 to 15%) and the old CSS (5 to 8%). Settles itself once section 5 is decided.
+
+## 8. More white: navy and white share the page
+
+**Decided 11 December 2026.** An all-dark site read as heavy and less approachable for a sector audience. The site now alternates:
+
+| Surface | Background | Used for |
+| --- | --- | --- |
+| Hero, page heroes | Midnight Navy `#080F1E` | Opening statement on every page |
+| Content sections (`.section`, `.section-sm`) | White `#FFFFFF` | Reading, cards, steps, resources |
+| Tinted step (`.section-cream2`) | Ghost `#EEF8F7` | A second light tone; cards inside turn white |
+| Feature bands (`.section-plum`), footer | Navy Card `#0E1C35`, `#060B16` | Quotes, newsletter, close of page |
+| Gradient panels, featured tier, CTA banners | Brand gradient / navy | Dark islands inside light sections |
+
+Still no lines. On white, cards separate by the Ghost tint and a soft navy shadow (6 to 14% opacity, not the black shadows used on navy).
+
+Contrast rules on light grounds: body text Midnight Navy, secondary text Slate `#3B4A5E`, links, eyebrows and accent text in Ocean `#0E7FA8` (vivid teal as text fails contrast on white). Teal button fills stay vivid teal with navy text.
+
+How it is built: `styles.css` re-scopes the Deep Signal tokens inside light sections (`--ghost` becomes the text colour, `--navy-card` becomes the tint), so every component follows without its own light variant. Dark islands restore the dark tokens.

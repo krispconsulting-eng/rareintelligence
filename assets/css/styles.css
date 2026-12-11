@@ -1,7 +1,8 @@
 /* =================================================================
    Rare Intelligence — styles.css
    Components & layout, built on the Deep Signal tokens (brand.css).
-   Dark navy field · one teal accent per view · gradient as punctuation.
+   Navy heroes and bands, white content sections · one teal accent per view
+   · gradient as punctuation.
    No lines: surfaces separate by navy tone + shadow, never borders or rules.
    ================================================================= */
 
@@ -136,20 +137,18 @@ section { position: relative; }
   letter-spacing: -0.01em;
 }
 .brand:hover { color: var(--ghost); }
-/* The RI badge — gradient disc + vivid-teal ring */
+/* The RI badge: gradient disc, no ring (no lines) */
 .brand .mark {
   position: relative;
   width: 40px; height: 40px;
   border-radius: 50%;
   background: var(--grad-hero);
-  border: 2px solid var(--vivid-teal);
   display: grid; place-items: center;
   color: var(--ghost);
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 0.95rem;
   letter-spacing: 0.02em;
-  box-shadow: 0 0 0 3px rgba(0, 201, 177, 0.12);
   overflow: hidden;
 }
 .brand .mark span { transform: translateY(-1px); }
@@ -157,7 +156,7 @@ section { position: relative; }
    When the img loads it covers the badge and hides the RI; if it errors,
    onerror removes it and the RI monogram shows through. */
 .brand .mark .mark-img {
-  position: absolute; inset: -2px;
+  position: absolute; inset: 0;
   width: calc(100% + 4px); height: calc(100% + 4px);
   object-fit: cover; border-radius: 50%;
   background: var(--midnight-navy);
@@ -579,3 +578,69 @@ section { position: relative; }
   .hero-mascot, .hero-mascot:hover { animation: none; transition: none; }
   .btn-orb .orb { transition: none; }
 }
+
+/* =================================================================
+   Light surfaces · more white
+   Hero, gradient bands (.section-plum), CTA banners and footer stay navy.
+   Content sections turn white; .section-cream2 steps to a pale tint.
+   Done by re-scoping the Deep Signal tokens, so components follow
+   without per-component rules. Still no lines: tone and soft shadow only.
+   ================================================================= */
+main > .section:not(.section-plum):not(.tdeck-section),
+main > .section-sm {
+  --ghost:      #080F1E;   /* text: midnight navy */
+  --warm-grey:  #3B4A5E;   /* secondary text: slate, AA on white and tint */
+  --cool-grey:  #3B4A5E;
+  --aqua:       #0E7FA8;   /* links: ocean */
+  --seafoam:    #0E7FA8;   /* eyebrows, labels */
+  --vivid-teal: #0E7FA8;   /* teal as text fails contrast on white; ocean instead */
+  --navy-card:  #EEF8F7;   /* card: pale tint on white */
+  --navy-lift:  #E3F1EF;   /* raised / hover */
+  --shadow-sm:  0 2px 10px rgba(8, 15, 30, 0.06);
+  --shadow-md:  0 18px 44px rgba(8, 15, 30, 0.10);
+  --shadow-lg:  0 30px 70px rgba(8, 15, 30, 0.14);
+  /* legacy aliases resolve at :root, so restate them here */
+  --ink: #080F1E; --white: #080F1E; --muted: #3B4A5E;
+  --gold: #0E7FA8; --coral: #0E7FA8; --mint: #0E7FA8; --violet-600: #0E7FA8;
+  --cream: #FFFFFF; --cream-200: #EEF8F7; --plum: #E3F1EF;
+  background: #FFFFFF;
+  color: var(--ghost);
+}
+/* Tinted step: the page goes pale, cards go white */
+main > .section-cream2 { background: #EEF8F7; --navy-card: #FFFFFF; --navy-lift: #FFFFFF; }
+main > .section-cream2 .card,
+main > .section-cream2 .step,
+main > .section-cream2 .tier { background: #FFFFFF; }
+main > .section-cream2 .card:hover,
+main > .section-cream2 .step:hover { background: #FFFFFF; box-shadow: var(--shadow-md); }
+
+/* Buttons keep the true teal fill on light grounds */
+main > .section:not(.section-plum) .btn-primary,
+main > .section:not(.section-plum) .btn-coral { background: #00C9B1; color: #080F1E; }
+main > .section:not(.section-plum) .btn-primary:hover,
+main > .section:not(.section-plum) .btn-coral:hover { background: #3DD6C8; color: #080F1E; }
+main > .section:not(.section-plum) .btn-ghost { background: rgba(8, 15, 30, 0.06); color: #080F1E; }
+main > .section:not(.section-plum) .btn-ghost:hover { background: rgba(14, 127, 168, 0.12); color: #0E7FA8; }
+main > .section:not(.section-plum) .btn-light { background: #080F1E; color: #EEF8F7; }
+main > .section:not(.section-plum) .btn-light:hover { background: #152844; color: #EEF8F7; }
+main > .section:not(.section-plum) .tier .badge,
+main > .section:not(.section-plum) .tier .tag { background: #00C9B1; color: #080F1E; }
+
+/* Inputs on light */
+main > .section:not(.section-plum) .newsletter input { background: #FFFFFF; color: #080F1E; box-shadow: var(--shadow-sm); }
+main > .section-cream2 .newsletter input { background: #FFFFFF; }
+main > .section:not(.section-cream2):not(.section-plum) .card .newsletter input { background: #FFFFFF; }
+
+/* Dark islands inside light sections keep the dark tokens */
+main > :is(.section, .section-sm) :is(.split-media, .tier.featured, .cta-banner, .colorways, .logo-sheet, .logo-grid) {
+  --ghost: #EEF8F7; --warm-grey: #8BA8A5; --cool-grey: #8BA8A5;
+  --aqua: #3DD6C8; --seafoam: #80EAD8; --vivid-teal: #00C9B1;
+  --navy-card: #0E1C35; --navy-lift: #152844;
+  --ink: #EEF8F7; --white: #EEF8F7; --muted: #8BA8A5;
+  --gold: #80EAD8; --coral: #00C9B1; --mint: #00C9B1; --violet-600: #3DD6C8;
+  color: var(--ghost);
+}
+main > .section .tier.featured { background: linear-gradient(170deg, #1E3A5F, #152844); }
+/* Inside dark islands, buttons return to their dark-ground styles */
+main > :is(.section, .section-sm) .cta-banner .btn-light { background: #EEF8F7; color: #080F1E; }
+main > :is(.section, .section-sm) .cta-banner .btn-light:hover { background: #C2F5EE; color: #080F1E; }

@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Rare Intelligence · visual directions v1</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Archivo:wght@500;800;900&family=Manrope:wght@500;700;800&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#E9E9E6;font-family:Inter,sans-serif;color:#111}
+.board{width:1440px;margin:0 auto 80px;background:#fff}
+.meta{padding:56px 72px 40px;background:#E9E9E6}
+.meta .tag{font:500 12px 'JetBrains Mono';letter-spacing:.18em;text-transform:uppercase;color:#555}
+.meta h1{font:800 44px Manrope;margin:8px 0 6px;letter-spacing:-.02em}
+.meta p{max-width:900px;font-size:17px;line-height:1.6;color:#333;margin:0}
+.hero{height:620px;position:relative;overflow:hidden;padding:36px 72px}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.nav ul{display:flex;gap:36px;list-style:none;margin:0;padding:0;font-size:15px}
+.hero .copy{position:absolute;left:72px;bottom:72px;max-width:980px}
+.sec{padding:120px 72px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:64px}
+.kit{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:0}
+.kit>div{padding:48px 56px;min-height:300px}
+.chips{display:flex;gap:10px;margin-top:18px}.chip{width:84px}.chip i{display:block;height:84px;border-radius:6px}.chip small{display:block;font:500 10px 'JetBrains Mono';margin-top:6px;color:#555}
+.lab{font:500 11px 'JetBrains Mono';letter-spacing:.18em;text-transform:uppercase}
+
+/* ===== A · EDITORIAL AUTHORITY ===== */
+.A .hero{background:#0E1726;color:#F6F4EF}
+.A .logo{font:600 26px Fraunces;letter-spacing:-.01em}.A .logo b{color:#3D6BFF;font-weight:600}
+.A .nav ul{color:#C9CDD6}
+.A .hero h2{font:500 104px/0.98 Fraunces;letter-spacing:-.03em;margin:0 0 28px}
+.A .hero h2 em{font-style:italic;color:#9DB4FF}
+.A .hero p{font-size:21px;line-height:1.5;color:#C9CDD6;max-width:620px;margin:0 0 36px}
+.A .btn{display:inline-block;background:#F6F4EF;color:#0E1726;padding:16px 28px;font-weight:600;font-size:15px}
+.A .sec{background:#F6F4EF}
+.A .sec .lab{color:#2A4FD6}.A .sec h3{font:500 60px/1.05 Fraunces;letter-spacing:-.02em;margin:14px 0 0;max-width:900px}
+.A .grid3 h4{font:600 26px Fraunces;margin:0 0 12px}.A .grid3 p{color:#454B57;line-height:1.65;font-size:17px;margin:0}
+.A .grid3 .n{font:500 13px 'JetBrains Mono';color:#2A4FD6;display:block;margin-bottom:22px}
+
+/* ===== B · SWISS SIGNAL ===== */
+.B .hero{background:#F2F2EF;color:#0A0A0A;height:720px}
+.B .logo{font:900 20px/0.95 Archivo;letter-spacing:-.01em;text-transform:uppercase}
+.B .logo span{display:inline-block;width:12px;height:12px;background:#C6F432;margin-left:4px}
+.B .hero h2{font:900 132px/0.88 Archivo;letter-spacing:-.045em;margin:0 0 28px;text-transform:none}
+.B .hero h2 mark{background:#C6F432;color:#0A0A0A;padding:0 10px}
+.B .hero p{font-size:20px;line-height:1.5;max-width:560px;margin:0;color:#2B2B2B}
+.B .hero .side{position:absolute;right:72px;bottom:72px;text-align:right}
+.B .hero .side b{font:900 120px/1 Archivo;letter-spacing:-.04em;display:block}
+.B .sec{background:#0A0A0A;color:#F2F2EF}
+.B .sec .lab{color:#C6F432}.B .sec h3{font:800 72px/0.95 Archivo;letter-spacing:-.035em;margin:14px 0 0;max-width:1000px}
+.B .grid3 h4{font:800 28px Archivo;margin:0 0 12px;letter-spacing:-.02em}.B .grid3 p{color:#B5B5B0;line-height:1.6;font-size:17px;margin:0}
+.B .grid3 .n{font:900 64px Archivo;color:#C6F432;display:block;margin-bottom:12px;letter-spacing:-.04em}
+.B .btn{display:inline-block;background:#0A0A0A;color:#F2F2EF;padding:18px 30px;font:800 15px Archivo;margin-top:32px}
+
+/* ===== C · LUMINOUS INTELLIGENCE ===== */
+.C .hero{background:radial-gradient(900px 520px at 78% 30%,rgba(116,92,255,.55),transparent 60%),radial-gradient(700px 480px at 95% 90%,rgba(46,214,200,.45),transparent 60%),#0B0A1F;color:#F4F3FF}
+.C .logo{font:800 24px Manrope;letter-spacing:-.03em}.C .logo i{display:inline-block;width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#7A5CFF,#2ED6C8);margin-left:3px;vertical-align:2px}
+.C .nav ul{color:#B9B6DA}
+.C .hero h2{font:800 96px/1 Manrope;letter-spacing:-.045em;margin:0 0 26px}
+.C .hero h2 span{background:linear-gradient(90deg,#A08CFF,#2ED6C8);-webkit-background-clip:text;color:transparent}
+.C .hero p{font-size:21px;line-height:1.5;color:#C9C6EA;max-width:600px;margin:0 0 34px}
+.C .btn{display:inline-block;background:#F4F3FF;color:#0B0A1F;padding:16px 28px;font:700 15px Manrope;border-radius:999px}
+.C .sec{background:#fff}
+.C .sec .lab{color:#5B3FE6}.C .sec h3{font:800 60px/1.02 Manrope;letter-spacing:-.04em;margin:14px 0 0;max-width:900px;color:#0B0A1F}
+.C .grid3>div{background:#F5F4FB;border-radius:24px;padding:36px}
+.C .grid3 h4{font:800 24px Manrope;margin:0 0 10px;letter-spacing:-.02em}.C .grid3 p{color:#4A4766;line-height:1.6;font-size:16px;margin:0}
+.C .grid3 .ic{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#7A5CFF,#2ED6C8);margin-bottom:28px}
+</style></head><body>
+
+<!-- A -->
+<section class="board A">
+ <div class="meta"><div class="tag">Direction A · Safe end of bold</div><h1>Editorial Authority</h1>
+ <p>Theme: <b>composed, authoritative intelligence</b>. The strategy-firm register, with a third of the density: a serif display face, ink and paper, one confident blue. It reads as an institution that publishes. Motion is slow and editorial: headlines set in line by line, and figures count up.</p></div>
+ <div class="hero"><div class="nav"><div class="logo">Rare Intelligence<b>.</b></div><ul><li>Intelligence</li><li>Education</li><li>Programmes</li><li>About</li></ul></div>
+  <div class="copy"><h2>The rare disease sector, <em>understood.</em></h2><p>Independent intelligence and education across science, policy, community and emerging technology.</p><span class="btn">Read the latest briefing</span></div></div>
+ <div class="sec"><div class="lab">What we do</div><h3>Knowledge, insight and the capability to act on both.</h3>
+  <div class="grid3"><div><span class="n">01 · Knowledge</span><h4>Intelligence briefings</h4><p>Sourced analysis of what has changed in science, regulation and access, and what it means.</p></div>
+  <div><span class="n">02 · Insight</span><h4>Publications</h4><p>Long-form work connecting evidence, policy and community experience in one view.</p></div>
+  <div><span class="n">03 · Capability</span><h4>Masterclasses and programmes</h4><p>Training that teams leave able to use, from HTA literacy to responsible AI.</p></div></div></div>
+ <div class="kit"><div style="background:#0E1726;color:#F6F4EF"><div class="lab" style="color:#9DB4FF">Palette</div><div class="chips"><div class="chip"><i style="background:#0E1726"></i><small style="color:#C9CDD6">Ink #0E1726</small></div><div class="chip"><i style="background:#F6F4EF"></i><small style="color:#C9CDD6">Paper #F6F4EF</small></div><div class="chip"><i style="background:#2A4FD6"></i><small style="color:#C9CDD6">Blue #2A4FD6</small></div><div class="chip"><i style="background:#9DB4FF"></i><small style="color:#C9CDD6">Sky #9DB4FF</small></div></div></div>
+ <div style="background:#F6F4EF"><div class="lab" style="color:#2A4FD6">Type</div><div style="font:500 54px/1 Fraunces;margin-top:16px">Fraunces</div><div style="color:#454B57;margin-top:6px">Display · editorial serif</div><div style="font:500 30px Inter;margin-top:24px">Inter</div><div style="color:#454B57;margin-top:4px">Text and interface</div></div>
+ <div style="background:#fff"><div class="lab" style="color:#2A4FD6">Logo idea</div><div style="font:600 38px Fraunces;margin-top:40px;letter-spacing:-.01em">Rare Intelligence<span style="color:#2A4FD6">.</span></div><p style="color:#454B57;font-size:15px;line-height:1.6">A serif wordmark closed with a blue full stop: a statement, not a slogan. Monogram: "RI." on ink.</p></div></div>
+</section>
+
+<!-- B -->
+<section class="board B">
+ <div class="meta"><div class="tag">Direction B · Boldest</div><h1>Swiss Signal</h1>
+ <p>Theme: <b>exact, confident clarity</b>. Oversized grotesque type, a strict grid, near-monochrome, and a single electric highlight. It's uncompromising and unlike anything in health, so it is memorable. Motion is kinetic but disciplined: words slide in on the grid, highlights wipe across, and numbers roll.</p></div>
+ <div class="hero"><div class="nav"><div class="logo">Rare<br>Intelligence<span></span></div><ul><li>Intelligence</li><li>Education</li><li>Programmes</li><li>About</li></ul></div>
+  <div class="copy"><h2>Rare disease.<br><mark>Clearly.</mark></h2><p>Independent intelligence and education for the whole rare disease sector.</p></div>
+  <div class="side"><b>300M</b><span style="font:500 13px 'JetBrains Mono'">PEOPLE LIVING WITH A RARE DISEASE · [SOURCE]</span></div></div>
+ <div class="sec"><div class="lab">What we do</div><h3>Knowledge. Insight. Capability.</h3>
+  <div class="grid3"><div><span class="n">01</span><h4>Briefings</h4><p>What changed in science, regulation and access, and what it means for you.</p></div>
+  <div><span class="n">02</span><h4>Publications</h4><p>Evidence, policy and community experience, connected.</p></div>
+  <div><span class="n">03</span><h4>Masterclasses</h4><p>Practical capability, from HTA literacy to responsible AI.</p></div></div><span class="btn" style="background:#C6F432;color:#0A0A0A">Work with us →</span></div>
+ <div class="kit"><div style="background:#0A0A0A;color:#F2F2EF"><div class="lab" style="color:#C6F432">Palette</div><div class="chips"><div class="chip"><i style="background:#0A0A0A"></i><small style="color:#B5B5B0">Black #0A0A0A</small></div><div class="chip"><i style="background:#F2F2EF"></i><small style="color:#B5B5B0">Bone #F2F2EF</small></div><div class="chip"><i style="background:#C6F432"></i><small style="color:#B5B5B0">Signal #C6F432</small></div><div class="chip"><i style="background:#6B6B66"></i><small style="color:#B5B5B0">Grey #6B6B66</small></div></div></div>
+ <div style="background:#F2F2EF"><div class="lab" style="color:#0A0A0A">Type</div><div style="font:900 60px/1 Archivo;margin-top:16px;letter-spacing:-.04em">Archivo</div><div style="color:#444;margin-top:6px">Display · heavy grotesque</div><div style="font:500 30px Inter;margin-top:24px">Inter</div><div style="color:#444;margin-top:4px">Text and interface</div></div>
+ <div style="background:#fff"><div class="lab">Logo idea</div><div style="font:900 40px/0.92 Archivo;margin-top:36px;text-transform:uppercase;letter-spacing:-.02em">Rare<br>Intelligence<span style="display:inline-block;width:18px;height:18px;background:#C6F432;margin-left:6px"></span></div><p style="color:#444;font-size:15px;line-height:1.6">A stacked heavy wordmark with a signal block. The block becomes the system's highlighter.</p></div></div>
+</section>
+
+<!-- C -->
+<section class="board C">
+ <div class="meta"><div class="tag">Direction C · Contemporary tech</div><h1>Luminous Intelligence</h1>
+ <p>Theme: <b>bright, forward intelligence</b>. Deep ink-violet grounds with a living violet-to-aqua light, white reading sections and soft rounded surfaces. It signals AI innovation and the future of medicine without clichés. Motion is fluid: light fields drift slowly, cards rise, and the gradient sweeps across headings.</p></div>
+ <div class="hero"><div class="nav"><div class="logo">rare intelligence<i></i></div><ul><li>Intelligence</li><li>Education</li><li>Programmes</li><li>About</li></ul></div>
+  <div class="copy"><h2>Intelligence for the <span>rare disease</span> sector.</h2><p>Independent analysis and practical education across science, policy, community and emerging technology.</p><span class="btn">Explore briefings →</span></div></div>
+ <div class="sec"><div class="lab">What we do</div><h3>Knowledge. Insight. Capability.</h3>
+  <div class="grid3"><div><div class="ic"></div><h4>Briefings</h4><p>Sourced analysis of what changed, and what it means for you.</p></div>
+  <div><div class="ic"></div><h4>Publications</h4><p>Evidence, policy and community experience in one view.</p></div>
+  <div><div class="ic"></div><h4>Masterclasses</h4><p>Capability your team can use, from HTA literacy to responsible AI.</p></div></div></div>
+ <div class="kit"><div style="background:#0B0A1F;color:#F4F3FF"><div class="lab" style="color:#A08CFF">Palette</div><div class="chips"><div class="chip"><i style="background:#0B0A1F"></i><small style="color:#B9B6DA">Ink #0B0A1F</small></div><div class="chip"><i style="background:#7A5CFF"></i><small style="color:#B9B6DA">Violet #7A5CFF</small></div><div class="chip"><i style="background:#2ED6C8"></i><small style="color:#B9B6DA">Aqua #2ED6C8</small></div><div class="chip"><i style="background:#F5F4FB"></i><small style="color:#B9B6DA">Mist #F5F4FB</small></div></div></div>
+ <div style="background:#F5F4FB"><div class="lab" style="color:#5B3FE6">Type</div><div style="font:800 56px/1 Manrope;margin-top:16px;letter-spacing:-.04em">Manrope</div><div style="color:#4A4766;margin-top:6px">Display · geometric sans</div><div style="font:500 30px Inter;margin-top:24px">Inter</div><div style="color:#4A4766;margin-top:4px">Text and interface</div></div>
+ <div style="background:#fff"><div class="lab" style="color:#5B3FE6">Logo idea</div><div style="font:800 38px Manrope;margin-top:40px;letter-spacing:-.03em">rare intelligence<i style="display:inline-block;width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#7A5CFF,#2ED6C8);margin-left:4px"></i></div><p style="color:#4A4766;font-size:15px;line-height:1.6">A lowercase wordmark with a light point: a signal emerging. The point animates as a soft pulse on load only.</p></div></div>
+</section>
+</body></html>

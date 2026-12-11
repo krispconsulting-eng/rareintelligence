@@ -3,7 +3,7 @@
 A polished, responsive marketing site for **Rare Intelligence** — AI for rare-disease
 leaders, built on AI, clinical evidence and lived experience.
 
-> *Rare by nature. Intelligent by design.*
+> *Knowledge. Insight. Capability.*
 
 The visual system is the **"Deep Signal"** identity defined in the official
 *Rare Intelligence · Brand Guidelines v1.0* (KrispConsulting, 2026): a disciplined
