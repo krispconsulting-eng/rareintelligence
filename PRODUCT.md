@@ -9,8 +9,8 @@ brand
 Rare Intelligence is a specialist intelligence, education and capacity-building initiative for the rare disease sector, with an Australian perspective and a global outlook. An initiative of Kris Pierce Consulting.
 
 - **Brand statement:** Knowledge. Insight. Capability.
-- **Tagline:** Rare disease intelligence, education, AI innovation and sector capacity building.
-- **Primary positioning:** Specialist intelligence and professional development.
+- **Tagline:** Independent analysis and education for the rare disease sector.
+- **Primary positioning:** Specialist analysis and professional development.
 
 The full approved profile copy is in `LINKEDIN-COMPANY-PAGE.md`. Treat it as the source of truth for positioning language.
 
@@ -29,7 +29,7 @@ They come for independent analysis and professional development across science, 
 
 ## Product Purpose
 
-Specialist intelligence briefings, publications, masterclasses, tailored training, workshops and commissioned education programmes that help individuals and organisations navigate complexity, strengthen their capabilities and participate effectively in an evolving rare disease landscape.
+Specialist briefings, publications, masterclasses, tailored training, workshops and commissioned education programmes that help individuals and organisations navigate complexity, strengthen their capabilities and participate effectively in an evolving rare disease landscape.
 
 Areas of expertise:
 

@@ -13,14 +13,14 @@ Source of truth for the LinkedIn company page. Copy each field as written. Chara
 | Organisation type | Privately Held |
 | Location | Australia |
 | Brand statement | Knowledge. Insight. Capability. |
-| Primary positioning | Specialist intelligence and professional development |
+| Primary positioning | Specialist analysis and professional development |
 
 ## Tagline
 
-81 of 120 characters.
+63 of 120 characters.
 
 ```
-Rare disease intelligence, education, AI innovation and sector capacity building.
+Independent analysis and education for the rare disease sector.
 ```
 
 ## About / Overview

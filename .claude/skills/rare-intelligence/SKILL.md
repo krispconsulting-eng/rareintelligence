@@ -1,11 +1,11 @@
 ---
 name: rare-intelligence
-description: Brand voice and visual system for Rare Intelligence, the rare disease intelligence and education initiative of Kris Pierce Consulting. Use for ANY Rare Intelligence asset - website copy or pages, LinkedIn posts and images, intelligence briefings, reports, slide decks, masterclass and training material, proposals, emails, newsletters, social graphics, statistic tiles and charts. Triggers on "Rare Intelligence", "RI brand", "rareintelligence", "briefing", "Knowledge. Insight. Capability." Do NOT use for Kris Pierce Consulting, krispierce.com.au or SCN2A Australia content, which have their own voices.
+description: Brand voice and visual system for Rare Intelligence, the independent rare disease analysis and education initiative of Kris Pierce Consulting. Use for ANY Rare Intelligence asset - website copy or pages, LinkedIn posts and images, briefings, reports, slide decks, masterclass and training material, proposals, emails, newsletters, social graphics, statistic tiles and charts. Triggers on "Rare Intelligence", "RI brand", "rareintelligence", "briefing", "Knowledge. Insight. Capability." Do NOT use for Kris Pierce Consulting, krispierce.com.au or SCN2A Australia content, which have their own voices.
 ---
 
 # Rare Intelligence brand
 
-Rare Intelligence is an independent intelligence and education initiative for the whole rare disease sector. This skill makes anything produced for it sound and look like one organisation.
+Rare Intelligence is an independent analysis and education initiative for the whole rare disease sector. This skill makes anything produced for it sound and look like one organisation.
 
 **Scope.** Rare Intelligence only. Never borrow the Kris Pierce Consulting or SCN2A Australia voice, colours or logos. The only link to the parent is the endorsement line, "An initiative of Kris Pierce Consulting", used in footers, About sections and formal documents, never in headlines.
 
@@ -26,9 +26,13 @@ Rare Intelligence is an independent intelligence and education initiative for th
 Authoritative, independent, clear, specific, calm, grounded, practical, forward-looking. Never academic, salesy, alarmist, sentimental or excited about AI.
 
 **Brand statement:** Knowledge. Insight. Capability. Always three words, three full stops, title case.
-- Knowledge: independent intelligence
+- Knowledge: independent analysis
 - Insight: whole-system understanding
 - Capability: practical learning
+
+**Descriptor:** Independent analysis and education for the rare disease sector.
+
+**"Intelligence" appears only in the name.** Never use it to describe the work: say analysis, briefings, evidence or education. "Artificial intelligence" as a subject is fine.
 
 **Speak as "we".** Kris appears as named proof on About and founder material, not in product copy.
 
@@ -49,6 +53,7 @@ Authoritative, independent, clear, specific, calm, grounded, practical, forward-
 |---|---|
 | transformative, revolutionary, game-changing, groundbreaking | say what changed, and by how much |
 | leverage, synergy, unlock, empower, seamless, cutting-edge, powerful, supercharge | use, combine, enable, simple, new |
+| intelligence (describing the work) | analysis, briefings, evidence, education |
 | stakeholders | name them: patients, sponsors, assessors, clinicians |
 | AI-powered (as a selling point) | say what the tool does |
 | suffering from, victims, battling | living with, affected by |
@@ -89,7 +94,7 @@ Website: short sections, one idea each. LinkedIn: 80 to 200 words, lead with the
 
 ## Visual system
 
-**Theme:** composed, authoritative intelligence. Type, colour and space carry the brand. No decoration.
+**Theme:** composed and authoritative. Type, colour and space carry the brand. No decoration.
 
 ### Two rules above all
 

@@ -51,11 +51,13 @@ Always written as three words, three full stops, title case. Each word maps to a
 
 | Word | Pillar | What we say about it |
 | --- | --- | --- |
-| Knowledge | Independent intelligence | Accurate, current, sourced analysis of science, policy and access |
+| Knowledge | Independent analysis | Accurate, current, sourced analysis of science, policy and access |
 | Insight | Whole-system understanding | What science, regulators, communities and technology mean for each other |
 | Capability | Practical learning | Training people leave able to use, not just understand |
 
-**Descriptor:** Rare disease intelligence, education, AI innovation and sector capacity building.
+**Descriptor:** Independent analysis and education for the rare disease sector.
+
+**The word "intelligence" appears only in the name** (Kris, 11 December 2026). Never use it to describe the work. Say analysis, briefings, evidence or education. "Artificial intelligence" as a subject is unaffected.
 
 **Endorsement:** An initiative of Kris Pierce Consulting. Used in footers, the About section and formal documents. Never in headlines.
 
@@ -106,7 +108,7 @@ Independence and plain English never move.
 | --- | --- | --- |
 | Website | Short sections; one idea per block | Confident, sparse. Headlines are statements, not puns. |
 | LinkedIn | 80 to 200 words; one insight per post | Lead with the finding. End with what it means, not "Thoughts?" Any sponsored programme or post names the sponsor in the first line. |
-| Intelligence briefings | Structured: what happened, why it matters, what to do | Most neutral register. Every claim sourced. |
+| Briefings | Structured: what happened, why it matters, what to do | Most neutral register. Every claim sourced. |
 | Publications | Long form | Measured, evidence-led, clearly signposted |
 | Masterclasses and training | Spoken and slide | Warmer and more conversational; still precise |
 | Proposals | Plain, outcome-led | State scope, outcomes and independence terms up front |
@@ -138,6 +140,7 @@ Independence and plain English never move.
 | --- | --- | --- |
 | transformative, revolutionary, game-changing, groundbreaking | Hype | Say what changed and by how much |
 | leverage, synergy, unlock, empower, seamless, cutting-edge | Jargon or hype | use, combine, enable, simple, new |
+| intelligence (to describe the work) | Vague; reserved for the name | analysis, briefings, evidence, education |
 | stakeholders | Vague | Name them: patients, sponsors, assessors, clinicians |
 | "AI-powered" as a selling point | Markets AI as magic | Say what the tool does |
 | "suffering from", "victims", "battling" | Deficit framing | "living with", "affected by" |
@@ -190,7 +193,7 @@ Rules:
 > "Rare by nature. Intelligent by design. Putting AI to work for the rare disease community, practically, calmly, without hype."
 
 **On voice:**
-> "Rare disease intelligence and education for the whole sector. Independent analysis of science, policy and technology, and the training to act on it."
+> "Independent analysis and education for the rare disease sector: science, policy and technology, and the training to act on it."
 
 ---
 
@@ -257,4 +260,4 @@ Each question is listed with its priority and a recommendation.
 4. **Independence and conflict-of-interest policy (High).** Recommendation: write and publish it before launch. Several publishing gates depend on it.
 5. **Trademark (High).** Run an IP Australia search on "Rare Intelligence" before investing in the identity.
 6. **Dry humour (Low).** A May source allowed it occasionally. Recommendation: allowed in talks and LinkedIn; never in briefings or publications.
-7. **LinkedIn industry field (Low).** "Professional Training and Coaching" undersells the intelligence offer. Recommendation: review the options LinkedIn offers.
+7. **LinkedIn industry field (Low).** "Professional Training and Coaching" undersells the analysis offer. Recommendation: review the options LinkedIn offers.

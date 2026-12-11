@@ -17,7 +17,7 @@ Nothing from the previous visual system carries forward. Deep Signal, the teal, 
 
 ## 1. Theme
 
-**Composed, authoritative intelligence.**
+**Composed and authoritative.**
 
 The strategy-firm register, white-led, with a third of the density. Instrument Serif gives it presence and Geist gives it clarity. There is one confident blue, and Ink is used once per page. The bold device is a single very large, sourced statistic.
 
