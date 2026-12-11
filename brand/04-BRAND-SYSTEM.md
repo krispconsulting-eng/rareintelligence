@@ -1,12 +1,12 @@
 # Rare Intelligence · Brand system v1
 
-**Status:** APPROVED as v1 by Kris, 11 December 2026. Next: step 2, the logo.
+**Status:** APPROVED as v1 by Kris, 11 December 2026. Logo (step 2): Route B chosen by Kris, 11 December 2026; final files in `brand/logo/`, awaiting sign-off.
 **Decisions so far (Kris, 11 December 2026):**
 - Direction A, Editorial Authority, with Direction B's oversized statistic.
 - Type option 2: Instrument Serif with Geist.
 - White-led balance, in line with the McKinsey and BCG reference.
 
-**Logo:** not designed yet. It is step 2 and will be designed against this system once it is approved. Every logo position in the mock-ups is a marked placeholder.
+**Logo:** Route B, an italic Blue "Rare" and a roman Ink "Intelligence". See section 10. The dot field from Route D is kept as a supporting graphic, the signal (section 11), and is never part of the logo.
 
 **Visual reference:** `brand/system/brand-system.html` and its nine `brand-system-*.png` pages
 **Voice:** `brand/03-BRAND-VOICE.md`
@@ -156,9 +156,38 @@ No photographs have been commissioned or licensed. Image briefs come with the we
 | Reports and briefings | A4 | White cover with statistic; Ink back cover; serif headings, Geist body |
 | Email signature | HTML | Name in Geist 600, role in Slate, logo image, no lines |
 
-Logo-dependent specifications, such as the favicon, the LinkedIn avatar and cover, and clear space, come with step 2.
+LinkedIn avatar: `ri-icon-ink.svg`, shown in a circle. LinkedIn cover: Paper, primary logo left, signal right. Favicon: `ri-favicon.svg`.
 
-## 10. CSS tokens
+## 10. Logo
+
+The logo is the name, set in Instrument Serif: "Rare" in italic Blue, "Intelligence" in roman Ink. It applies the headline rule (the italic carries the emphasis) to the name itself, so logo and page speak the same way. It is drawn as outlines, never typed as live text.
+
+| File | Use |
+|---|---|
+| `ri-logo-primary.svg` | Default, on White or Paper |
+| `ri-logo-reversed.svg` | On Ink: Sky and Paper |
+| `ri-logo-small.svg`, `-small-reversed.svg` | Below 200 px wide (website header, email signature, slide footers). Wider letter spacing so it doesn't clog |
+| `ri-logo-stacked.svg`, `-stacked-reversed.svg` | Square or tall spaces |
+| `ri-logo-endorsed.svg`, `-endorsed-reversed.svg` | With "An initiative of Kris Pierce Consulting": proposals, contracts, About page |
+| `ri-logo-mono-ink.svg`, `-mono-white.svg` | One-colour print and partner logo strips |
+| `ri-icon-ink.svg`, `-blue.svg`, `-white.svg` | The italic R alone: avatars, app icons |
+| `ri-favicon.svg`, `ri-app-icon-maskable.svg` | Browser tab and home-screen icon |
+
+Transparent PNGs of every file are in `brand/logo/png/`. The full sheet is `brand/logo/logo-sheet.html`.
+
+**Clear space:** the height of the italic R on every side. **Minimum size:** primary 200 px or 50 mm wide; small version 120 px or 30 mm; below that, use the icon (16 px minimum).
+
+**Colour pairs:** Blue and Ink on White, Paper or Stone. Sky and Paper on Ink or Ink 2. Single colour Ink, or single colour White on Ink or Blue. Nothing else.
+
+**Never:** swap the colours between the words; set both words in italic; recolour outside the pairs above; stretch, rotate, outline or add effects; place it on photographs without a solid panel; put the signal next to it as if it were a symbol.
+
+## 11. The signal
+
+A field of quiet dots with one in Blue (Sky on Ink). Rare is the one that differs; intelligence is noticing it. This came from logo Route D, which failed as a logo at small sizes but works well large.
+
+Use it on LinkedIn covers, slide section dividers, report covers and event banners, at 200 px tall or more, usually bleeding off one edge. Dots are `#DAD6CC` on light and `#26324A` on Ink. Exactly one accent dot. Never behind text, never animated as a field (the accent dot may fade in once), never in the logo. Files: `brand/logo/ri-signal-pattern-light.svg`, `ri-signal-pattern-dark.svg`.
+
+## 12. CSS tokens
 
 ```css
 :root {
@@ -184,9 +213,10 @@ Logo-dependent specifications, such as the favicon, the LinkedIn avatar and cove
 }
 ```
 
-## 11. Open decisions
+## 13. Open decisions
 
-1. **Step 2: design the logo** against this system.
-2. **Zebra.** An earlier instruction kept the zebra for print and social. Your later answer was "nothing, fully fresh", so it's excluded. Confirm, or say where it belongs.
-3. **Trademark search** on "Rare Intelligence" before any logo is used publicly.
-4. **Photography:** commissioned, or licensed documentary stock.
+1. **Logo sign-off.** Route B is chosen; the final files need your approval.
+2. **Trademark search:** not done yet, by your decision. It's a risk: complete a search on "Rare Intelligence" (IP Australia, class 41 education and class 35/42 as relevant) before the logo is used publicly or printed.
+3. **Photography:** commissioned, or licensed documentary stock.
+
+Settled: no zebra, anywhere (Kris, 11 December 2026).
