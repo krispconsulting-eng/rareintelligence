@@ -49,6 +49,8 @@ Four pillars. Use the public names in copy.
 
 Internally the first pillar is called "Intelligence"; in public copy call it briefings and analysis.
 
+Subject areas the work covers: science and therapeutic pipelines; policy and access (regulation, HTA, treatment access); AI and digital capability; patient and community capability. How products and subject areas are presented together is still being decided: see `brand/02-POSITIONING.md` and ask before naming a pillar structure publicly.
+
 ### Hard rules
 
 - UK and Australian English: organisation, analyse, centre, programme.
