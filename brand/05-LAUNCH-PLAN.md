@@ -88,7 +88,8 @@ Things to add when the content exists. Each one waits for a trigger; none should
 
 | Add | Trigger | Notes |
 | --- | --- | --- |
-| **Photography** in place of the abstract renders in the hero, founder panel and tiles | First commissioned or licensed photos | Use the photography brief in the brand system (section 8). Tint towards Blue. Photo of Kris first. |
+| **Photography** in the hero, founder panel and programme tiles (currently colour and type) | First commissioned or licensed photos | Use the photography brief in the brand system (section 8). Tint towards Blue. Photo of Kris first. |
+| **Photos on the "What we follow" carousel** | Licensed or commissioned photos, one per area | Set each card's `data-photo` in index.html; the big word then hides behind the photo's glass panel. |
 | **Latest briefings row**: three cards, centre card larger, previous and next buttons | First monthly briefing published | Each card: image, glass panel with label, date and serif title. If it ever auto-plays, add a pause button (WCAG 2.2.2). |
 | **Work and impact row**: the active card widens to show a summary and button | First client work that can be named | Only with the client's permission. |
 | **Figure badges** on case-study cards (for example "3 programmes delivered") | Real, sourced results | Never estimated or rounded up. |

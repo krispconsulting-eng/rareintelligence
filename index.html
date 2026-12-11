@@ -46,7 +46,7 @@
   <!-- Hero -->
   <section class="hero" aria-labelledby="hero-h">
     <span id="top"></span>
-    <div class="hero-art" aria-hidden="true"></div>
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="wrap hero-inner">
       <div class="chip reveal" aria-hidden="true"><strong>300M+</strong>people living with<br>a rare disease</div>
       <p class="label reveal">Rare Intelligence</p>
@@ -61,13 +61,47 @@
     </div>
   </section>
 
-  <!-- Focus band -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Science</span><span>Policy</span><span>Access</span><span>Community</span><span>Genomics</span><span>Responsible AI</span>
-      <span>Science</span><span>Policy</span><span>Access</span><span>Community</span><span>Genomics</span><span>Responsible AI</span>
+  <!-- What we follow: centre-focus carousel -->
+  <section class="follow" aria-labelledby="follow-h">
+    <div class="wrap">
+      <p class="label center">What we follow</p>
+      <h2 id="follow-h" class="rl center">Six areas, <em>one view.</em></h2>
     </div>
-  </div>
+    <div class="carousel" id="carousel" aria-roledescription="carousel" aria-label="Areas we follow">
+      <ul class="car-track" id="car-track">
+        <li class="car-card car-blue" data-photo="">
+          <span class="car-word" aria-hidden="true">Science</span>
+          <span class="car-panel"><span class="car-label">Science</span><span class="car-text">Research, trials and the evidence behind new treatments.</span></span>
+        </li>
+        <li class="car-card car-ink" data-photo="">
+          <span class="car-word" aria-hidden="true">Policy</span>
+          <span class="car-panel"><span class="car-label">Policy</span><span class="car-text">Health technology assessment, regulation and government strategy.</span></span>
+        </li>
+        <li class="car-card car-sky" data-photo="">
+          <span class="car-word" aria-hidden="true">Access</span>
+          <span class="car-panel"><span class="car-label">Access</span><span class="car-text">How treatments reach people: funding, pricing and timing.</span></span>
+        </li>
+        <li class="car-card car-paper" data-photo="">
+          <span class="car-word" aria-hidden="true">Community</span>
+          <span class="car-panel"><span class="car-label">Community</span><span class="car-text">Patient organisations, carers and lived experience.</span></span>
+        </li>
+        <li class="car-card car-blue" data-photo="">
+          <span class="car-word" aria-hidden="true">Genomics</span>
+          <span class="car-panel"><span class="car-label">Genomics</span><span class="car-text">Diagnosis, newborn screening and genomic medicine.</span></span>
+        </li>
+        <li class="car-card car-ink" data-photo="">
+          <span class="car-word" aria-hidden="true">Responsible AI</span>
+          <span class="car-panel"><span class="car-label">Responsible AI</span><span class="car-text">Using AI well in research, care and organisations.</span></span>
+        </li>
+      </ul>
+    </div>
+    <div class="wrap car-controls">
+      <button class="car-btn" id="car-pause" type="button" aria-label="Pause carousel" aria-pressed="false"><span aria-hidden="true">&#10074;&#10074;</span></button>
+      <button class="car-btn" id="car-prev" type="button" aria-label="Previous area"><span aria-hidden="true">&larr;</span></button>
+      <button class="car-btn" id="car-next" type="button" aria-label="Next area"><span aria-hidden="true">&rarr;</span></button>
+      <p class="sr" id="car-live" aria-live="polite"></p>
+    </div>
+  </section>
 
   <!-- Who we are -->
   <section class="paper" id="who" aria-labelledby="who-h">
@@ -125,19 +159,22 @@
       <div class="tiles">
         <a class="tile tile-blue reveal" href="mailto:info@krispierce.com.au?subject=Rare%20Intelligence%3A%20interest%20in%20Intelligence">
           <span class="tile-num">01</span>
-          <span class="tile-body glass"><span class="tile-title">Intelligence</span>
+          <span class="tile-word" aria-hidden="true">Know.</span>
+          <span class="tile-body"><span class="tile-title">Intelligence</span>
           <span class="tile-text">Briefings and publications on rare disease science, policy and access: what changed, and what it means for you.</span>
           <span class="tile-cta pill">Register your interest <span aria-hidden="true">&rarr;</span></span></span>
         </a>
         <a class="tile tile-ink reveal" href="mailto:info@krispierce.com.au?subject=Rare%20Intelligence%3A%20interest%20in%20Education">
           <span class="tile-num">02</span>
-          <span class="tile-body glass"><span class="tile-title">Education</span>
+          <span class="tile-word" aria-hidden="true">Learn.</span>
+          <span class="tile-body"><span class="tile-title">Education</span>
           <span class="tile-text">Masterclasses, tailored training and workshops for teams and individuals working across the sector.</span>
           <span class="tile-cta pill">Register your interest <span aria-hidden="true">&rarr;</span></span></span>
         </a>
         <a class="tile tile-sky reveal" href="mailto:info@krispierce.com.au?subject=Rare%20Intelligence%3A%20interest%20in%20Capability">
           <span class="tile-num">03</span>
-          <span class="tile-body glass"><span class="tile-title">Capability</span>
+          <span class="tile-word" aria-hidden="true">Act.</span>
+          <span class="tile-body"><span class="tile-title">Capability</span>
           <span class="tile-text">Commissioned programmes that build lasting capability inside an organisation, including the responsible use of AI.</span>
           <span class="tile-cta pill">Register your interest <span aria-hidden="true">&rarr;</span></span></span>
         </a>

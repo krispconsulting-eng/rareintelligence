@@ -142,7 +142,7 @@ Easings: standard `cubic-bezier(0.2, 0, 0, 1)`; out `cubic-bezier(0.16, 1, 0.3, 
 
 **Charts:** use Ink, Blue and Sky, with Slate for context series. Label series directly. No gridlines beyond a faint baseline. Every chart carries its source.
 
-**Abstract imagery:** glass ribbons rendered in 3D in brand colours, used for anything conceptual and as the stand-in for photography until photos exist (Kris, 11 December 2026). Rendered in code with three.js, not by an AI image model, so they are exact brand colours and need no AI label. Files: `assets/img/abstract/`. Hero: ribbons right, calm left for type. Tiles: ribbons in the top half, clear lower half for the glass panel. No other illustration.
+**Abstract imagery:** none. 3D glass-ribbon renders were tried and retired the same day (Kris, 11 December 2026): one motif repeated read as wallpaper and as generic AI and tech styling. Until photography exists, type is the image: oversized italic serif words in brand colour on solid panels.
 
 No photographs have been commissioned or licensed yet.
 
@@ -204,7 +204,7 @@ The dot field (the signal) is retired (Kris, 11 December 2026). Layouts carry th
 
 ## 11a. Website style, v2 (11 December 2026)
 
-Kris asked for a more vibrant site in the register of bcg.com. The site now uses: a full-screen Ink hero with a slow Blue and Sky colour field; a Blue focus band; one corner radius, 16 px on panels, tiles and images, 8 px on small chips, with pill-shaped buttons and inputs; frosted-glass panels (about 70% Paper with background blur) over imagery; 3D glass-ribbon renders standing in for photography until photos exist; headlines revealed line by line, 80 ms apart; and full-width Blue, pale-blue and Ink sections. Still no borders or rules. When photography arrives, it replaces the colour fields, tinted towards Blue.
+Kris asked for a more vibrant site in the register of bcg.com. The site now uses: a full-screen Ink hero with a slow Blue and Sky colour field; a centre-focus carousel of the six areas RI follows (auto-advances every 5 seconds, with pause, previous and next buttons, and stopped for reduced-motion visitors); one corner radius, 16 px on panels, tiles and images, 8 px on small chips, with pill-shaped buttons and inputs; frosted-glass panels (about 70% Paper with background blur) over imagery; oversized italic serif words on solid colour panels standing in for photography until photos exist; headlines revealed line by line, 80 ms apart; and full-width Blue, pale-blue and Ink sections. Still no borders or rules. When photography arrives, it replaces the colour fields, tinted towards Blue.
 
 ## 12. CSS tokens
 

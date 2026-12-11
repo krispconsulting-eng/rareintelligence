@@ -70,6 +70,38 @@
     setTimeout(function () { requestAnimationFrame(step); }, 300);
   }
 
+  // Carousel: centre card enlarged; auto-advances every 5 s unless paused or motion is reduced
+  var track = document.getElementById('car-track');
+  if (track) {
+    var cards = Array.prototype.slice.call(track.children), idx = 0, timer = null, paused = reduce;
+    var pauseBtn = document.getElementById('car-pause'), live = document.getElementById('car-live');
+    cards.forEach(function (c) { var ph = c.getAttribute('data-photo'); if (ph) c.style.backgroundImage = 'url(' + ph + ')'; });
+    var show = function (i, announce) {
+      idx = (i + cards.length) % cards.length;
+      cards.forEach(function (c, k) { c.classList.toggle('active', k === idx); c.setAttribute('aria-hidden', k === idx ? 'false' : 'true'); });
+      var m = window.matchMedia('(max-width: 860px)').matches, small = m ? 220 : 280, activeW = m ? 300 : 400, gap = 24;
+      var vw = track.parentNode.clientWidth, left = idx * (small + gap);
+      track.style.transform = 'translateX(' + (vw / 2 - left - activeW / 2) + 'px)';
+      if (announce) live.textContent = cards[idx].querySelector('.car-label').textContent;
+    };
+    var start = function () { stop(); if (!paused) timer = setInterval(function () { show(idx + 1); }, 5000); };
+    var stop = function () { if (timer) clearInterval(timer); timer = null; };
+    document.getElementById('car-next').addEventListener('click', function () { show(idx + 1, true); start(); });
+    document.getElementById('car-prev').addEventListener('click', function () { show(idx - 1, true); start(); });
+    cards.forEach(function (c, k) { c.addEventListener('click', function () { show(k, true); start(); }); });
+    pauseBtn.addEventListener('click', function () {
+      paused = !paused; pauseBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      pauseBtn.setAttribute('aria-label', paused ? 'Play carousel' : 'Pause carousel');
+      pauseBtn.firstChild.innerHTML = paused ? '&#9654;' : '&#10074;&#10074;';
+      paused ? stop() : start();
+    });
+    if (reduce) { pauseBtn.setAttribute('aria-pressed', 'true'); pauseBtn.setAttribute('aria-label', 'Play carousel'); pauseBtn.firstChild.innerHTML = '&#9654;'; }
+    track.parentNode.addEventListener('mouseenter', stop);
+    track.parentNode.addEventListener('mouseleave', start);
+    window.addEventListener('resize', function () { show(idx); });
+    show(2); start();
+  }
+
   // Newsletter: posts to the provider endpoint once one is set in data-endpoint.
   // Until then it opens an email to info@ so no sign-up is lost.
   var form = document.getElementById('nl-form');
