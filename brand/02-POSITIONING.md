@@ -160,3 +160,22 @@ These are the three things every asset must reinforce. They map to the brand sta
 - Published independence policy.
 - Visible disclosure on every sponsored output.
 - Brand built on the institution, "Rare Intelligence", with the founder as proof rather than as the product.
+
+---
+
+## Commercial model (Kris, 11 December 2026)
+
+Rare Intelligence is built around four interconnected pillars. This is Kris's model, recorded as given; the right-hand column is how each pillar is named in public copy.
+
+| Pillar (internal name) | What it is | How it earns | Public name |
+| --- | --- | --- | --- |
+| **Intelligence** | Research briefings, therapeutic pipeline updates, regulatory developments and landscape analysis | Audience building, credibility and potential subscriptions | Briefings and analysis |
+| **Education and training** | Specialist masterclasses, short courses, webinars and professional development programmes | Paid registrations, commissioned training and institutional programmes | Education |
+| **Capacity building** | Tailored programmes for patient organisations, research teams, industry and emerging rare disease leaders | Commissioned workshops, sponsored programmes and organisational capability development | Capability |
+| **Strategic advisory** | Bespoke landscape analysis, engagement strategy, organisational development and research implementation, delivered through Kris Pierce Consulting | Consultancy contracts and retained advisory services | Advisory, through Kris Pierce Consulting |
+
+**Notes for applying it**
+- "Intelligence" is the internal name of the first pillar. In public copy the word stays in the name only (see `03-BRAND-VOICE.md`, section 3); the pillar is described as briefings and analysis.
+- Strategic advisory is a Kris Pierce Consulting service. Rare Intelligence refers to it; it does not sell it under its own name or voice.
+- Sponsored programmes and commissioned work carry the funding disclosure set out in `03-BRAND-VOICE.md`, section 7.
+- The first three pillars map to the website's three programme tiles. The fourth is not yet on the website.
