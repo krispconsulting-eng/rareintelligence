@@ -91,6 +91,29 @@ section { padding: 144px 0; }
 .chip { align-self: flex-end; margin-bottom: auto; background: rgba(14,23,38,.6); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-radius: var(--ri-radius-sm); padding: 18px 22px; font: 500 12px/1.4 var(--ri-font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ri-mist); text-align: center; }
 .chip strong { display: block; font: 400 44px/1 var(--ri-font-serif); letter-spacing: -0.02em; text-transform: none; color: var(--ri-white); margin-bottom: 6px; }
 
+/* Figures: proportion graphics */
+.figs { list-style: none; margin: 96px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.fig { background: var(--ri-white); border-radius: var(--ri-radius); padding: 36px 32px 32px; }
+.fig-num { font: 400 clamp(56px, 6vw, 88px)/1 var(--ri-font-serif); letter-spacing: -0.03em; color: var(--ri-blue); margin: 0 0 28px; }
+.fig-bar { height: 14px; border-radius: 999px; background: var(--ri-pale); overflow: hidden; }
+.fig-bar span { display: block; height: 100%; width: var(--v); border-radius: 999px; background: var(--ri-blue); transform-origin: left; transition: transform 1200ms var(--ri-ease-out) 200ms; }
+.fig.reveal:not(.in) .fig-bar span { transform: scaleX(0); }
+.fig-seg { display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; height: 14px; }
+.fig-seg i { border-radius: 999px; background: rgba(255,255,255,.18); }
+.fig-seg i.on { background: var(--ri-sky); }
+.fig-cap { font: 500 17px/1.4 var(--ri-font-sans); margin: 24px 0 0; }
+.fig-src { font-size: 13px; color: var(--ri-slate); margin: 8px 0 0; }
+.fig-ink { background: var(--ri-ink); color: var(--ri-white); }
+.fig-ink .fig-num { color: var(--ri-white); }
+.fig-ink .fig-src { color: rgba(255,255,255,.7); }
+
+/* Focus band */
+.marquee { background: var(--ri-blue); color: var(--ri-white); overflow: hidden; padding: 28px 0; }
+.marquee-track { display: flex; width: max-content; animation: marquee 40s linear infinite; }
+.marquee span { font: italic 400 clamp(32px, 3.6vw, 52px)/1 var(--ri-font-serif); padding: 0 40px; white-space: nowrap; }
+.marquee span:nth-child(even) { color: var(--ri-sky); }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
 /* What we follow: centre-focus carousel */
 .follow { padding-bottom: 96px; }
 .center { text-align: center; margin-left: auto; margin-right: auto; }
@@ -214,6 +237,7 @@ section { padding: 144px 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal, .rl .w { opacity: 1; transform: none; }
+  .fig.reveal:not(.in) .fig-bar span { transform: none; }
 }
 
 /* Policy pages */
@@ -238,6 +262,7 @@ section { padding: 144px 0; }
   .chip { display: none; }
   section { padding: 96px 0; }
   .stat-grid, .section-head, .nl-grid, .work-grid { grid-template-columns: 1fr; gap: 40px; }
+  .figs { grid-template-columns: 1fr; margin-top: 56px; }
   .hero-foot { margin-top: 40px; }
   .nl-form { flex-direction: column; }
   .nl-form input { flex: none; }

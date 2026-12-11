@@ -56,18 +56,28 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
-  // Statistic count-up, 1200 ms; final value shown when motion is reduced
+  // Statistic count-up, 1200 ms, started when the figure scrolls into view.
+  // Timed with Date.now() so it never depends on the frame timestamp; the final
+  // value stays in the markup and is restored if anything goes wrong.
   var n = document.querySelector('[data-count]');
-  if (n && !reduce) {
-    var target = +n.getAttribute('data-count'), start = null;
-    n.textContent = '0';
-    var step = function (t) {
-      if (!start) start = t;
-      var p = Math.min((t - start) / 1200, 1), eased = 1 - Math.pow(1 - p, 3);
-      n.textContent = Math.round(target * eased);
-      if (p < 1) requestAnimationFrame(step);
-    };
-    setTimeout(function () { requestAnimationFrame(step); }, 300);
+  if (n && !reduce && 'IntersectionObserver' in window) {
+    var target = parseInt(n.getAttribute('data-count'), 10);
+    if (isFinite(target)) {
+      var run = function () {
+        var start = Date.now();
+        var step = function () {
+          var p = Math.min((Date.now() - start) / 1200, 1), v = Math.round(target * (1 - Math.pow(1 - p, 3)));
+          n.textContent = isFinite(v) ? v : target;
+          if (p < 1) requestAnimationFrame(step); else n.textContent = target;
+        };
+        n.textContent = '0'; requestAnimationFrame(step);
+        setTimeout(function () { n.textContent = target; }, 2000);
+      };
+      var cio = new IntersectionObserver(function (es) {
+        if (es[0].isIntersecting) { cio.disconnect(); run(); }
+      }, { threshold: 0.4 });
+      cio.observe(n);
+    }
   }
 
   // Carousel: centre card enlarged; auto-advances every 5 s unless paused or motion is reduced
