@@ -53,9 +53,13 @@
   --container:   1160px;
   --ease:        cubic-bezier(0.22, 1, 0.36, 1);
 
-  /* ---- The zebra · fine 35° diagonal, felt not seen ---- */
+  /* ---- The zebra · fine 35° diagonal stripe ----
+     For print, slides, social tiles and banners only. Not for website
+     surfaces: the site stays flat. Used on brand.html to demonstrate the spec. */
   --zebra-light: repeating-linear-gradient(
-      125deg, transparent 0 8px, rgba(255, 255, 255, 0.05) 8px 10px); /* on dark, ~10% whisper */
+      125deg, transparent 0 8px, rgba(255, 255, 255, 0.08) 8px 10px); /* on navy: white 8% (range 8–15%) */
   --zebra-hero: repeating-linear-gradient(
-      125deg, transparent 0 8px, rgba(255, 255, 255, 0.08) 8px 10px); /* heroes, ~18% */
+      125deg, transparent 0 8px, rgba(255, 255, 255, 0.12) 8px 10px); /* on gradient: white 12% */
+  --zebra-on-light: repeating-linear-gradient(
+      125deg, transparent 0 8px, rgba(8, 15, 30, 0.08) 8px 10px); /* on light: navy 8% (range 6–10%) */
 }

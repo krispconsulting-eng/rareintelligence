@@ -2,7 +2,7 @@
 
 **Rare Intelligence · amendment to Deep Signal v2**
 **Date:** 11 December 2026
-**Status:** Live on the website (merged in pull request 20). Not yet reflected in the philosophy document or the brand guidelines page.
+**Status:** Live on the website (merged in pull request 20). Brand guidelines page updated. Philosophy document still to update.
 
 ---
 
@@ -94,7 +94,11 @@ Usage rule, unchanged from the critique notes: **Cool Grey is secondary text onl
 
 ---
 
-## 5. Decision needed: is the zebra still part of the brand?
+## 5. Decision: the zebra stays, for print and social
+
+**Decided 11 December 2026: Option B.** The zebra stays in the brand for slides, social tiles, print and banners. The website stays flat. The brand page (section 06) and the `--zebra` tokens now say so, and the tokens are set to the philosophy document's spec: white 8 to 15% on dark, navy 6 to 10% on light.
+
+The options as originally considered:
 
 The website no longer carries the stripe. The philosophy document still treats it as core. These need to agree before the document goes to a designer, or the designer will build the texture back in.
 
