@@ -1,6 +1,6 @@
 # Rare Intelligence · Brand system v1
 
-**Status:** APPROVED as v1 by Kris, 11 December 2026. Logo (step 2): Route B chosen by Kris, 11 December 2026; final files in `brand/logo/`, awaiting sign-off.
+**Status:** APPROVED as v1 by Kris, 11 December 2026. Logo (step 2): Route B APPROVED as v1 by Kris, 11 December 2026; files in `brand/logo/`. Next: step 3, the website.
 **Decisions so far (Kris, 11 December 2026):**
 - Direction A, Editorial Authority, with Direction B's oversized statistic.
 - Type option 2: Instrument Serif with Geist.
@@ -218,8 +218,7 @@ Use it on LinkedIn covers, slide section dividers, report covers and event banne
 
 ## 13. Open decisions
 
-1. **Logo sign-off.** Route B is chosen; the final files need your approval.
-2. **Trademark search:** not done yet, by your decision. It's a risk: complete a search on "Rare Intelligence" (IP Australia, class 41 education and class 35/42 as relevant) before the logo is used publicly or printed.
-3. **Photography:** commissioned, or licensed documentary stock.
+1. **Trademark search:** not done yet, by your decision. It's a risk: complete a search on "Rare Intelligence" (IP Australia, class 41 education and class 35/42 as relevant) before the logo is used publicly or printed.
+2. **Photography:** commissioned, or licensed documentary stock.
 
-Settled: no zebra, anywhere (Kris, 11 December 2026).
+Settled: no zebra, anywhere; logo v1 approved (Kris, 11 December 2026).
