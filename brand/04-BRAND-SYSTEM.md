@@ -156,7 +156,7 @@ No photographs have been commissioned or licensed. Image briefs come with the we
 | Reports and briefings | A4 | White cover with statistic; Ink back cover; serif headings, Geist body |
 | Email signature | HTML | Name in Geist 600, role in Slate, logo image, no lines |
 
-LinkedIn avatar: `ri-icon-ink.svg`, shown in a circle. LinkedIn cover: Paper, primary logo left, signal right. Favicon: `ri-favicon.svg`.
+LinkedIn and social avatar: `ri-icon-blue.svg`, chosen by Kris for presence in a feed (11 December 2026). LinkedIn cover: Paper, primary logo left, signal right. Favicon: `ri-favicon.svg`.
 
 ## 10. Logo
 
@@ -170,7 +170,8 @@ The logo is the name, set in Instrument Serif: "Rare" in italic Blue, "Intellige
 | `ri-logo-stacked.svg`, `-stacked-reversed.svg` | Square or tall spaces |
 | `ri-logo-endorsed.svg`, `-endorsed-reversed.svg` | With "An initiative of Kris Pierce Consulting": proposals, contracts, About page |
 | `ri-logo-mono-ink.svg`, `-mono-white.svg` | One-colour print and partner logo strips |
-| `ri-icon-ink.svg`, `-blue.svg`, `-white.svg` | The italic R alone: avatars, app icons |
+| `ri-icon-blue.svg` | The icon: white italic R and a Sky point on Blue. Social avatars (circle or square), app icon |
+| `ri-icon-ink.svg`, `ri-icon-white.svg` | Icon on dark (Paper R, Sky point on Ink) and one-colour Blue on White |
 | `ri-favicon.svg`, `ri-app-icon-maskable.svg` | Browser tab and home-screen icon |
 
 Transparent PNGs of every file are in `brand/logo/png/`. The full sheet is `brand/logo/logo-sheet.html`.
@@ -181,11 +182,13 @@ Transparent PNGs of every file are in `brand/logo/png/`. The full sheet is `bran
 
 **Never:** swap the colours between the words; set both words in italic; recolour outside the pairs above; stretch, rotate, outline or add effects; place it on photographs without a solid panel; put the signal next to it as if it were a symbol.
 
+**The icon's point:** the icon is the italic R followed by one Sky point, a full stop that doubles as the signal in miniature. This is the only place the point joins a logo element. The wordmark never carries it.
+
 ## 11. The signal
 
 A field of quiet dots with one in Blue (Sky on Ink). Rare is the one that differs; intelligence is noticing it. This came from logo Route D, which failed as a logo at small sizes but works well large.
 
-Use it on LinkedIn covers, slide section dividers, report covers and event banners, at 200 px tall or more, usually bleeding off one edge. Dots are `#DAD6CC` on light and `#26324A` on Ink. Exactly one accent dot. Never behind text, never animated as a field (the accent dot may fade in once), never in the logo. Files: `brand/logo/ri-signal-pattern-light.svg`, `ri-signal-pattern-dark.svg`.
+Use it on LinkedIn covers, slide section dividers, report covers and event banners, at 200 px tall or more, usually bleeding off one edge. Dots are `#DAD6CC` on light and `#26324A` on Ink. Exactly one accent dot. Never behind text, never animated as a field (the accent dot may fade in once), never in the wordmark. The single Sky point in the icon is the one sanctioned use of the dot inside the identity. Files: `brand/logo/ri-signal-pattern-light.svg`, `ri-signal-pattern-dark.svg`.
 
 ## 12. CSS tokens
 
