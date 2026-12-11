@@ -2,6 +2,13 @@
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Header: transparent over the hero, solid once past it
+  var header = document.getElementById('site-header'), hero = document.querySelector('.hero');
+  if (header && hero) {
+    var onScroll = function () { header.classList.toggle('over-dark', hero.getBoundingClientRect().bottom > header.offsetHeight); };
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  }
+
   // Reveal on scroll, 80 ms stagger within a group
   var items = document.querySelectorAll('.reveal');
   if (reduce || !('IntersectionObserver' in window)) {

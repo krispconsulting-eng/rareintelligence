@@ -188,6 +188,10 @@ Transparent PNGs of every file are in `brand/logo/png/`. The full sheet is `bran
 
 The dot field (the signal) is retired (Kris, 11 December 2026). Layouts carry the brand through type, colour and space alone. The Sky point on the icon stays. Any future supporting graphic is an open decision (section 13).
 
+## 11a. Website style, v2 (11 December 2026)
+
+Kris asked for a more vibrant site in the register of bcg.com. The site now uses: a full-screen Ink hero with a slow Blue and Sky colour field; a Blue focus band; rounded corners (24 px panels, 16 px chips) and pill buttons; frosted-glass panels over colour fields, standing in for brand-tinted photography until photos exist; and full-width Blue, pale-blue and Ink sections. Still no borders or rules. When photography arrives, it replaces the colour fields, tinted towards Blue.
+
 ## 12. CSS tokens
 
 ```css
