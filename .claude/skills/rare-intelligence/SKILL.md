@@ -134,7 +134,7 @@ Never: Sky or Mist text on a light surface; Blue text on Ink; Ink text on Blue.
 |---|---|---|
 | Lead surface | Ink hero with a soft Blue glow, then White, Paper and full-width Blue bands | White-led; Ink once per document or per deck section |
 | Corners | 16 px on panels and images, 8 px on chips, pill buttons | Square |
-| Imagery | Oversized italic serif words on solid colour panels until photography exists | Type and one statistic |
+| Imagery | Illustration from the "one landscape" set; photography for real people and events | Type and one statistic |
 | Motion | Things arrive once and stay; headline lines reveal 80 ms apart; honour reduced motion | None |
 
 ### The statistic
@@ -170,7 +170,11 @@ Clear space: the height of the R on every side. Never swap the word colours, ita
 
 ### Imagery
 
-Documentary photographs of the sector at work, natural light, slightly cool grade, people shown as experts and not as cases, consent recorded. Never: DNA helices, glowing brains, circuit-board heads, robots, hospital beds, hands holding pills, puzzle pieces, AI-generated people presented as real. The zebra is undecided: do not use it without asking.
+**Illustration leads** on the website and in social: "one landscape, six views". Four rules: one flat layered landscape (no outlines, gradients, textures or stripe patterns); one subject per image (Science observatory, Policy signpost, Access bridge, Community town, Genomics tree, Responsible AI lighthouse); one round Amber point of light; Blue, Sky or Pale across at least half the image, with nothing darker than deep blue. Illustration-only colours: Amber #F2B544, Glow #FBE3AE, Sage #A6CBA8, Fern #5E9A78, Lilac #B7A5EE. No orange or coral (Rare and Raw). No zebra in these scenes, and no stripe patterns anywhere. Masters are 4:5 vectors in `brand/illustration/`.
+
+**Photography** is for real people and events in social, with a Blue panel, never combined with illustration in one image: documentary, natural light, slightly cool grade, people shown as experts and not as cases, consent recorded.
+
+Never: black, DNA helices, glowing brains, circuit-board heads, robots, hospital beds, hands holding pills, puzzle pieces, 3D renders, AI-generated people presented as real. The zebra as a mascot elsewhere is undecided: ask before using it.
 
 ### Common formats
 

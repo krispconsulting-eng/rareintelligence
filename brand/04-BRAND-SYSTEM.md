@@ -142,7 +142,22 @@ Easings: standard `cubic-bezier(0.2, 0, 0, 1)`; out `cubic-bezier(0.16, 1, 0.3, 
 
 **Charts:** use Ink, Blue and Sky, with Slate for context series. Label series directly. No gridlines beyond a faint baseline. Every chart carries its source.
 
-**Abstract imagery:** none. 3D glass-ribbon renders were tried and retired the same day (Kris, 11 December 2026): one motif repeated read as wallpaper and as generic AI and tech styling. Until photography exists, type is the image: oversized italic serif words in brand colour on solid panels.
+**Illustration** leads on the website and in social (Kris, 12 December 2026). The approach is "one landscape, six views": every image is a scene in the same flat, layered country. Four rules:
+
+1. **One landscape.** Flat shapes in layers: far hills, near hills, foreground. No outlines, gradients, textures or stripe patterns.
+2. **One subject.** A single built or grown thing carries the topic: Science an observatory, Policy a signpost, Access a bridge, Community a town, Genomics a tree, Responsible AI a lighthouse. New topics get a new subject in the same landscape.
+3. **One point.** One round Amber light in every image (a sun, a moon or a lamp). It is the full stop from the icon, lit.
+4. **Blue leads.** At least half of every image is Blue, Sky or Pale. Amber, Sage and Lilac support. Nothing darker than deep blue; no black.
+
+Illustration colours, used in illustration only (type, buttons and layout stay in the section 3 palette): Amber `#F2B544` and Glow `#FBE3AE` for the point and anything it lights; Sage `#A6CBA8` and Fern `#5E9A78` for land and trees; Lilac `#B7A5EE` for roofs and distant hills. Orange and coral belong to Rare and Raw and are not used.
+
+Each illustration is drawn once at 4:5 (1080 x 1350) as a vector file with the sky kept clear for a headline. Square, card and banner crops come from that master. Files and the generator are in `brand/illustration/`; the sheet is `brand/illustration/illustration-sheet.html`.
+
+The zebra does not appear in these scenes (Kris, 12 December 2026). People are drawn small and plain, as figures in the landscape.
+
+**Photography** is for social posts about real people and real events, always with a Blue panel, and never combined with illustration in one image.
+
+**Abstract imagery:** none. 3D glass-ribbon renders were tried and retired (Kris, 11 December 2026).
 
 No photographs have been commissioned or licensed yet.
 
@@ -200,7 +215,7 @@ Transparent PNGs of every file are in `brand/logo/png/`. The full sheet is `bran
 
 ## 11. Supporting graphics
 
-The dot field (the signal) is retired (Kris, 11 December 2026). Layouts carry the brand through type, colour and space alone. The Sky point on the icon stays. Any future supporting graphic is an open decision (section 13).
+The dot field (the signal) is retired (Kris, 11 December 2026). The supporting graphic is now the illustration set in section 8 (Kris, 12 December 2026). The Sky point on the icon stays. No stripe patterns.
 
 ## 11a. Website style, v2 (11 December 2026)
 
@@ -236,6 +251,6 @@ Kris asked for a more vibrant site in the register of bcg.com. The site now uses
 
 1. **Trademark search:** not done yet, by your decision. It's a risk: complete a search on "Rare Intelligence" (IP Australia, class 41 education and class 35/42 as relevant) before the logo is used publicly or printed.
 2. **Photography:** commissioned, or licensed documentary stock.
-3. **Zebra:** Kris likes it (11 December 2026), reopening the earlier "no zebra" call. Recommendation: social and awareness-day content only, never in the logo or on the website. Awaiting Kris's decision on where it goes.
+3. **Zebra:** Kris is open to it as the rare disease mascot, but not as a stripe pattern and not inside the section 8 scene illustrations (12 December 2026). Where it does appear is still to be decided.
 
-Settled: logo v1 approved; dot field retired (Kris, 11 December 2026).
+Settled: logo v1 approved; dot field retired (Kris, 11 December 2026); illustration approach adopted (Kris, 12 December 2026).
