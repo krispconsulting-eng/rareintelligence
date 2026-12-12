@@ -191,10 +191,10 @@ section { padding: 144px 0; }
 .tile-blue .tile-num { color: var(--ri-white); }
 .tile-blue .tile-word { color: var(--ri-sky); }
 .tile-blue:hover { background: var(--ri-blue-deep); }
-.tile-ink { background: var(--ri-ink); }
-.tile-ink .tile-num { color: var(--ri-sky); }
-.tile-ink .tile-word { color: var(--ri-blue); }
-.tile-ink:hover { background: var(--ri-ink-2); }
+.tile-pale { background: var(--ri-pale); }
+.tile-pale .tile-num { color: var(--ri-blue); }
+.tile-pale .tile-word { color: var(--ri-blue); }
+.tile-pale:hover { background: #D9E2FF; }
 .tile-sky { background: var(--ri-sky); }
 .tile-sky .tile-num { color: var(--ri-ink); }
 .tile-sky .tile-word { color: var(--ri-white); }
