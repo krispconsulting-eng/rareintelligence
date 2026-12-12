@@ -36,6 +36,21 @@ Authoritative, independent, clear, specific, calm, grounded, practical, forward-
 
 **Speak as "we".** Kris appears as named proof on About and founder material, not in product copy.
 
+### What Rare Intelligence offers
+
+Four pillars. Use the public names in copy.
+
+| Public name | What it is |
+|---|---|
+| Briefings and analysis | Research briefings, therapeutic pipeline updates, regulatory developments, landscape analysis |
+| Education | Masterclasses, short courses, webinars, professional development programmes |
+| Capability | Tailored programmes for patient organisations, research teams, industry and emerging leaders |
+| Advisory, through Kris Pierce Consulting | Bespoke landscape analysis, engagement strategy, organisational development, research implementation. A Kris Pierce Consulting service: refer to it, never write it in the Rare Intelligence voice as a Rare Intelligence product |
+
+Internally the first pillar is called "Intelligence"; in public copy call it briefings and analysis.
+
+Subject areas the work covers: science and therapeutic pipelines; policy and access (regulation, HTA, treatment access); AI and digital capability; patient and community capability. How products and subject areas are presented together is still being decided: see `brand/02-POSITIONING.md` and ask before naming a pillar structure publicly.
+
 ### Hard rules
 
 - UK and Australian English: organisation, analyse, centre, programme.

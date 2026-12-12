@@ -160,3 +160,41 @@ These are the three things every asset must reinforce. They map to the brand sta
 - Published independence policy.
 - Visible disclosure on every sponsored output.
 - Brand built on the institution, "Rare Intelligence", with the founder as proof rather than as the product.
+
+---
+
+## Commercial model (Kris, 11 December 2026)
+
+Rare Intelligence is built around four interconnected pillars. This is Kris's model, recorded as given; the right-hand column is how each pillar is named in public copy.
+
+| Pillar (internal name) | What it is | How it earns | Public name |
+| --- | --- | --- | --- |
+| **Intelligence** | Research briefings, therapeutic pipeline updates, regulatory developments and landscape analysis | Audience building, credibility and potential subscriptions | Briefings and analysis |
+| **Education and training** | Specialist masterclasses, short courses, webinars and professional development programmes | Paid registrations, commissioned training and institutional programmes | Education |
+| **Capacity building** | Tailored programmes for patient organisations, research teams, industry and emerging rare disease leaders | Commissioned workshops, sponsored programmes and organisational capability development | Capability |
+| **Strategic advisory** | Bespoke landscape analysis, engagement strategy, organisational development and research implementation, delivered through Kris Pierce Consulting | Consultancy contracts and retained advisory services | Advisory, through Kris Pierce Consulting |
+
+**Notes for applying it**
+- "Intelligence" is the internal name of the first pillar. In public copy the word stays in the name only (see `03-BRAND-VOICE.md`, section 3); the pillar is described as briefings and analysis.
+- Strategic advisory is a Kris Pierce Consulting service. Rare Intelligence refers to it; it does not sell it under its own name or voice.
+- Sponsored programmes and commissioned work carry the funding disclosure set out in `03-BRAND-VOICE.md`, section 7.
+- The first three pillars map to the website's three programme tiles. The fourth is not yet on the website.
+
+## The five pillars (Kris, 11 December 2026, sent after the commercial model)
+
+Recorded as given.
+
+| Pillar | What it is | How it earns |
+| --- | --- | --- |
+| **Rare Disease Intelligence** | Research analysis, therapeutic pipelines, specialist publications and intelligence briefings | Audience growth and premium intelligence products |
+| **Rare Disease Academy** | Masterclasses, tailored training, workshops, professional development and organisational capacity building | Paid courses, commissioned training and workshops |
+| **AI and Digital Capability** | AI literacy, practical workflows, responsible AI governance, research tools and digital transformation for rare disease organisations | Paid training, implementation support and advisory services |
+| **Policy and Access** | Regulatory intelligence, HTA education, international policy analysis and treatment access | Educational programmes and commissioned intelligence |
+| **Patient and Community Capability** | Patient organisation development, research partnerships, engagement strategy, governance and advocacy capability | Commissioned programmes and strategic consulting |
+
+**Open decision: how the two models fit together.** The four-pillar model sorts by what is sold (briefings, education, tailored programmes, advisory). The five-pillar model mixes two of those (Intelligence, Academy) with three subject areas (AI and digital, policy and access, patient and community). Recommendation, for Kris to decide: keep both, as two axes. Products: briefings and analysis; Academy; tailored programmes; advisory through Kris Pierce Consulting. Subject areas: science and pipelines; policy and access; AI and digital; patient and community. Every offer is then one product in one subject area.
+
+**Also open**
+- "Rare Disease Academy" is a new name. Check it is free to use before it appears publicly.
+- Where "strategic consulting" and "advisory services" appear in the five-pillar model, decide whether they are sold by Rare Intelligence or by Kris Pierce Consulting, as the four-pillar model says.
+- The public-copy rule still applies: "intelligence" in the name only. "Premium intelligence products", "regulatory intelligence" and "commissioned intelligence" need public wording such as premium briefings, regulatory analysis and commissioned analysis.
