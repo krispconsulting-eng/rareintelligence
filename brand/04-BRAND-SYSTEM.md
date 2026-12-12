@@ -170,7 +170,7 @@ Exclude: DNA helixes, glowing brains, circuit imagery, hospital beds, hands hold
 | Reports and briefings | A4 | White cover with statistic; Ink back cover; serif headings, Geist body |
 | Email signature | HTML | Name in Geist 600, role in Slate, logo image, no lines |
 
-LinkedIn and social avatar: `ri-icon-blue.svg`, chosen by Kris for presence in a feed (11 December 2026). LinkedIn cover: Paper, primary logo left, headline right. Favicon: `ri-favicon.svg`.
+LinkedIn and social avatar: `ri-icon-blue.svg`, chosen by Kris for presence in a feed (11 December 2026). LinkedIn cover: Paper, primary logo left, headline right. Favicon: `ri-favicon.svg`, circular since 12 December 2026 (Kris found the square harsh); `ri-icon-blue-circle.svg` is the matching circular avatar. Home-screen icons stay square because iOS and Android apply their own mask.
 
 ## 10. Logo
 
