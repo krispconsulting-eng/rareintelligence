@@ -137,7 +137,7 @@ section { padding: 144px 0; }
 .car-card[data-pos="3"] { --x: var(--x3); --s: var(--s2); opacity: 0; pointer-events: none; }
 .car-card.no-anim, .car-card.no-anim * { transition: none !important; }
 .car-blue { background-color: var(--ri-blue); color: var(--ri-sky); }
-.car-ink { background-color: var(--ri-ink); color: var(--ri-blue); }
+.car-pale { background-color: var(--ri-pale); color: var(--ri-blue); }
 .car-sky { background-color: var(--ri-sky); color: var(--ri-white); }
 .car-paper { background-color: var(--ri-stone); color: var(--ri-blue); }
 .car-word { position: absolute; left: 24px; top: 28px; right: 0; font: italic 400 var(--w0)/.9 var(--ri-font-serif); letter-spacing: -0.03em; }
