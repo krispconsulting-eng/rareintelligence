@@ -133,7 +133,7 @@ def science():
     mid = [(0, 760), (160, 700), (330, 640), (470, 610), (600, 660), (800, 740)]
     near = [(0, 880), (200, 840), (420, 880), (620, 830), (800, 870)]
     b = stars(46, 7, SKY)
-    b += point(560, 210, 44, AMBER, halo=AMBER)
+    b += point(590, 270, 44, AMBER, halo=AMBER)
     b += hill([(0, 590), (200, 540), (380, 600), (600, 530), (800, 580)], LILAC, .55)
     b += hill(far, LIFT)
     for x, h in [(60, 44), (96, 58), (128, 40), (690, 50), (724, 64), (756, 42)]:
@@ -162,9 +162,9 @@ def policy():
     far = [(0, 610), (180, 560), (360, 600), (560, 540), (800, 590)]
     mid = [(0, 700), (220, 660), (420, 700), (640, 640), (800, 680)]
     near = [(0, 800), (260, 770), (520, 800), (800, 760)]
-    b = point(210, 250, 50, AMBER, halo=GLOW)
-    b += cloud(470, 190, 190, WHITE) + cloud(90, 400, 130, WHITE, .9) + cloud(600, 380, 110, HAZE)
-    b += bird(420, 330, 13, BLUE) + bird(462, 312, 9, BLUE) + bird(388, 300, 8, BLUE)
+    b = point(610, 300, 50, AMBER, halo=GLOW)
+    b += cloud(110, 330, 180, WHITE) + cloud(330, 450, 120, WHITE, .9) + cloud(560, 470, 100, HAZE)
+    b += bird(400, 300, 13, BLUE) + bird(442, 282, 9, BLUE) + bird(368, 270, 8, BLUE)
     b += hill(far, LILAC, .6)
     b += hill(mid, SAGE)
     for x, h in [(60, 60), (110, 84), (700, 70), (748, 52)]:
@@ -195,9 +195,9 @@ def policy():
 def access():
     far = [(0, 560), (200, 520), (400, 570), (600, 510), (800, 550)]
     left = [(0, 600), (120, 596), (230, 640), (300, 760), (340, 1000)]
-    b = point(590, 220, 54, AMBER, halo=GLOW)
-    b += cloud(110, 250, 170, WHITE, .9) + cloud(360, 400, 120, PALE, .9)
-    b += bird(250, 170, 12, WHITE) + bird(292, 152, 8, WHITE)
+    b = point(600, 290, 54, AMBER, halo=GLOW)
+    b += cloud(110, 330, 170, WHITE, .9) + cloud(330, 460, 120, PALE, .9)
+    b += bird(380, 300, 12, WHITE) + bird(422, 282, 8, WHITE)
     b += hill(far, LILAC, .7)
     b += f'<path d="{smooth([(0,640),(200,600),(400,650),(600,600),(800,640)])} L800,1000 L0,1000 Z" fill="{SAGE}"/>'
     # river through the valley
@@ -234,9 +234,9 @@ def community():
     far = [(0, 600), (200, 560), (420, 600), (620, 550), (800, 590)]
     mid = [(0, 720), (180, 650), (400, 600), (620, 650), (800, 720)]
     near = [(0, 860), (250, 820), (520, 860), (800, 810)]
-    b = point(600, 230, 50, AMBER, halo=GLOW)
-    b += cloud(120, 210, 180, WHITE) + cloud(420, 380, 110, PALE)
-    b += bird(330, 250, 12, BLUE) + bird(368, 232, 8, BLUE)
+    b = point(620, 290, 50, AMBER, halo=GLOW)
+    b += cloud(100, 320, 180, WHITE) + cloud(250, 420, 110, PALE)
+    b += bird(440, 300, 12, BLUE) + bird(478, 282, 8, BLUE)
     b += hill(far, LILAC, .5)
     for x, h in [(50, 50), (90, 70), (730, 60), (770, 44)]:
         b += round_tree(x, hill_y(far, x) + 6, h, SAGE, SAGE)
@@ -290,7 +290,7 @@ def community():
 def genomics():
     far = [(0, 640), (200, 600), (420, 640), (640, 590), (800, 630)]
     b = stars(30, 3, SKY, 420)
-    b += point(180, 220, 46, AMBER, halo=AMBER)
+    b += point(650, 290, 46, AMBER, halo=AMBER)
     b += hill([(0, 600), (220, 550), (430, 610), (640, 540), (800, 590)], LILAC, .5)
     b += hill(far, LIFT)
     for x, h in [(60, 50), (100, 66), (690, 56), (740, 74)]:
@@ -342,7 +342,7 @@ def genomics():
 # 6. Responsible AI: a lighthouse; the lamp is the point ---------------------------
 def responsible_ai():
     lx, ly = 300, 330
-    b = cloud(520, 180, 180, WHITE) + cloud(60, 150, 120, WHITE, .9)
+    b = cloud(500, 250, 170, WHITE) + cloud(50, 360, 120, WHITE, .9)
     b += bird(600, 320, 12, BLUE) + bird(640, 300, 8, BLUE)
     # beam
     b += f'<path d="M{lx},{ly} L800,150 L800,520 Z" fill="{GLOW}" opacity=".6"/>'
