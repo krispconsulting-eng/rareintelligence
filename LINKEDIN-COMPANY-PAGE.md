@@ -13,38 +13,26 @@ Source of truth for the LinkedIn company page. Copy each field as written. Chara
 | Organisation type | Privately Held |
 | Location | Australia |
 | Brand statement | Knowledge. Insight. Capability. |
-| Primary positioning | Specialist analysis and professional development |
+| Primary positioning | Peer education and practical capacity building |
 
 ## Tagline
 
-63 of 120 characters.
+100 of 120 characters.
 
 ```
-Independent analysis and education for the rare disease sector.
+Peer education and practical capacity building for people and organisations working in rare disease.
 ```
 
 ## About / Overview
 
-1,383 of 2,000 characters.
+891 of 2,000 characters. Updated 13 December 2026 to the peer education positioning (`brand/02-POSITIONING.md`).
 
 ```
-Rare Intelligence is a specialist intelligence, education and capacity-building initiative dedicated to strengthening knowledge, expertise and capability across the rare disease sector.
+Rare Intelligence helps individuals and organisations working in rare disease build practical skills through peer learning, workshops and tailored team training. We bring an Australian perspective to topics including evidence, policy, community engagement and responsible AI.
 
-With an Australian perspective and a global outlook, we bring together independent analysis, professional development and practical learning across science, healthcare, policy, advocacy and emerging technologies.
+Our focus is on how to do the work. In policy and advocacy, that means finding the right decision-maker, understanding when and how to contribute, and turning evidence and lived experience into a clear, workable ask. Participants learn from peers and practise tools they can use in their own roles and organisations.
 
-Our areas of expertise include:
-
-• Rare disease research and therapeutic innovation
-• Genomics, precision medicine and advanced therapies
-• Clinical research and evidence interpretation
-• Regulatory policy, health technology assessment and treatment access
-• Patient and community engagement
-• Artificial intelligence, digital innovation and responsible AI adoption
-• Organisational development and sector capacity building
-
-Through specialist intelligence briefings, publications, masterclasses, tailored training, workshops and commissioned education programmes, Rare Intelligence supports individuals and organisations to navigate complexity, strengthen their capabilities and participate effectively in an evolving rare disease landscape.
-
-We work across patient organisations, biotechnology, pharmaceutical companies, research institutions, healthcare, government and the broader not-for-profit sector.
+Rare Intelligence supports people to contribute in their own voice. We complement the work of peak bodies, patient organisations and rare disease networks. We don't speak on behalf of the sector or campaign on its behalf.
 
 Knowledge. Insight. Capability.
 
@@ -53,7 +41,7 @@ An initiative of Kris Pierce Consulting.
 
 ## Specialities
 
-17 of LinkedIn's 20. Enter one per field.
+18 of LinkedIn's 20. Enter one per field.
 
 1. Rare Disease
 2. Precision Medicine
@@ -64,14 +52,15 @@ An initiative of Kris Pierce Consulting.
 7. Advanced Therapies
 8. Patient Engagement
 9. Health Technology Assessment
-10. Regulatory Intelligence
+10. Regulatory Policy
 11. Clinical Research
 12. Health Policy
 13. Responsible AI
 14. Research Translation
 15. Organisational Development
-16. Strategic Intelligence
+16. Peer Education
 17. Education and Training
+18. Advocacy Skills
 
 ## Images
 
@@ -84,5 +73,6 @@ The cover keeps text in the right-hand two-thirds and away from the bottom-left 
 
 ## Before publishing
 
-- **Medicines Australia Code.** The page now names pharmaceutical companies as clients alongside patient organisations. Commissioned education funded by a sponsor should say who funded it, wherever it is promoted, including posts from this page.
-- **"Independent analysis."** Keep a short note on the website of how independence is maintained when a programme is commissioned by industry. It is the first question an HTA or government audience will ask.
+- **Medicines Australia Code.** The About copy no longer names pharmaceutical companies as clients. If a session is commissioned or funded by a sponsor, say who funded it wherever it is promoted, including posts from this page.
+- **"Independent briefings."** Keep a short note on the website of how independence is maintained when a session is commissioned by industry.
+- **Sector fit.** Do not name other sector organisations in public copy. The page says what Rare Intelligence does and that it does not represent the sector.

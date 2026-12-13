@@ -230,5 +230,5 @@ A facilitated Advocacy Ask Lab. Using a fictional rare disease scenario, partici
 ### Open decisions raised by this update
 
 - Does this replace the four-pillar and five-pillar models above, or sit inside them as the first offer?
-- The website tiles (Intelligence, Education, Capability), `PRODUCT.md` and `LINKEDIN-COMPANY-PAGE.md` still carry the earlier sector-wide description. Update them to this, or leave until the pilot has run?
-- Public name of the workshop: "From Evidence to Action" or "Advocacy Ask Lab".
+- Website, `PRODUCT.md` and `LINKEDIN-COMPANY-PAGE.md` updated to this positioning on 13 December 2026 at Kris's request.
+- Workshop name: settled as "From Evidence to Action" for public use; "advocacy ask lab" describes the format (13 December 2026).
