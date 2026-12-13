@@ -203,6 +203,8 @@ Recorded as given.
 
 Recorded as given. This is narrower than the sector-wide positioning above: peer education, facilitated workshops and tailored team training lead, with briefings and analysis feeding the learning. Where it conflicts with earlier sections, see the open decisions at the end.
 
+**Kris's intent:** Rare Intelligence supports organisations and individuals and does not compete with existing sector bodies. It is peer education and capacity building. When policy comes up, the subject is how to do it. The topic heading is "Policy and Advocacy in Practice", her choice over "Policy in practice", because everyone in the sector advocates.
+
 ### Public description
 
 Rare Intelligence is an initiative of Kris Pierce Consulting. We help individuals and organisations working in rare disease build practical skills through peer education, facilitated workshops and tailored team training.
