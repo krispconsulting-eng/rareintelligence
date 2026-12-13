@@ -198,3 +198,35 @@ Recorded as given.
 - "Rare Disease Academy" is a new name. Check it is free to use before it appears publicly.
 - Where "strategic consulting" and "advisory services" appear in the five-pillar model, decide whether they are sold by Rare Intelligence or by Kris Pierce Consulting, as the four-pillar model says.
 - The public-copy rule still applies: "intelligence" in the name only. "Premium intelligence products", "regulatory intelligence" and "commissioned intelligence" need public wording such as premium briefings, regulatory analysis and commissioned analysis.
+
+## Positioning update (Kris, 13 December 2026)
+
+Recorded as given. This is narrower than the sector-wide positioning above: peer education, facilitated workshops and tailored team training lead, with briefings and analysis feeding the learning. Where it conflicts with earlier sections, see the open decisions at the end.
+
+### Public description
+
+Rare Intelligence is an initiative of Kris Pierce Consulting. We help individuals and organisations working in rare disease build practical skills through peer education, facilitated workshops and tailored team training.
+
+From an Australian perspective, we use independent briefings and analysis to inform practical learning. Participants learn from one another, test their thinking and leave with something they can use in their own work. Responsible AI is part of that learning where it helps, with people checking claims against original sources.
+
+### How we fit alongside the sector
+
+Rare Intelligence complements the work of peak bodies, patient organisations and rare disease networks. We support people and organisations to contribute and advocate in their own voice. We do not claim to represent the sector or set policy positions on behalf of participants.
+
+Our offer is a focused practice session with feedback and a usable output. Where a good introductory course or peer network already exists, we can point people to it rather than recreate it.
+
+### Policy and Advocacy in Practice
+
+Advocacy is part of what many of us already do. This topic is about how to do it well: identify who can act, understand when and how to engage, and turn evidence and lived experience into a clear, workable ask.
+
+### First workshop to test: From Evidence to Action
+
+A facilitated Advocacy Ask Lab. Using a fictional rare disease scenario, participants work through one decision, identify who can act, test what the evidence supports and get peer feedback on their ask. They leave with a revised one-page ask in their own voice and a clear next step.
+
+**Internal, not public copy.** The initial pilot would test a 90-minute session commissioned by one host organisation. Individuals are learners, not necessarily the payer. Use independently created fictional cases, not material from charity, university or committee work. Pilot pricing and delivery are still to be tested. Bespoke advisory sits with Kris Pierce Consulting, subject to conflict checks.
+
+### Open decisions raised by this update
+
+- Does this replace the four-pillar and five-pillar models above, or sit inside them as the first offer?
+- The website tiles (Intelligence, Education, Capability), `PRODUCT.md` and `LINKEDIN-COMPANY-PAGE.md` still carry the earlier sector-wide description. Update them to this, or leave until the pilot has run?
+- Public name of the workshop: "From Evidence to Action" or "Advocacy Ask Lab".
