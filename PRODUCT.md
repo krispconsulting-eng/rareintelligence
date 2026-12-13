@@ -6,11 +6,11 @@ brand
 
 ## Positioning
 
-Rare Intelligence is a specialist intelligence, education and capacity-building initiative for the rare disease sector, with an Australian perspective and a global outlook. An initiative of Kris Pierce Consulting.
+Rare Intelligence helps individuals and organisations working in rare disease build practical skills through peer education, facilitated workshops and tailored team training. It complements the work of peak bodies, patient organisations and rare disease networks, and does not represent the sector or set policy positions. An initiative of Kris Pierce Consulting. (Updated 13 December 2026; see `brand/02-POSITIONING.md`.)
 
 - **Brand statement:** Knowledge. Insight. Capability.
-- **Tagline:** Independent analysis and education for the rare disease sector.
-- **Primary positioning:** Specialist analysis and professional development.
+- **Tagline:** Peer education and practical capacity building for people and organisations working in rare disease.
+- **Primary positioning:** Peer education and practical capacity building.
 
 The full approved profile copy is in `LINKEDIN-COMPANY-PAGE.md`. Treat it as the source of truth for positioning language.
 
