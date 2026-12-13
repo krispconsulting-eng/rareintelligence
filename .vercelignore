@@ -1,0 +1,8 @@
+# Publish only the public website. Everything else in this repository
+# (brand documents, plans, course material, working files) stays off the site.
+/*
+!/index.html
+!/privacy.html
+!/site.webmanifest
+!/vercel.json
+!/assets
