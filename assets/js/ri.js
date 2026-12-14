@@ -180,21 +180,26 @@
     start();
   }
 
-  // Newsletter: posts to the provider endpoint once one is set in data-endpoint.
-  // Until then it opens an email to info@ so no sign-up is lost.
+  // Newsletter: posts to /api/subscribe, which writes to the Notion CRM.
+  // If that isn't available it opens an email to info@ so no sign-up is lost.
   var form = document.getElementById('nl-form');
   if (form) form.addEventListener('submit', function (ev) {
     ev.preventDefault();
     var email = form.email.value.trim(), status = document.getElementById('nl-status');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { status.textContent = 'Please enter a valid email address.'; form.email.focus(); return; }
     var endpoint = form.getAttribute('data-endpoint');
-    if (endpoint) {
-      fetch(endpoint, { method: 'POST', body: new FormData(form) })
-        .then(function (r) { status.textContent = r.ok ? 'Thank you. Please check your inbox to confirm.' : 'Something went wrong. Please try again.'; })
-        .catch(function () { status.textContent = 'Something went wrong. Please try again.'; });
-    } else {
+    var viaEmail = function () {
       window.location.href = 'mailto:info@krispierce.com.au?subject=' + encodeURIComponent('Subscribe me to Rare Signal') + '&body=' + encodeURIComponent('Please add ' + email + ' to Rare Signal.');
       status.textContent = 'Your email app will open to confirm your subscription.';
-    }
+    };
+    if (!endpoint) { viaEmail(); return; }
+    status.textContent = 'Adding you…';
+    fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, company: form.company ? form.company.value : '' }) })
+      .then(function (r) {
+        if (r.ok) { status.textContent = 'Thank you. You\u2019re on the list for Rare Signal.'; form.reset(); }
+        else if (r.status === 400) { status.textContent = 'Please enter a valid email address.'; }
+        else { viaEmail(); }
+      })
+      .catch(viaEmail);
   });
 })();
