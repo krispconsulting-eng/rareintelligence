@@ -211,6 +211,8 @@ section { padding: 144px 0; }
 .newsletter .label { color: var(--ri-sky); }
 .newsletter h2 em { color: var(--ri-sky); }
 .newsletter .lead { color: #E3E9FF; margin-top: 28px; }
+.nl-areas { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.nl-areas li { font: 500 12px/1 var(--ri-font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ri-white); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 9px 14px; }
 .nl-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; align-items: end; }
 .nl-form { display: flex; gap: 12px; }
 .nl-form input { border-radius: 999px; flex: 1; min-width: 0; height: 56px; padding: 0 20px; border: 0; background: var(--ri-white); font: 400 17px var(--ri-font-sans); color: var(--ri-ink); }

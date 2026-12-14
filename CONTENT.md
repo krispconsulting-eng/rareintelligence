@@ -181,7 +181,7 @@ grounded, warm, anti-hype. Name the tool, the workflow, the time saved. Never
 
 ### 🔴 Podcast / newsletter
 - Confirm the podcast exists (name **Rare & Real**?) + platform links, or hide the block.
-- Newsletter name (**The Signal**), cadence, and where it's hosted (the brand doc lists email).
+- Newsletter name: **N of Few** proposed (Kris, 14 December 2026), replacing the working name The Signal; trade mark check with IP Australia still to do. Cadence: none, sent when there is news. Sections: the six topics, only those with news in each issue. Template: `brand/newsletter/n-of-few-issue-template.md`. Hosting still to decide.
 
 ---
 
