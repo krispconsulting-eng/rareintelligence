@@ -181,7 +181,7 @@ grounded, warm, anti-hype. Name the tool, the workflow, the time saved. Never
 
 ### 🔴 Podcast / newsletter
 - Confirm the podcast exists (name **Rare & Real**?) + platform links, or hide the block.
-- Newsletter name (**The Signal**), cadence, and where it's hosted (the brand doc lists email).
+- Newsletter name: **Rare Signal**, from Rare Intelligence (Kris, 14 December 2026). Strapline: "What's emerging in rare disease, what holds up, and what to watch next." Trade mark check with IP Australia still to do. Cadence: none, sent when there is news. Sections: the six topics, only those with news in each issue. Template: `brand/newsletter/rare-signal-issue-template.md`. Hosting still to decide.
 
 ---
 
