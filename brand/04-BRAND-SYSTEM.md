@@ -180,12 +180,57 @@ Exclude: DNA helixes, glowing brains, circuit imagery, hospital beds, hands hold
 | Asset | Format | Notes |
 |---|---|---|
 | Website | 1440 desktop, mobile first | White hero with headline and statistic; Ink footer |
-| LinkedIn posts | 1080 × 1080 or 1080 × 1350 | White or Paper; one statistic or one headline; logo bottom left |
+| LinkedIn posts | 1080 × 1080 or 1080 × 1350 | Use the social tile library (section 9a); one statistic or one headline; logo bottom left |
+| Rare Signal newsletter | Email, 720 px design width | See section 9b |
 | Slides | 16:9 | White content slides; Ink only for section dividers; mono label top left; logo bottom right |
 | Reports and briefings | A4 | White cover with statistic; Ink back cover; serif headings, Geist body |
 | Email signature | HTML | Name in Geist 600, role in Slate, logo image, no lines |
 
 LinkedIn and social avatar: `ri-icon-blue.svg`, chosen by Kris for presence in a feed (11 December 2026). LinkedIn cover: Paper, primary logo left, headline right. Favicon: `ri-favicon.svg`, circular since 12 December 2026 (Kris found the square harsh); `ri-icon-blue-circle.svg` is the matching circular avatar. Home-screen icons stay square because iOS and Android apply their own mask.
+
+## 9a. Social tiles (Kris, 14 December 2026)
+
+Every social post starts from the tile library, never from a blank canvas. The library is the "Rare Intelligence social tiles" design canvas in Claude (https://claude.ai/artifact/Scb7GNL3umq16kM2yQureF); its source files are in `brand/social/tiles/`.
+
+| Row | Tiles | Size |
+|---|---|---|
+| Core | Statistic, Headline, Quote, Brand statement | 1080 × 1080 |
+| Rare Signal | New issue, Fault Lines, Changemaker, Upcoming event | 1080 × 1350 |
+| The six topics | Science, Policy, Access, Community, Genomics, Responsible AI, each on its illustration with a frosted headline panel | 1080 × 1350 |
+| Photography | Full-bleed photo with a Blue panel | 1080 × 1350 |
+
+**Guardrails.** A tile that breaks one of these is not posted:
+
+1. Every number carries its source on the tile. No source, no number. The only approved figure so far is in section 5.
+2. One statistic or one headline per tile.
+3. One italic word per headline: Blue on light, Sky on Blue.
+4. No lines, borders or dividers. No black.
+5. Sky, Mist and Grey never on White, Paper or Pale.
+6. The logo from the supplied files only, at least 200 px wide, bottom left. Mono White on Blue.
+7. Photos show real people with consent recorded, always on a Blue panel, never mixed with an illustration.
+8. UK English, sentence case, no em dashes, no hype words, "intelligence" only in the name.
+9. Every [bracket] placeholder is replaced before posting.
+10. Alt text is written for every image.
+
+New tile types are added to the library first, following the same rules, then used.
+
+## 9b. Rare Signal, the newsletter (Kris, 14 December 2026)
+
+**Name:** Rare Signal, from Rare Intelligence. **Strapline:** What's emerging in rare disease, what holds up, and what to watch next.
+
+**Running order, never changed:** masthead; opening note from Kris with "In this issue"; Signals (the pillar updates, in the order Science, Policy, Access, Community, Genomics, Responsible AI); Fault Lines (Kris's column on a contested issue: the case for, the case against, then her read, signed); Changemaker (who is shaking things up); Upcoming events; one line from Rare Intelligence; footer.
+
+**Guardrails:**
+
+1. No schedule. It is sent when there is something worth the reader's time. Neither the email nor the website ever promises a frequency.
+2. Only the sections with news: two or three Signals, not six. A section with nothing worth sending is left out, never filled.
+3. Every Signal says what is emerging, how well it holds up (Early signal, Building or Holds up, in words) and what to watch next, with its source.
+4. Fault Lines gives each side its strongest case before "My read".
+5. Changemaker photos and quotes only with the person's permission; any interest Kris has in them is named.
+6. No sponsored items unless clearly labelled, and none that would breach the Medicines Australia Code of Conduct.
+7. The visual rules of this document apply: no lines, serif never below 28 px, one italic word per headline.
+
+The issue design is the "Rare Signal newsletter design" canvas in Claude (https://claude.ai/artifact/U13DAFxZXaceBRPs5t1Hxa), source in `brand/newsletter/design/`. The writing template is `brand/newsletter/rare-signal-issue-template.md`.
 
 ## 10. Logo
 
@@ -251,6 +296,7 @@ Kris asked for a more vibrant site in the register of bcg.com. The site now uses
 
 1. **Trademark search:** not done yet, by your decision. It's a risk: complete a search on "Rare Intelligence" (IP Australia, class 41 education and class 35/42 as relevant) before the logo is used publicly or printed.
 2. **Photography:** commissioned, or licensed documentary stock.
-3. **Zebra:** Kris is open to it as the rare disease mascot, but not as a stripe pattern and not inside the section 8 scene illustrations (12 December 2026). Where it does appear is still to be decided.
+3. **Trade marks for the newsletter:** search "Rare Signal" with IP Australia before it is used permanently.
+4. **Zebra:** Kris is open to it as the rare disease mascot, but not as a stripe pattern and not inside the section 8 scene illustrations (12 December 2026). Where it does appear is still to be decided.
 
-Settled: logo v1 approved; dot field retired (Kris, 11 December 2026); illustration approach adopted (Kris, 12 December 2026).
+Settled: logo v1 approved; dot field retired (Kris, 11 December 2026); illustration approach adopted (Kris, 12 December 2026); Rare Signal and the social tile library adopted (Kris, 14 December 2026).

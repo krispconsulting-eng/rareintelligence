@@ -142,7 +142,22 @@ Easings: standard `cubic-bezier(0.2, 0, 0, 1)`; out `cubic-bezier(0.16, 1, 0.3, 
 
 **Charts:** use Ink, Blue and Sky, with Slate for context series. Label series directly. No gridlines beyond a faint baseline. Every chart carries its source.
 
-**Abstract imagery:** none. 3D glass-ribbon renders were tried and retired the same day (Kris, 11 December 2026): one motif repeated read as wallpaper and as generic AI and tech styling. Until photography exists, type is the image: oversized italic serif words in brand colour on solid panels.
+**Illustration** leads on the website and in social (Kris, 12 December 2026). The approach is "one landscape, six views": every image is a scene in the same flat, layered country. Four rules:
+
+1. **One landscape.** Flat shapes in layers: far hills, near hills, foreground. No outlines, gradients, textures or stripe patterns.
+2. **One subject.** A single built or grown thing carries the topic: Science an observatory, Policy a signpost, Access a bridge, Community a town, Genomics a tree, Responsible AI a lighthouse. New topics get a new subject in the same landscape.
+3. **One point.** One round Amber light in every image (a sun, a moon or a lamp). It is the full stop from the icon, lit.
+4. **Blue leads.** At least half of every image is Blue, Sky or Pale. Amber, Sage and Lilac support. Nothing darker than deep blue; no black.
+
+Illustration colours, used in illustration only (type, buttons and layout stay in the section 3 palette): Amber `#F2B544` and Glow `#FBE3AE` for the point and anything it lights; Sage `#A6CBA8` and Fern `#5E9A78` for land and trees; Lilac `#B7A5EE` for roofs and distant hills. Orange and coral belong to Rare and Raw and are not used.
+
+Each illustration is drawn once at 4:5 (1080 x 1350) as a vector file with the sky kept clear for a headline. Square, card and banner crops come from that master. Files and the generator are in `brand/illustration/`; the sheet is `brand/illustration/illustration-sheet.html`.
+
+The zebra does not appear in these scenes (Kris, 12 December 2026). People are drawn small and plain, as figures in the landscape.
+
+**Photography** is for social posts about real people and real events, always with a Blue panel, and never combined with illustration in one image.
+
+**Abstract imagery:** none. 3D glass-ribbon renders were tried and retired (Kris, 11 December 2026).
 
 No photographs have been commissioned or licensed yet.
 
@@ -165,12 +180,57 @@ Exclude: DNA helixes, glowing brains, circuit imagery, hospital beds, hands hold
 | Asset | Format | Notes |
 |---|---|---|
 | Website | 1440 desktop, mobile first | White hero with headline and statistic; Ink footer |
-| LinkedIn posts | 1080 × 1080 or 1080 × 1350 | White or Paper; one statistic or one headline; logo bottom left |
+| LinkedIn posts | 1080 × 1080 or 1080 × 1350 | Use the social tile library (section 9a); one statistic or one headline; logo bottom left |
+| Rare Signal newsletter | Email, 720 px design width | See section 9b |
 | Slides | 16:9 | White content slides; Ink only for section dividers; mono label top left; logo bottom right |
 | Reports and briefings | A4 | White cover with statistic; Ink back cover; serif headings, Geist body |
 | Email signature | HTML | Name in Geist 600, role in Slate, logo image, no lines |
 
 LinkedIn and social avatar: `ri-icon-blue.svg`, chosen by Kris for presence in a feed (11 December 2026). LinkedIn cover: Paper, primary logo left, headline right. Favicon: `ri-favicon.svg`, circular since 12 December 2026 (Kris found the square harsh); `ri-icon-blue-circle.svg` is the matching circular avatar. Home-screen icons stay square because iOS and Android apply their own mask.
+
+## 9a. Social tiles (Kris, 14 December 2026)
+
+Every social post starts from the tile library, never from a blank canvas. The library is the "Rare Intelligence social tiles" design canvas in Claude (https://claude.ai/artifact/Scb7GNL3umq16kM2yQureF); its source files are in `brand/social/tiles/`.
+
+| Row | Tiles | Size |
+|---|---|---|
+| Core | Statistic, Headline, Quote, Brand statement | 1080 × 1080 |
+| Rare Signal | New issue, Fault Lines, Changemaker, Upcoming event | 1080 × 1350 |
+| The six topics | Science, Policy, Access, Community, Genomics, Responsible AI, each on its illustration with a frosted headline panel | 1080 × 1350 |
+| Photography | Full-bleed photo with a Blue panel | 1080 × 1350 |
+
+**Guardrails.** A tile that breaks one of these is not posted:
+
+1. Every number carries its source on the tile. No source, no number. The only approved figure so far is in section 5.
+2. One statistic or one headline per tile.
+3. One italic word per headline: Blue on light, Sky on Blue.
+4. No lines, borders or dividers. No black.
+5. Sky, Mist and Grey never on White, Paper or Pale.
+6. The logo from the supplied files only, at least 200 px wide, bottom left. Mono White on Blue.
+7. Photos show real people with consent recorded, always on a Blue panel, never mixed with an illustration.
+8. UK English, sentence case, no em dashes, no hype words, "intelligence" only in the name.
+9. Every [bracket] placeholder is replaced before posting.
+10. Alt text is written for every image.
+
+New tile types are added to the library first, following the same rules, then used.
+
+## 9b. Rare Signal, the newsletter (Kris, 14 December 2026)
+
+**Name:** Rare Signal, from Rare Intelligence. **Strapline:** What's emerging in rare disease, what holds up, and what to watch next.
+
+**Running order, never changed:** masthead; opening note from Kris with "In this issue"; Signals (the pillar updates, in the order Science, Policy, Access, Community, Genomics, Responsible AI); Fault Lines (Kris's column on a contested issue: the case for, the case against, then her read, signed); Changemaker (who is shaking things up); Upcoming events; one line from Rare Intelligence; footer.
+
+**Guardrails:**
+
+1. No schedule. It is sent when there is something worth the reader's time. Neither the email nor the website ever promises a frequency.
+2. Only the sections with news: two or three Signals, not six. A section with nothing worth sending is left out, never filled.
+3. Every Signal says what is emerging, how well it holds up (Early signal, Building or Holds up, in words) and what to watch next, with its source.
+4. Fault Lines gives each side its strongest case before "My read".
+5. Changemaker photos and quotes only with the person's permission; any interest Kris has in them is named.
+6. No sponsored items unless clearly labelled, and none that would breach the Medicines Australia Code of Conduct.
+7. The visual rules of this document apply: no lines, serif never below 28 px, one italic word per headline.
+
+The issue design is the "Rare Signal newsletter design" canvas in Claude (https://claude.ai/artifact/U13DAFxZXaceBRPs5t1Hxa), source in `brand/newsletter/design/`. The writing template is `brand/newsletter/rare-signal-issue-template.md`.
 
 ## 10. Logo
 
@@ -200,11 +260,11 @@ Transparent PNGs of every file are in `brand/logo/png/`. The full sheet is `bran
 
 ## 11. Supporting graphics
 
-The dot field (the signal) is retired (Kris, 11 December 2026). Layouts carry the brand through type, colour and space alone. The Sky point on the icon stays. Any future supporting graphic is an open decision (section 13).
+The dot field (the signal) is retired (Kris, 11 December 2026). The supporting graphic is now the illustration set in section 8 (Kris, 12 December 2026). The Sky point on the icon stays. No stripe patterns.
 
 ## 11a. Website style, v2 (11 December 2026)
 
-Kris asked for a more vibrant site in the register of bcg.com. The site now uses: a full-screen Ink hero with a slow Blue and Sky colour field; a Blue band of rolling italic words under the hero; a row of three figure tiles with proportion bars (every figure sourced); a centre-focus carousel of the six areas RI follows (auto-advances every 5 seconds, with pause, previous and next buttons, and stopped for reduced-motion visitors); one corner radius, 16 px on panels, tiles and images, 8 px on small chips, with pill-shaped buttons and inputs; frosted-glass panels (about 70% Paper with background blur) over imagery; oversized italic serif words on solid colour panels standing in for photography until photos exist; headlines revealed line by line, 80 ms apart; and full-width Blue, pale-blue and Ink sections. Still no borders or rules. When photography arrives, it replaces the colour fields, tinted towards Blue.
+Kris asked for a more vibrant site in the register of bcg.com. The site now uses: a full-screen Ink hero with a slow Blue and Sky colour field; a Blue band of rolling italic words under the hero; a row of three figure tiles with proportion bars (every figure sourced); a centre-focus carousel of the six areas RI follows, five cards in view on a loop with the centre card largest (auto-advances every 6 seconds, each move taking 0.9 seconds, with pause, previous and next buttons, and stopped for reduced-motion visitors); one corner radius, 16 px on panels, tiles and images, 8 px on small chips, with pill-shaped buttons and inputs; frosted-glass panels (about 70% Paper with background blur) over imagery; oversized italic serif words on solid colour panels standing in for photography until photos exist; headlines revealed line by line, 80 ms apart; and full-width Blue, pale-blue and Ink sections. Still no borders or rules. When photography arrives, it replaces the colour fields, tinted towards Blue.
 
 ## 12. CSS tokens
 
@@ -236,6 +296,7 @@ Kris asked for a more vibrant site in the register of bcg.com. The site now uses
 
 1. **Trademark search:** not done yet, by your decision. It's a risk: complete a search on "Rare Intelligence" (IP Australia, class 41 education and class 35/42 as relevant) before the logo is used publicly or printed.
 2. **Photography:** commissioned, or licensed documentary stock.
-3. **Zebra:** Kris likes it (11 December 2026), reopening the earlier "no zebra" call. Recommendation: social and awareness-day content only, never in the logo or on the website. Awaiting Kris's decision on where it goes.
+3. **Trade marks for the newsletter:** search "Rare Signal" with IP Australia before it is used permanently.
+4. **Zebra:** Kris is open to it as the rare disease mascot, but not as a stripe pattern and not inside the section 8 scene illustrations (12 December 2026). Where it does appear is still to be decided.
 
-Settled: logo v1 approved; dot field retired (Kris, 11 December 2026).
+Settled: logo v1 approved; dot field retired (Kris, 11 December 2026); illustration approach adopted (Kris, 12 December 2026); Rare Signal and the social tile library adopted (Kris, 14 December 2026).

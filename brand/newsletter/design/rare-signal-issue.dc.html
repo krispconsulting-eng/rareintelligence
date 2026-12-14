@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Rare Signal issue layout</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2A4FD6}a:hover{color:#1E3BA8}
+</style>
+</helmet>
+<div style="width: 720px; box-sizing: border-box; background: #FFFFFF; color: #0E1726; font-family: 'Geist', Arial, sans-serif; font-size: 16px; line-height: 1.6">
+
+  <!-- Masthead -->
+  <header style="background: #2A4FD6; color: #FFFFFF; padding: 56px 64px 48px">
+    <p style="margin: 0 0 22px; font: 500 12px/1 'Geist Mono', monospace; letter-spacing: .16em; text-transform: uppercase; color: #9DB4FF">From Rare Intelligence</p>
+    <h1 style="margin: 0; font: 400 88px/.95 'Instrument Serif', Georgia, serif; letter-spacing: -0.02em">Rare <em style="color: #9DB4FF">Signal.</em></h1>
+    <p style="margin: 22px 0 0; font: 400 21px/1.45 'Geist', Arial, sans-serif; color: #E3E9FF; max-width: 520px">What&rsquo;s emerging in rare disease, what holds up, and what to watch next.</p>
+    <div style="margin-top: 40px; display: flex; justify-content: space-between; font: 500 12px/1 'Geist Mono', monospace; letter-spacing: .12em; text-transform: uppercase; color: #C9D6FF">
+      <span>Issue [01]</span><span>[Day Month Year]</span>
+    </div>
+  </header>
+
+  <!-- Opening note -->
+  <section style="padding: 52px 64px 44px">
+    <p style="margin: 0 0 18px; font: 400 30px/1.25 'Instrument Serif', Georgia, serif; color: #0E1726">[Two or three sentences from Kris: the thread that runs through this issue, and why it is worth the reader&rsquo;s next ten minutes.]</p>
+    <p style="margin: 0; font-size: 15px; color: #454B57">Kris Pierce</p>
+    <div style="margin-top: 32px; background: #F6F4EF; border-radius: 16px; padding: 22px 26px">
+      <p style="margin: 0 0 12px; font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .16em; text-transform: uppercase; color: #2A4FD6">In this issue</p>
+      <ol style="margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.8; color: #0E1726">
+        <li>Signals: Science, Policy, Access</li>
+        <li>Fault Lines: [the question in a few words]</li>
+        <li>Changemaker: [name]</li>
+        <li>Upcoming events</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Signals -->
+  <section style="padding: 8px 64px 24px">
+    <div style="display: flex; align-items: baseline; justify-content: space-between; padding-bottom: 4px">
+      <h2 style="margin: 0; font: 400 44px/1 'Instrument Serif', Georgia, serif; letter-spacing: -0.01em">Signals</h2>
+      <span style="font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .14em; text-transform: uppercase; color: #454B57">Only the areas with news</span>
+    </div>
+
+    <sc-for list="{{signals}}" as="s" hint-placeholder-count="3">
+      <article style="display: flex; gap: 24px; padding: 32px 0">
+        <img src="{{s.img}}" alt="" style="width: 132px; height: 165px; object-fit: cover; border-radius: 12px; flex: none">
+        <div style="flex: 1; min-width: 0">
+          <p style="margin: 0 0 10px; font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .16em; text-transform: uppercase; color: #2A4FD6">{{s.topic}}</p>
+          <h3 style="margin: 0 0 14px; font: 400 28px/1.12 'Instrument Serif', Georgia, serif; color: #0E1726">[Headline in plain words]</h3>
+          <dl style="margin: 0; display: grid; grid-template-columns: 132px minmax(0, 1fr); column-gap: 14px; row-gap: 10px; font-size: 15px; line-height: 1.5">
+            <dt style="font-weight: 600; color: #0E1726">What&rsquo;s emerging</dt>
+            <dd style="margin: 0; color: #454B57">[One or two sentences on what changed.]</dd>
+            <dt style="font-weight: 600; color: #0E1726">Does it hold up</dt>
+            <dd style="margin: 0; color: #454B57">
+              <span style="display: inline-flex; align-items: center; gap: 8px; background: #E6ECFF; border-radius: 999px; padding: 4px 12px 4px 10px; font: 500 11px/1.4 'Geist Mono', monospace; letter-spacing: .08em; text-transform: uppercase; color: #1E3BA8; margin-bottom: 6px">
+                <span aria-hidden="true" style="display: inline-flex; gap: 3px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #1E3BA8"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: {{s.dot2}}"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: {{s.dot3}}"></span></span>{{s.strength}}
+              </span><br>[How strong the evidence or commitment is, and why.]
+            </dd>
+            <dt style="font-weight: 600; color: #0E1726">What to watch</dt>
+            <dd style="margin: 0; color: #454B57">[The next decision, result or date.]</dd>
+          </dl>
+          <a href="#" style="display: inline-block; margin-top: 14px; font-size: 14px; font-weight: 600; text-decoration: none">Source: [publisher] &rarr;</a>
+        </div>
+      </article>
+    </sc-for>
+  </section>
+
+  <!-- Fault Lines -->
+  <section style="margin: 28px 32px 0; background: #E6ECFF; border-radius: 20px; padding: 44px 40px 40px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline">
+      <p style="margin: 0; font: 500 12px/1 'Geist Mono', monospace; letter-spacing: .16em; text-transform: uppercase; color: #2A4FD6">Fault Lines</p>
+      <p style="margin: 0; font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .12em; text-transform: uppercase; color: #454B57">A column by Kris Pierce</p>
+    </div>
+    <h2 style="margin: 18px 0 26px; font: 400 40px/1.08 'Instrument Serif', Georgia, serif; letter-spacing: -0.01em; color: #0E1726">[The contested question, put plainly. Should&nbsp;X&nbsp;happen?]</h2>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+      <div style="background: #FFFFFF; border-radius: 14px; padding: 22px 22px 24px">
+        <p style="margin: 0 0 10px; font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .14em; text-transform: uppercase; color: #1E3BA8">The case for</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #454B57">[The strongest version of this side, as its best advocate would put it. Three or four sentences.]</p>
+      </div>
+      <div style="background: #FFFFFF; border-radius: 14px; padding: 22px 22px 24px">
+        <p style="margin: 0 0 10px; font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .14em; text-transform: uppercase; color: #1E3BA8">The case against</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #454B57">[The strongest version of the other side, just as fairly. Three or four sentences.]</p>
+      </div>
+    </div>
+    <div style="margin-top: 20px; background: #FFFFFF; border-radius: 14px; padding: 24px 22px 22px">
+      <p style="margin: 0 0 12px; font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .14em; text-transform: uppercase; color: #2A4FD6">My read</p>
+      <p style="margin: 0; font: italic 400 28px/1.28 'Instrument Serif', Georgia, serif; color: #0E1726">[Where Kris lands, and what would change her mind. Direct, specific, one short paragraph.]</p>
+      <p style="margin: 18px 0 0; font-size: 14px; color: #454B57">Kris Pierce &middot; <a href="#" style="font-weight: 600; text-decoration: none">Reply and tell me where you land &rarr;</a></p>
+    </div>
+  </section>
+
+  <!-- Changemaker -->
+  <section style="padding: 56px 64px 8px">
+    <p style="margin: 0 0 10px; font: 500 12px/1 'Geist Mono', monospace; letter-spacing: .16em; text-transform: uppercase; color: #2A4FD6">Who&rsquo;s shaking things up</p>
+    <h2 style="margin: 0 0 26px; font: 400 44px/1 'Instrument Serif', Georgia, serif; letter-spacing: -0.01em">Changemaker</h2>
+    <div style="display: flex; gap: 28px; align-items: flex-start">
+      <div data-picture-slot style="width: 200px; aspect-ratio: 4 / 5; flex: none; border-radius: 14px; background: #ECE8DF; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #454B57">Photo of [name]</div>
+      <div style="flex: 1; min-width: 0">
+        <h3 style="margin: 0 0 4px; font: 400 32px/1.1 'Instrument Serif', Georgia, serif; color: #0E1726">[Name]</h3>
+        <p style="margin: 0 0 16px; font-size: 15px; font-weight: 500; color: #1E3BA8">[Role, organisation, where]</p>
+        <p style="margin: 0 0 14px; font-size: 15px; line-height: 1.6; color: #454B57">[What they are doing differently, and why it matters to the rest of the sector. Three or four sentences.]</p>
+        <p style="margin: 0 0 16px; font: italic 400 28px/1.2 'Instrument Serif', Georgia, serif; color: #0E1726">&ldquo;[One line in their own words, with permission.]&rdquo;</p>
+        <a href="#" style="font-size: 14px; font-weight: 600; text-decoration: none">Follow their work &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming events -->
+  <section style="padding: 56px 64px 16px">
+    <div style="display: flex; align-items: baseline; justify-content: space-between; padding-bottom: 12px">
+      <h2 style="margin: 0; font: 400 44px/1 'Instrument Serif', Georgia, serif; letter-spacing: -0.01em">Upcoming</h2>
+      <span style="font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .14em; text-transform: uppercase; color: #454B57">Events worth your time</span>
+    </div>
+    <sc-for list="{{events}}" as="e" hint-placeholder-count="3">
+      <div style="display: flex; gap: 22px; align-items: center; padding: 12px 0">
+        <div style="width: 72px; flex: none; text-align: center; background: #F6F4EF; border-radius: 12px; padding: 10px 0">
+          <div style="font: 400 30px/1 'Instrument Serif', Georgia, serif; color: #2A4FD6">[DD]</div>
+          <div style="margin-top: 4px; font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .12em; text-transform: uppercase; color: #454B57">[Mon]</div>
+        </div>
+        <div style="flex: 1; min-width: 0">
+          <p style="margin: 0 0 4px; font-size: 17px; font-weight: 600; color: #0E1726">[Event name]</p>
+          <p style="margin: 0; font-size: 14px; color: #454B57">{{e.where}}</p>
+        </div>
+        <a href="#" style="flex: none; font-size: 14px; font-weight: 600; text-decoration: none">Details &rarr;</a>
+      </div>
+    </sc-for>
+  </section>
+
+  <!-- From Rare Intelligence -->
+  <section style="padding: 40px 64px 52px">
+    <div style="background: #F6F4EF; border-radius: 16px; padding: 24px 28px; display: flex; gap: 20px; align-items: center; justify-content: space-between">
+      <div style="min-width: 0">
+        <p style="margin: 0 0 6px; font: 500 11px/1 'Geist Mono', monospace; letter-spacing: .16em; text-transform: uppercase; color: #2A4FD6">From Rare Intelligence</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #0E1726">[One line: a workshop, peer education session or briefing. Leave out if there is nothing.]</p>
+      </div>
+      <a href="#" style="flex: none; display: inline-flex; align-items: center; height: 46px; padding: 0 22px; border-radius: 999px; background: #2A4FD6; color: #FFFFFF; font-size: 14px; font-weight: 600; text-decoration: none">Find out more</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background: #1E3BA8; color: #DCE4FF; padding: 40px 64px 44px; font-size: 13px; line-height: 1.6">
+    <img src="/_blob/37e44dd55e1cd63217ec2bfc9ede8aea" alt="Rare Intelligence" style="height: 22px; display: block; margin-bottom: 20px">
+    <p style="margin: 0 0 8px">You&rsquo;re receiving Rare Signal because you subscribed at Rare Intelligence. It arrives when there is something worth your time.</p>
+    <p style="margin: 0 0 8px"><a href="#" style="color: #FFFFFF">Unsubscribe</a> &middot; <a href="#" style="color: #FFFFFF">Privacy policy</a> &middot; <a href="#" style="color: #FFFFFF">Forward to a colleague</a></p>
+    <p style="margin: 0; color: #B9C8FF">Rare Intelligence is an initiative of Kris Pierce Consulting.</p>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":720,"height":3960}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const on = '#1E3BA8', off = '#B7C5F5';
+    return {
+      signals: [
+        { topic: 'Science', img: '/_blob/e4948d65bb7d124998cf32933407c94b', strength: 'Early signal', dot2: off, dot3: off },
+        { topic: 'Policy', img: '/_blob/9a5770a136a13c3595dca9ec2121a796', strength: 'Building', dot2: on, dot3: off },
+        { topic: 'Access', img: '/_blob/bae208a2f3a6bba0f12e44bedd6b8f78', strength: 'Holds up', dot2: on, dot3: on }
+      ],
+      events: [
+        { where: '[Online]' },
+        { where: '[City, venue]' },
+        { where: '[Online or city]' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
