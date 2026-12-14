@@ -76,7 +76,7 @@ A single page is the right call for now. It loads fast, has nothing half-finishe
 ### Decisions I need from you
 
 1. **Three programme areas:** are Intelligence, Education and Capability the right three, or do you have three named programmes already?
-2. **Newsletter tool:** any preference? If not, I'll recommend one that suits a static site and Australian consent rules. And how often: monthly is realistic for one person.
+2. **Newsletter tool:** any preference? If not, I'll recommend one that suits a static site and Australian consent rules. And how often: **decided, no fixed cadence** (Kris, 14 December 2026). The briefing goes out when there is something worth sending; the site never promises a frequency.
 3. **Enquiries:** a contact form (needs a form service) or a plain email link? The email link is simplest and costs nothing.
 4. **Photo of you:** include one in "Who we are", or keep it text only for now?
 5. **Independence policy:** shall I draft it for you to edit? It should be live when the site is.
@@ -90,7 +90,7 @@ Things to add when the content exists. Each one waits for a trigger; none should
 | --- | --- | --- |
 | **Photography** in the hero, founder panel and programme tiles (currently colour and type) | First commissioned or licensed photos | Use the photography brief in the brand system (section 8). Tint towards Blue. Photo of Kris first. |
 | **Photos on the "What we follow" carousel** | Licensed or commissioned photos, one per area | Set each card's `data-photo` in index.html; the big word then hides behind the photo's glass panel. |
-| **Latest briefings row**: three cards, centre card larger, previous and next buttons | First monthly briefing published | Each card: image, glass panel with label, date and serif title. If it ever auto-plays, add a pause button (WCAG 2.2.2). |
+| ~~**Latest briefings row**~~ | Dropped (Kris, 14 December 2026) | No blog or dated briefings list on the site: with no fixed cadence it would look stale between issues. If past issues need a home, use the email platform's own archive page and link to it. |
 | **Work and impact row**: the active card widens to show a summary and button | First client work that can be named | Only with the client's permission. |
 | **Figure badges** on case-study cards (for example "3 programmes delivered") | Real, sourced results | Never estimated or rounded up. |
 | **Independence page** linked from the footer and Work with us | Kris supplies the policy | Replaces the "Policy to come" placeholder. |
