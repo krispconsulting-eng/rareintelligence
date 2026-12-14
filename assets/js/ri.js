@@ -193,7 +193,7 @@
         .then(function (r) { status.textContent = r.ok ? 'Thank you. Please check your inbox to confirm.' : 'Something went wrong. Please try again.'; })
         .catch(function () { status.textContent = 'Something went wrong. Please try again.'; });
     } else {
-      window.location.href = 'mailto:info@krispierce.com.au?subject=' + encodeURIComponent('Subscribe me to N of Few') + '&body=' + encodeURIComponent('Please add ' + email + ' to N of Few, the Rare Intelligence briefing.');
+      window.location.href = 'mailto:info@krispierce.com.au?subject=' + encodeURIComponent('Subscribe me to Rare Signal') + '&body=' + encodeURIComponent('Please add ' + email + ' to Rare Signal.');
       status.textContent = 'Your email app will open to confirm your subscription.';
     }
   });

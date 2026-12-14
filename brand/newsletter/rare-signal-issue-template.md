@@ -1,15 +1,16 @@
-# N of Few: issue template
+# Rare Signal: issue template
 
-**N of Few** is the Rare Intelligence briefing. Proposed name, 14 December 2026: check IP Australia before it is final.
+**Rare Signal**, from Rare Intelligence (Kris, 14 December 2026). Check IP Australia before filing or printing the name anywhere permanent.
 
-Always pair the name with the strapline the first time it appears: *N of Few: the Rare Intelligence briefing.*
+**Strapline:** What's emerging in rare disease, what holds up, and what to watch next.
 
 ## Rules
 
 - **No schedule.** Send an issue when there is something worth the reader's time. Never promise a frequency, in the email or on the site.
 - **Only the sections with news.** Keep two or three sections per issue. Delete the rest; never fill a section to make it look complete.
 - **Same order every time**, so regular readers know where to look: Science, Policy, Access, Community, Genomics, Responsible AI.
-- **Each item has three parts:** what changed, why it matters to the reader's work, and the source link.
+- **Each item follows the strapline:** what's emerging, whether it holds up, and what to watch next, with the source link.
+- **"Holds up" is the point.** Say plainly how strong the evidence or the commitment is: early data, a single trial, a draft policy, a funded decision. This is what makes Rare Signal different from a news round-up.
 - **Short.** Each item takes about one minute to read. Link out for detail.
 - **Independent.** Name any interest you have in an item. No sponsored items unless clearly labelled, and none that would breach the Medicines Australia Code of Conduct.
 - **Voice:** follow `brand/03-BRAND-VOICE.md`. UK English, no em dashes.
@@ -18,58 +19,64 @@ Always pair the name with the strapline the first time it appears: *N of Few: th
 
 ## Copy this for each issue
 
-**Subject line:** [The one change readers most need to know about, in plain words]
+**Subject line:** [The one signal readers most need, in plain words]
 
 **Preview text:** [One line on what else is inside]
 
 ---
 
-### N of Few
-*The Rare Intelligence briefing · Issue [number] · [date]*
+### Rare Signal
+*From Rare Intelligence · Issue [number] · [date]*
 
 [Two or three sentences: the thread that runs through this issue, if there is one. Delete this paragraph if there isn't.]
 
 ### Science
 **[Headline in plain words]**
-What changed: [one or two sentences]
-What it means for your work: [one or two sentences]
+What's emerging: [one or two sentences]
+Does it hold up: [how strong it is, and why]
+What to watch next: [the next decision, result or date]
 Source: [link]
 
 ### Policy
 **[Headline]**
-What changed:
-What it means for your work:
+What's emerging:
+Does it hold up:
+What to watch next:
 Source:
 
 ### Access
 **[Headline]**
-What changed:
-What it means for your work:
+What's emerging:
+Does it hold up:
+What to watch next:
 Source:
 
 ### Community
 **[Headline]**
-What changed:
-What it means for your work:
+What's emerging:
+Does it hold up:
+What to watch next:
 Source:
 
 ### Genomics
 **[Headline]**
-What changed:
-What it means for your work:
+What's emerging:
+Does it hold up:
+What to watch next:
 Source:
 
 ### Responsible AI
 **[Headline]**
-What changed:
-What it means for your work:
+What's emerging:
+Does it hold up:
+What to watch next:
 Source:
 
 ---
 
 **From Rare Intelligence** (optional, one line): [A workshop, a peer education session or a new briefing. Leave out if there is nothing.]
 
-*You are receiving N of Few because you subscribed at Rare Intelligence. Unsubscribe at any time.*
+*You are receiving Rare Signal because you subscribed at Rare Intelligence. Unsubscribe at any time.*
 *Rare Intelligence is an initiative of Kris Pierce Consulting.*
 
 ---
@@ -77,6 +84,7 @@ Source:
 ## Before you send
 
 - [ ] Two or three sections, not six
+- [ ] Every item says how well it holds up
 - [ ] Every item has a working source link
 - [ ] Any interest of yours is named
 - [ ] No promise of when the next issue will come
