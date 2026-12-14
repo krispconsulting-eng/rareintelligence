@@ -198,6 +198,7 @@ Every social post starts from the tile library, never from a blank canvas. The l
 | Rare Signal | New issue, Fault Lines, Changemaker, Upcoming event | 1080 × 1350 |
 | The six topics | Science, Policy, Access, Community, Genomics, Responsible AI, each on its illustration with a frosted headline panel | 1080 × 1350 |
 | Photography | Full-bleed photo with a Blue panel | 1080 × 1350 |
+| Announcement | New course, workshop, programme or product: topic illustration in a rounded frame, Blue Deep surface, up to four fact chips, white button | 1080 × 1350 |
 
 **Guardrails.** A tile that breaks one of these is not posted:
 
@@ -211,6 +212,8 @@ Every social post starts from the tile library, never from a blank canvas. The l
 8. UK English, sentence case, no em dashes, no hype words, "intelligence" only in the name.
 9. Every [bracket] placeholder is replaced before posting.
 10. Alt text is written for every image.
+
+**Announcement tile.** Used only when a course, workshop, programme or product opens, and at most once a fortnight, so it keeps its weight. It is the only tile on Blue Deep. Illustration from the offer's topic, never a photo. Up to four fact chips (length, format, date, price; "Pilot" or "Register interest" when there is no price). A sponsor is named under the label and in the first line of the post.
 
 New tile types are added to the library first, following the same rules, then used.
 
