@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Rare Intelligence · Image and graphic approach, draft v2</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0E1726; --blue:#2A4FD6; --deep:#1E3BA8; --sky:#9DB4FF; --pale:#E6ECFF; --paper:#F6F4EF; --stone:#ECE8DF; --slate:#454B57;
+          --amber:#F2B544; --glow:#FBE3AE; --sage:#A6CBA8; --fern:#5E9A78; --lilac:#B7A5EE; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 400 17px/1.55 Geist, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  .page { width: 1440px; margin: 0 auto; padding: 72px 80px 88px; }
+  .label { font: 500 12px/1 "Geist Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
+  h1 { font: 400 84px/.98 "Instrument Serif", serif; letter-spacing: -0.02em; margin: 18px 0 20px; }
+  h1 em, h2 em { color: var(--blue); }
+  h2 { font: 400 44px/1.05 "Instrument Serif", serif; letter-spacing: -0.01em; margin: 0 0 28px; }
+  .lead { font-size: 21px; line-height: 1.5; color: var(--slate); max-width: 820px; margin: 0; }
+  section { margin-top: 88px; }
+  .grid6 { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+  .grid6 figure { margin: 0; }
+  .grid6 img { display: block; width: 100%; border-radius: 16px; }
+  .grid6 figcaption { margin-top: 12px; }
+  .grid6 b { display: block; font: 400 24px/1.1 "Instrument Serif", serif; }
+  .grid6 span { font-size: 14px; color: var(--slate); }
+  .rules { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .rule { background: var(--paper); border-radius: 16px; padding: 28px 24px 30px; }
+  .rule i { font: italic 400 56px/1 "Instrument Serif", serif; color: var(--blue); display: block; margin-bottom: 18px; }
+  .rule b { display: block; font: 400 26px/1.1 "Instrument Serif", serif; margin-bottom: 10px; }
+  .rule p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--slate); }
+  .two { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; align-items: start; }
+  .swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .sw { border-radius: 12px; height: 108px; padding: 12px; display: flex; flex-direction: column; justify-content: flex-end; font: 500 11px/1.4 "Geist Mono", monospace; letter-spacing: .06em; }
+  .sw b { font: 600 13px/1.3 Geist, sans-serif; letter-spacing: 0; }
+  .note { font-size: 15px; color: var(--slate); margin: 18px 0 0; max-width: 640px; }
+  .bar { display: flex; height: 22px; border-radius: 999px; overflow: hidden; margin-top: 28px; }
+  .bar div { height: 100%; }
+  .uses { display: grid; grid-template-columns: 4fr 4fr 4fr; gap: 24px; align-items: start; }
+  .use-cap { font-size: 14px; color: var(--slate); margin-top: 12px; }
+  .tile { border-radius: 16px; overflow: hidden; aspect-ratio: 4 / 5; background: var(--paper); display: flex; flex-direction: column; }
+  .tile img.art { width: 100%; height: 70%; object-fit: cover; object-position: 0 50%; display: block; }
+  .tile .panel { flex: 1; padding: 22px 26px 20px; display: flex; flex-direction: column; }
+  .tile .panel h3 { font: 400 34px/1.04 "Instrument Serif", serif; margin: 10px 0 auto; letter-spacing: -0.01em; }
+  .tile .panel h3 em { color: var(--blue); }
+  .tile .panel img { height: 20px; display: block; align-self: flex-start; }
+  .card { position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 23 / 32; }
+  .card img.art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .card .word { position: absolute; left: 24px; top: 22px; font: italic 400 64px/.9 "Instrument Serif", serif; letter-spacing: -0.03em; color: #fff; }
+  .photo { position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 4 / 5; background: linear-gradient(160deg, #8fa3c7, #5b7099); display: flex; align-items: center; justify-content: center; color: #fff; text-align: center; font: 500 12px/1.6 "Geist Mono", monospace; letter-spacing: .12em; text-transform: uppercase; }
+  .photo .panel { position: absolute; left: 20px; right: 20px; bottom: 20px; background: var(--blue); border-radius: 12px; padding: 22px 26px; text-align: left; text-transform: none; letter-spacing: 0; }
+  .photo .panel .label { color: var(--sky); }
+  .photo .panel h3 { font: 400 32px/1.05 "Instrument Serif", serif; margin: 10px 0 0; color: #fff; }
+  .never { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .never div { border-radius: 16px; padding: 26px 28px; }
+  .never .yes { background: var(--pale); } .never .no { background: var(--paper); }
+  .never b { display: block; font: 400 26px/1.1 "Instrument Serif", serif; margin-bottom: 8px; }
+  .never p { margin: 0; font-size: 15px; color: var(--slate); }
+  footer { margin-top: 72px; font-size: 13px; color: var(--slate); display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="label">Image and graphic approach · Draft v2 · 12 December 2026</div>
+  <h1>One landscape, <em>six views.</em></h1>
+  <p class="lead">Every Rare Intelligence image is a view of the same country: flat layered hills, one built thing that stands for the topic and one amber light. Illustration leads on the website and in social. Photography is kept for real people and real events.</p>
+
+  <section>
+    <div class="grid6">
+      <figure><img src="ri-illustration-science.svg" alt=""><figcaption><b>Science</b><span>The observatory: looking closely</span></figcaption></figure>
+      <figure><img src="ri-illustration-policy.svg" alt=""><figcaption><b>Policy</b><span>The signpost: where the road divides</span></figcaption></figure>
+      <figure><img src="ri-illustration-access.svg" alt=""><figcaption><b>Access</b><span>The bridge: how treatment gets across</span></figcaption></figure>
+      <figure><img src="ri-illustration-community.svg" alt=""><figcaption><b>Community</b><span>The town: people gathered</span></figcaption></figure>
+      <figure><img src="ri-illustration-genomics.svg" alt=""><figcaption><b>Genomics</b><span>The tree: branch, root and the one that differs</span></figcaption></figure>
+      <figure><img src="ri-illustration-responsible-ai.svg" alt=""><figcaption><b>Responsible AI</b><span>The lighthouse: a light used with care</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Four rules that make it <em>recognisable</em></h2>
+    <div class="rules">
+      <div class="rule"><i>1</i><b>One landscape</b><p>Flat shapes in layers: far hills, near hills, foreground. No outlines, gradients, textures or stripe patterns.</p></div>
+      <div class="rule"><i>2</i><b>One subject</b><p>A single built or grown thing carries the topic. Drawn simply, with enough small detail to reward a second look.</p></div>
+      <div class="rule"><i>3</i><b>One point</b><p>One round amber light in every image: a sun, a moon or a lamp. It is the full stop from the icon, lit.</p></div>
+      <div class="rule"><i>4</i><b>Blue leads</b><p>At least half of every image is Blue, Sky or Pale. Amber, sage and lilac support. Nothing darker than deep blue.</p></div>
+    </div>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Colour: brand blues, <em>three companions</em></h2>
+      <div class="swatches">
+        <div class="sw" style="background:var(--blue);color:#fff"><b>Blue</b>#2A4FD6</div>
+        <div class="sw" style="background:var(--deep);color:#fff"><b>Blue Deep</b>#1E3BA8</div>
+        <div class="sw" style="background:var(--sky)"><b>Sky</b>#9DB4FF</div>
+        <div class="sw" style="background:var(--pale)"><b>Pale</b>#E6ECFF</div>
+        <div class="sw" style="background:var(--paper)"><b>Paper</b>#F6F4EF</div>
+        <div class="sw" style="background:var(--amber)"><b>Amber</b>#F2B544</div>
+        <div class="sw" style="background:var(--glow)"><b>Glow</b>#FBE3AE</div>
+        <div class="sw" style="background:var(--sage)"><b>Sage</b>#A6CBA8</div>
+        <div class="sw" style="background:var(--fern);color:#fff"><b>Fern</b>#5E9A78</div>
+        <div class="sw" style="background:var(--lilac)"><b>Lilac</b>#B7A5EE</div>
+      </div>
+      <div class="bar"><div style="width:58%;background:var(--blue)"></div><div style="width:14%;background:var(--sky)"></div><div style="width:12%;background:var(--sage)"></div><div style="width:9%;background:var(--lilac)"></div><div style="width:7%;background:var(--amber)"></div></div>
+      <p class="note">The bar shows the rough balance in any one image. Amber is the opposite of blue on the colour wheel, so a small amount does a lot of work: it is kept for the point and for anything the point lights (windows, a lamp, the one fruit that differs). Amber, sage and lilac are for illustration only; type, buttons and layout stay in the existing palette.</p>
+    </div>
+    <div>
+      <h2>Formats</h2>
+      <p class="note" style="margin-top:0">Each illustration is drawn once at 4:5 (1080 × 1350) as a vector file, with the sky kept clear for a headline and the subject in the middle third.</p>
+      <p class="note">From that one master: LinkedIn portrait as drawn; square by cropping the top; website cards and tiles at their own ratio; a wide crop of the hills alone for banners and covers.</p>
+      <p class="note">New topics get a new subject in the same landscape, so the library grows without the look drifting.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>In use</h2>
+    <div class="uses">
+      <div>
+        <div class="tile"><img class="art" src="ri-illustration-access.svg" alt="">
+          <div class="panel"><div class="label">Access</div><h3>How treatments <em>reach people.</em></h3><img src="../logo/ri-logo-primary.svg" alt="Rare Intelligence"></div>
+        </div>
+        <div class="use-cap">LinkedIn portrait: illustration above, one headline and the logo on Paper below.</div>
+      </div>
+      <div style="padding: 0 40px;">
+        <div class="card"><img class="art" src="ri-illustration-responsible-ai.svg" alt=""><span class="word" style="color:var(--blue)">Responsible AI</span></div>
+        <div class="use-cap">Website carousel card: the illustration replaces the plain colour panel.</div>
+      </div>
+      <div>
+        <div class="photo">Photograph<br>cool grade, natural light
+          <div class="panel"><div class="label">Event</div><h3>Rare Disease Day forum, Sydney</h3></div>
+        </div>
+        <div class="use-cap">Photography in social: real people and events only, with a Blue panel. Never combined with illustration in one image.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="never">
+      <div class="yes"><b>Always</b><p>One subject and one amber point. Flat shapes. Blue leading. Sky clear for type. People drawn small and plain, as figures in the landscape.</p></div>
+      <div class="no"><b>Never</b><p>Black. Stripe patterns as texture. The zebra inside these scenes. DNA helixes, glowing brains, robots, circuit boards, hospital beds, pills, puzzle pieces. 3D renders. AI-generated people presented as real.</p></div>
+    </div>
+  </section>
+
+  <footer><span>Rare Intelligence · An initiative of Kris Pierce Consulting</span><span>Draft for Kris's review. Illustrations are generated by brand/illustration/build.py.</span></footer>
+</div>
+</body>
+</html>

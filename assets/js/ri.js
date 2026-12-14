@@ -80,25 +80,86 @@
     }
   }
 
-  // Carousel: centre card enlarged; auto-advances every 5 s unless paused or motion is reduced
+  // Carousel: five cards in view on a loop, centre card enlarged; auto-advances every 6 s unless paused or motion is reduced
   var track = document.getElementById('car-track');
   if (track) {
     var cards = Array.prototype.slice.call(track.children), idx = 0, timer = null, paused = reduce;
     var pauseBtn = document.getElementById('car-pause'), live = document.getElementById('car-live');
     cards.forEach(function (c) { var ph = c.getAttribute('data-photo'); if (ph) c.style.backgroundImage = 'url(' + ph + ')'; });
-    var show = function (i, announce) {
-      idx = (i + cards.length) % cards.length;
-      cards.forEach(function (c, k) { c.classList.toggle('active', k === idx); c.setAttribute('aria-hidden', k === idx ? 'false' : 'true'); });
-      var m = window.matchMedia('(max-width: 860px)').matches, small = m ? 220 : 280, activeW = m ? 300 : 400, gap = 24;
-      var vw = track.parentNode.clientWidth, left = idx * (small + gap);
-      track.style.transform = 'translateX(' + (vw / 2 - left - activeW / 2) + 'px)';
+    var n = cards.length, hop = null, movingUntil = 0, inView = true, hover = false;
+    var box = track.parentNode;
+    box.classList.add('js');
+    // Timing: one move takes 900 ms with a soft start and stop; a card then rests for about five seconds.
+    var DUR = 900, REST = 6000;
+    var EASE = 'cubic-bezier(0.65, 0, 0.35, 1)';      // soft start, soft stop
+    var EASE_OUT = 'cubic-bezier(0.2, 0.55, 0.3, 1)'; // a click while cards are still moving, and the card re-entering on a two-card move
+    // Five cards in view on a loop: slot 0 is the centre, -1/1 and -2/2 sit either side, -3/3 wait out of sight
+    var place = function (dir) {
+      cards.forEach(function (c, k) {
+        var d = ((k - idx) % n + n) % n;
+        if (d > n / 2) d -= n;
+        if (d >= 3 || d <= -3) d = (Math.abs(d) * 2 === n) ? (dir > 0 ? -3 : 3) : (d > 0 ? 3 : -3);
+        c.setAttribute('data-pos', d);
+        c.classList.toggle('active', d === 0);
+        c.setAttribute('aria-hidden', d === 0 ? 'false' : 'true');
+      });
+    };
+    var step = function (dir, announce, dur, ease) {
+      var now = Date.now();
+      dur = dur || DUR;
+      ease = ease || (now < movingUntil ? EASE_OUT : EASE);
+      box.style.setProperty('--car-dur', dur + 'ms');
+      box.style.setProperty('--car-ease', ease);
+      // Move the waiting card to the side it will enter from, without animating the jump
+      cards.forEach(function (c) {
+        var p = +c.getAttribute('data-pos');
+        if (Math.abs(p) === 3 && p !== dir * 3) { c.classList.add('no-anim'); c.setAttribute('data-pos', dir * 3); }
+      });
+      void track.offsetWidth;
+      cards.forEach(function (c) { c.classList.remove('no-anim'); });
+      idx = (idx + dir + n) % n;
+      place(dir);
+      movingUntil = now + dur;
       if (announce) live.textContent = cards[idx].querySelector('.car-label').textContent;
     };
-    var start = function () { stop(); if (!paused) timer = setInterval(function () { show(idx + 1); }, 5000); };
+    var goTo = function (k) {
+      var d = +cards[k].getAttribute('data-pos');
+      if (!d || Math.abs(d) > 2 || hop) return;
+      var dir = d > 0 ? 1 : -1;
+      if (Math.abs(d) === 1) { step(dir, true); return; }
+      // Two cards away: every card makes one continuous move. The card leaving the far edge fades out there,
+      // then fades back in on the opposite edge, so nothing crosses the row.
+      var wrap = null, total = 1000;
+      cards.forEach(function (c) { if (+c.getAttribute('data-pos') === -2 * dir) wrap = c; });
+      step(dir, false, total, EASE);
+      idx = (idx + dir + n) % n;
+      place(dir);
+      live.textContent = cards[idx].querySelector('.car-label').textContent;
+      if (wrap) wrap.setAttribute('data-pos', -3 * dir);
+      hop = setTimeout(function () {
+        if (wrap) {
+          wrap.classList.add('no-anim'); wrap.setAttribute('data-pos', 3 * dir);
+          void track.offsetWidth;
+          wrap.classList.remove('no-anim');
+          wrap.style.transitionDuration = (total / 2) + 'ms';
+          wrap.style.transitionTimingFunction = EASE_OUT;
+          wrap.setAttribute('data-pos', 2 * dir);
+        }
+        hop = setTimeout(function () {
+          hop = null;
+          if (wrap) { wrap.style.transitionDuration = ''; wrap.style.transitionTimingFunction = ''; }
+        }, total / 2);
+      }, total / 2);
+    };
+    var start = function () {
+      stop();
+      if (paused || hover || !inView) return;
+      timer = setInterval(function () { if (!document.hidden && !hop) step(1); }, REST);
+    };
     var stop = function () { if (timer) clearInterval(timer); timer = null; };
-    document.getElementById('car-next').addEventListener('click', function () { show(idx + 1, true); start(); });
-    document.getElementById('car-prev').addEventListener('click', function () { show(idx - 1, true); start(); });
-    cards.forEach(function (c, k) { c.addEventListener('click', function () { show(k, true); start(); }); });
+    document.getElementById('car-next').addEventListener('click', function () { if (!hop) step(1, true); start(); });
+    document.getElementById('car-prev').addEventListener('click', function () { if (!hop) step(-1, true); start(); });
+    cards.forEach(function (c, k) { c.addEventListener('click', function () { goTo(k); start(); }); });
     pauseBtn.addEventListener('click', function () {
       paused = !paused; pauseBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
       pauseBtn.setAttribute('aria-label', paused ? 'Play carousel' : 'Pause carousel');
@@ -106,10 +167,17 @@
       paused ? stop() : start();
     });
     if (reduce) { pauseBtn.setAttribute('aria-pressed', 'true'); pauseBtn.setAttribute('aria-label', 'Play carousel'); pauseBtn.firstChild.innerHTML = '&#9654;'; }
-    track.parentNode.addEventListener('mouseenter', stop);
-    track.parentNode.addEventListener('mouseleave', start);
-    window.addEventListener('resize', function () { show(idx); });
-    show(2); start();
+    box.addEventListener('mouseenter', function () { hover = true; stop(); });
+    box.addEventListener('mouseleave', function () { hover = false; start(); });
+    // Only cycle while the carousel is on screen, so visitors arrive at the first card
+    if ('IntersectionObserver' in window) {
+      inView = false;
+      new IntersectionObserver(function (es) { inView = es[0].isIntersecting; inView ? start() : stop(); }, { threshold: 0.35 }).observe(box);
+    }
+    cards.forEach(function (c) { c.classList.add('no-anim'); });
+    place(1); void track.offsetWidth;
+    cards.forEach(function (c) { c.classList.remove('no-anim'); });
+    start();
   }
 
   // Newsletter: posts to the provider endpoint once one is set in data-endpoint.
