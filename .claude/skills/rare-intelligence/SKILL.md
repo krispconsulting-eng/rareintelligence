@@ -195,11 +195,20 @@ Never: black, DNA helices, glowing brains, circuit-board heads, robots, hospital
 
 | Asset | Size | Pattern |
 |---|---|---|
-| LinkedIn square post | 1200 × 1200 or 1080 × 1080 | Ink with Blue glow or White; one headline or one statistic; logo; source if a number appears |
-| LinkedIn portrait | 1080 × 1350 | As above |
+| LinkedIn square post | 1080 × 1080 | Start from the social tile library: Statistic, Headline, Quote or Brand statement |
+| LinkedIn portrait | 1080 × 1350 | Start from the library: Rare Signal tiles, the six topic tiles, or the photo tile with a Blue panel |
+| Rare Signal newsletter | Email, 720 px design width | Follow the issue design and `brand/newsletter/rare-signal-issue-template.md` |
 | Slides | 16:9 | White content slides; Ink section dividers; mono label top left; small logo bottom right |
 | Report or briefing | A4 | White cover with a statistic; serif headings, Geist body; endorsed logo on the back |
 | Email signature | HTML | Name in Geist 600, role in Slate, small logo, no lines |
+
+### Social tile guardrails
+
+Every post starts from the tile library ("Rare Intelligence social tiles" design canvas, https://claude.ai/artifact/Scb7GNL3umq16kM2yQureF; source in `brand/social/tiles/`), never a blank canvas. A tile that breaks one of these is not posted: every number sourced on the tile; one statistic or one headline; one italic word per headline (Blue on light, Sky on Blue); no lines, no black; Sky, Mist and Grey never on light surfaces; supplied logo files only, at least 200 px wide, bottom left, Mono White on Blue; photos of real people only with consent, always on a Blue panel, never with an illustration; every [bracket] replaced; alt text written. New tile types go into the library first.
+
+### Rare Signal guardrails
+
+The newsletter is **Rare Signal**, from Rare Intelligence: "What's emerging in rare disease, what holds up, and what to watch next." Running order: masthead; opening note; Signals (Science, Policy, Access, Community, Genomics, Responsible AI, in that order); Fault Lines (Kris's column: case for, case against, her read, signed); Changemaker; Upcoming events; one line from Rare Intelligence; footer. Never promise a frequency anywhere. Two or three Signals per issue, never padded; each says what's emerging, how well it holds up (Early signal, Building or Holds up) and what to watch next, with its source. Changemaker photos and quotes only with permission. No unlabelled sponsorship, nothing that would breach the Medicines Australia Code. Design: https://claude.ai/artifact/U13DAFxZXaceBRPs5t1Hxa; template: `brand/newsletter/rare-signal-issue-template.md`.
 
 ## Pre-publish checklist
 
@@ -210,6 +219,7 @@ Never: black, DNA helices, glowing brains, circuit-board heads, robots, hospital
 5. No borders or lines? One italic emphasis per headline? Correct logo file for the background?
 6. Does it end with something the reader can use?
 7. Is it clearly Rare Intelligence, and not Kris Pierce Consulting or SCN2A Australia?
+8. Social: did it start from the tile library, and is every [bracket] replaced? Newsletter: no promised frequency, only the sections with news?
 
 ## Keeping this current
 
