@@ -91,16 +91,6 @@
       "permanent": true
     },
     {
-      "source": "/terms",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/terms.html",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/testimonials",
       "destination": "/",
       "permanent": true
