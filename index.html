@@ -233,13 +233,14 @@
         <ul class="nl-areas reveal" aria-label="Areas covered"><li>Science</li><li>Policy</li><li>Access</li><li>Community</li><li>Genomics</li><li>Responsible AI</li></ul>
       </div>
       <div class="reveal">
-        <form class="nl-form" id="nl-form" data-endpoint="" novalidate>
+        <form class="nl-form" id="nl-form" data-endpoint="/api/subscribe" novalidate>
+          <div class="hp" aria-hidden="true"><label for="nl-company">Leave this empty</label><input id="nl-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
           <label class="sr" for="nl-email">Email address</label>
           <input id="nl-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
           <button class="btn btn-ink" type="submit">Subscribe</button>
         </form>
         <p class="nl-status" id="nl-status" role="status" aria-live="polite"></p>
-        <p class="nl-note">By subscribing you agree to receive Rare Signal from Rare Intelligence. Unsubscribe at any time. See our <a href="privacy.html">privacy policy</a>.</p>
+        <p class="nl-note">By subscribing you agree to receive Rare Signal from Rare Intelligence. Unsubscribe at any time. See our <a href="privacy">privacy policy</a>.</p>
       </div>
     </div>
   </section>
@@ -261,7 +262,7 @@
           <p>Tell us what you or your team want to be able to do, and we'll talk it through with you.</p>
           <a class="email" href="mailto:info@krispierce.com.au?subject=Working%20with%20Rare%20Intelligence">info@krispierce.com.au</a>
           <a class="btn btn-sky" href="mailto:info@krispierce.com.au?subject=Working%20with%20Rare%20Intelligence">Start a conversation</a>
-          <p class="indep">Independence matters to us. Our independence policy sets out how we work with industry. <span class="tbc">Policy to come</span></p>
+          <p class="indep">Independence matters to us. Our <a href="independence">independence policy</a> sets out how we work with industry.</p>
         </div>
       </div>
     </div>
@@ -275,7 +276,8 @@
       <img src="assets/img/ri-logo-endorsed-reversed.svg" alt="Rare Intelligence, an initiative of Kris Pierce Consulting" width="400" height="72">
       <nav class="foot-links" aria-label="Footer">
         <a href="#work">Work with us</a>
-        <a href="privacy.html">Privacy</a>
+        <a href="privacy">Privacy</a>
+        <a href="policies">Policies</a>
         <a href="mailto:info@krispierce.com.au">info@krispierce.com.au</a>
       </nav>
     </div>

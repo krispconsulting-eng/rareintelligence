@@ -294,3 +294,12 @@ section { padding: 144px 0; }
   .site-header .logo img { height: 22px; }
   .carousel { --cw: 300px; --ch: 420px; --s1: .73; --s2: .73; --x1: 284px; --x2: 540px; --x3: 540px; --w0: 64px; --pt: 20px; }
   }
+
+/* Policies hub */
+.prose .label a { color: inherit; text-decoration: none; }
+.policy-list { list-style: none; padding: 0; margin: 40px 0 0; display: grid; gap: 12px; }
+.policy-list li { background: var(--ri-paper); border-radius: 16px; padding: 24px 28px; margin: 0; }
+.policy-list a { display: block; font-weight: 600; font-size: 20px; color: var(--ri-blue); text-decoration: none; margin-bottom: 4px; }
+.policy-list a:hover { text-decoration: underline; }
+.policy-list span { color: var(--ri-slate); }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
