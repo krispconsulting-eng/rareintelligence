@@ -295,6 +295,23 @@ section { padding: 144px 0; }
   .carousel { --cw: 300px; --ch: 420px; --s1: .73; --s2: .73; --x1: 284px; --x2: 540px; --x3: 540px; --w0: 64px; --pt: 20px; }
   }
 
+/* Hero: rolling Australian figures */
+.rolls { position: absolute; right: var(--ri-margin); top: 8vh; width: min(38vw, 540px); }
+.rolls ul { list-style: none; margin: 0; padding: 0; display: grid; }
+.roll { grid-area: 1 / 1; opacity: 0; transform: translateY(24px); transition: opacity 400ms var(--ri-ease-out), transform 600ms var(--ri-ease-out); }
+.roll.on { opacity: 1; transform: none; transition-delay: 250ms; }
+.roll-num { display: flex; font: 400 clamp(140px, 16vw, 250px)/1 var(--ri-font-serif); letter-spacing: -0.03em; color: var(--ri-white); }
+.roll-num > span { display: flex; }
+.reel { display: block; height: 1em; overflow: hidden; }
+.reel > span { display: block; transition: transform 1400ms var(--ri-ease-out); }
+.reel i { display: block; height: 1em; font-style: normal; width: max-content; }
+.roll-cap { display: block; margin-top: 12px; max-width: 24ch; font: 400 clamp(26px, 2.3vw, 36px)/1.12 var(--ri-font-serif); color: var(--ri-sky); }
+.roll-src { display: block; margin-top: 16px; max-width: 44ch; font-size: 13px; line-height: 1.5; color: var(--ri-mist); }
+.roll-btn { width: 44px; height: 44px; margin-top: 20px; border: 0; border-radius: 999px; background: var(--ri-ink-2); color: var(--ri-white); font: 600 13px var(--ri-font-sans); cursor: pointer; }
+.roll-btn:hover { background: var(--ri-blue); }
+.hero :focus-visible { outline-color: var(--ri-sky); }
+@media (max-width: 1240px) { .rolls { position: static; width: auto; margin-top: 64px; } }
+
 /* Scaled-down home page */
 .areas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 24px; }
 .area img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--ri-radius); }
