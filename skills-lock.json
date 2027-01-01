@@ -1,13 +1,5 @@
 {
   "skills": {
-    "animate-expo": {
-      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
-      "computedHash": "44f81cd344d9e3c152a072bb2a0faac430f5d234ec1e8006b561c9242c82e133",
-      "installMode": "copy",
-      "skillPath": "skills/animate-expo/SKILL.md",
-      "source": "emilkowalski/skills",
-      "sourceType": "github"
-    },
     "animation-vocabulary": {
       "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
       "computedHash": "c26652dd1cac61193864108ff481e1f55e3f5943e462750362ad035033d6d81c",
@@ -139,14 +131,6 @@
       "computedHash": "8e48f4168e89545e4ae8e392e6d50cb8f8add1dbb1d4a4b77ca54d2510776cc9",
       "installMode": "copy",
       "skillPath": "skills/ui-research/SKILL.md",
-      "source": "emilkowalski/skills",
-      "sourceType": "github"
-    },
-    "write-swift": {
-      "commit": "f5ea3bc7340940483154e298c5c30905bad43b94",
-      "computedHash": "ab7a7a35fa2c77972ae157e4216e807fc23694d7c0065de607ecefc80c0f7413",
-      "installMode": "copy",
-      "skillPath": "skills/write-swift/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github"
     }
