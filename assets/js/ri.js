@@ -80,21 +80,25 @@
     }
   }
 
-  // Hero figures: each one fades into the next every 8 s. Nothing rolls or slides.
+  // Hero figures: each one fades into the next every 8 s while the ring sweeps to its share.
   // Pausable; with reduced motion the button steps through by hand.
   var rolls = document.getElementById('rolls');
   if (rolls) {
     var figs = Array.prototype.slice.call(rolls.querySelectorAll('.roll')), at = 0, held = false, over = false, seen = true;
     var rb = document.getElementById('roll-pause');
-    var show = function (k) { figs[at].classList.remove('on'); at = k % figs.length; figs[at].classList.add('on'); };
+    var arc = document.getElementById('roll-arc');
+    var sweep = function () { arc.style.strokeDashoffset = 100 - figs[at].getAttribute('data-share'); };
+    var icon = function (d) { rb.querySelector('path').setAttribute('d', d); };
+    var PAUSE = 'M2 1h3v10H2zM7 1h3v10H7z', PLAY = 'M2 1l9 5-9 5z', NEXT = 'M0 5h8L5 2l1-1 5 5-5 5-1-1 3-3H0z';
+    var show = function (k) { figs[at].classList.remove('on'); at = k % figs.length; figs[at].classList.add('on'); rolls.setAttribute('data-tone', at); sweep(); };
     rb.hidden = false;
     if (reduce) {
-      rb.setAttribute('aria-label', 'Next figure'); rb.firstChild.innerHTML = '&rarr;';
+      rb.setAttribute('aria-label', 'Next figure'); icon(NEXT);
       rb.addEventListener('click', function () { show(at + 1); });
     } else {
       rb.addEventListener('click', function () {
         held = !held; rb.setAttribute('aria-label', held ? 'Play figures' : 'Pause figures');
-        rb.firstChild.innerHTML = held ? '&#9654;' : '&#10074;&#10074;';
+        icon(held ? PLAY : PAUSE);
       });
       rolls.addEventListener('mouseenter', function () { over = true; }); rolls.addEventListener('mouseleave', function () { over = false; });
       if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; }).observe(rolls);
