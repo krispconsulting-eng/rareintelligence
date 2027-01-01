@@ -308,29 +308,25 @@ section { padding: 144px 0; }
   .carousel { --cw: 300px; --ch: 420px; --s1: .73; --s2: .73; --x1: 284px; --x2: 540px; --x3: 540px; --w0: 64px; --pt: 20px; }
   }
 
-/* Hero: rolling Australian figures */
-.rolls { position: absolute; right: var(--ri-margin); top: 0; width: min(37vw, 520px); padding: 28px 32px 32px; border-radius: var(--ri-radius); background: #F2B544; color: var(--ri-ink); transition: background 700ms var(--ri-ease-standard); }
-/* One illustration colour per figure: Amber, Sky, Sage, Lilac, Pale. Ink text on all of them. */
-.rolls[data-tone="1"] { background: var(--ri-sky); }
-.rolls[data-tone="2"] { background: #A6CBA8; }
-.rolls[data-tone="3"] { background: #B7A5EE; }
-.rolls[data-tone="4"] { background: var(--ri-pale); }
+/* Hero: Australian figures. A small card beside the headline, resting on its last line; figures cross-fade in place. */
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 320px; column-gap: 48px; align-content: end; }
+.hero-inner > .label, .hero-inner > .hero-foot { grid-column: 1 / -1; }
+.hero-inner > h1 { grid-column: 1; grid-row: 2; }
+.rolls { grid-column: 2; grid-row: 2; align-self: end; position: relative; padding: 24px; border-radius: var(--ri-radius); background: #F2B544; color: var(--ri-ink); }
 .rolls ul { list-style: none; margin: 0; padding: 0; display: grid; }
-.roll { grid-area: 1 / 1; opacity: 0; transform: translateY(24px); transition: opacity 400ms var(--ri-ease-out), transform 600ms var(--ri-ease-out); }
-.roll.on { opacity: 1; transform: none; transition-delay: 250ms; }
-.roll-num { display: flex; font: 400 clamp(140px, 16vw, 250px)/1 var(--ri-font-serif); letter-spacing: -0.03em; color: var(--ri-ink); }
-.roll-num > span { display: flex; }
-.reel { display: block; height: 1em; overflow: hidden; }
-.reel > span { display: block; transition: transform 1400ms var(--ri-ease-out); }
-.reel i { display: block; height: 1em; font-style: normal; width: max-content; }
-.roll-cap { display: block; margin-top: 12px; max-width: 24ch; font: 400 clamp(26px, 2.3vw, 36px)/1.12 var(--ri-font-serif); color: var(--ri-ink); }
-.roll-src { display: block; margin-top: 16px; max-width: 44ch; font-size: 13px; line-height: 1.5; color: var(--ri-ink); }
-.roll-btn { position: absolute; top: 24px; right: 24px; width: 44px; height: 44px; border: 0; border-radius: 999px; background: var(--ri-ink); color: var(--ri-white); font: 600 13px var(--ri-font-sans); cursor: pointer; }
-.roll-btn:hover { background: var(--ri-blue); }
+.roll { grid-area: 1 / 1; display: flex; flex-direction: column; opacity: 0; visibility: hidden; transition: opacity 350ms ease, visibility 0s 350ms; }
+.roll.on { opacity: 1; visibility: visible; transition: opacity 600ms ease 350ms, visibility 0s 350ms; }
+.roll-num { display: block; font: 400 88px/1 var(--ri-font-serif); letter-spacing: -0.02em; }
+.roll-cap { display: block; margin-top: 8px; font: 400 22px/1.2 var(--ri-font-serif); }
+.roll-src { display: block; margin-top: auto; padding-top: 12px; font-size: 12px; line-height: 1.45; }
+.roll-btn { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--ri-ink); font: 600 12px var(--ri-font-sans); cursor: pointer; }
+.roll-btn:hover { background: rgba(14,23,38,.1); }
 .hero :focus-visible { outline-color: var(--ri-sky); }
 .hero .rolls :focus-visible { outline-color: var(--ri-ink); }
 @media (max-width: 1240px) { .hero .lead { max-width: 44vw; } }
-@media (max-width: 860px) { .hero .lead { max-width: 560px; } .rolls { position: relative; right: auto; width: auto; margin-top: 48px; } }
+@media (max-width: 860px) { .hero .lead { max-width: 560px; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .rolls { grid-column: 1; grid-row: auto; width: 100%; max-width: 360px; margin-top: 40px; } .roll-num { font-size: 72px; } }
 
 /* Scaled-down home page */
 .areas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 24px; }
