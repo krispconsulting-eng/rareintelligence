@@ -12,14 +12,17 @@ As at 1 January 2027.
 - Styles and scripts: `assets/css/ri.css`, `assets/js/ri.js`. Sign-up form: `api/subscribe.js`.
 - The site shows six areas, not the five pillars. Kris has not decided whether to change it.
 
+- Independence and conflict-of-interest policy is published (`independence.html`), with privacy, AI use, editorial standards, terms and accessibility.
+- All contact goes to info@krispierce.com.au.
+
 ## Newsletter
 
 - Rare Signal: design and writing template exist (`brand/newsletter/`). No issue has been recorded as sent.
-- Sign-up writes to the Notion CRM once `NOTION_TOKEN` and `NOTION_CONTACTS_DB` are set in Vercel; until then the form falls back to email.
+- Sign-up on the site is an email link to info@krispierce.com.au. The form endpoint writes to the Notion CRM once `NOTION_TOKEN` and `NOTION_CONTACTS_DB` are set in Vercel; until then it falls back to email.
 
 ## Social
 
-- LinkedIn launch was posted by Kris on 12 December 2026.
+- LinkedIn company page is live; launch posted by Kris on 12 December 2026.
 - Tile library: `brand/social/tiles/`. Avatar, cover and launch images: `brand/social/`.
 
 ## Automations
@@ -31,3 +34,7 @@ Four scheduled tasks run in the cloud and draft only: pillar signals and CRM/eve
 - Brand system v1 and logo (italic Blue "Rare", roman Ink "Intelligence") approved. (Kris, 11 December 2026)
 - Illustration approach adopted. (Kris, 12 December 2026)
 - The `rare-intelligence` skill lives in `.claude/skills/rare-intelligence/`; the uploadable copy is `brand/skill/rare-intelligence.skill.zip`. When brand files 03 or 04 change, copy them into the skill's `references/` and rebuild the zip.
+
+## Launch plan
+
+Reviewed 1 January 2027: `brand/05-LAUNCH-PLAN.md`. Next in order: trade mark searches, business name, domain; then a date and price for the From Evidence to Action pilot; then the email platform and the first Rare Signal.

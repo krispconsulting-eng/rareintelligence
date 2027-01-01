@@ -17,10 +17,12 @@ Waiting on Kris. When one is answered, move the answer to the file where it belo
 
 ## Placeholders still to fill
 
-- ABN in the footer.
+- ABN (the footer currently has none).
 - Photo of Kris.
-- Government and HTA-facing outputs wait for the conflict-of-interest policy to be confirmed as final.
+- The voice guide and skill still say the independence policy is unpublished. It is now on the site: Kris to confirm it is final, then update `brand/03-BRAND-VOICE.md`, section 7.
 
 ## To verify
+
+- Whether the AES issue of Rare Signal planned for 13 December 2026 was sent.
 
 - Figures on the home page against their sources (Department of Health; Molster et al., 2016).
