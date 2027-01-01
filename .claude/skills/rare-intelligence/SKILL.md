@@ -38,18 +38,19 @@ Authoritative, independent, clear, specific, calm, grounded, practical, forward-
 
 ### What Rare Intelligence offers
 
-Four pillars. Use the public names in copy.
+Five pillars (decided by Kris, 1 January 2027). This is the single model; the earlier four-pillar model is retired.
 
-| Public name | What it is |
-|---|---|
-| Briefings and analysis | Research briefings, therapeutic pipeline updates, regulatory developments, landscape analysis |
-| Education | Masterclasses, short courses, webinars, professional development programmes |
-| Capability | Tailored programmes for patient organisations, research teams, industry and emerging leaders |
-| Advisory, through Kris Pierce Consulting | Bespoke landscape analysis, engagement strategy, organisational development, research implementation. A Kris Pierce Consulting service: refer to it, never write it in the Rare Intelligence voice as a Rare Intelligence product |
+| Pillar | What it is | Say it as |
+|---|---|---|
+| Rare Disease Intelligence | Research analysis, therapeutic pipelines, specialist publications and briefings | Briefings and analysis |
+| Rare Disease Academy | Masterclasses, tailored training, workshops, professional development, organisational capacity building | Rare Disease Academy (check the name is free before first public use) |
+| AI and Digital Capability | AI literacy, practical workflows, responsible AI governance, research tools, digital transformation for rare disease organisations | AI and digital capability |
+| Policy and Access | Regulatory analysis, HTA education, international policy analysis, treatment access | Policy and access |
+| Patient and Community Capability | Patient organisation development, research partnerships, engagement strategy, governance, advocacy capability | Patient and community capability |
 
-Internally the first pillar is called "Intelligence"; in public copy call it briefings and analysis.
+The first pillar keeps "Intelligence" as a title only; describe the work as briefings and analysis. Bespoke advisory and strategic consulting belong to Kris Pierce Consulting: refer to them, never write them in the Rare Intelligence voice as a Rare Intelligence product.
 
-Subject areas the work covers: science and therapeutic pipelines; policy and access (regulation, HTA, treatment access); AI and digital capability; patient and community capability. How products and subject areas are presented together is still being decided: see `brand/02-POSITIONING.md` and ask before naming a pillar structure publicly.
+The pillars are delivered through peer education, facilitated workshops and tailored team training. The website currently shows six areas and three ways to learn, not the five pillars: ask before restructuring public copy around the pillars.
 
 ### Hard rules
 

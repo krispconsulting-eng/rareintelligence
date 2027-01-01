@@ -163,41 +163,38 @@ These are the three things every asset must reinforce. They map to the brand sta
 
 ---
 
-## Commercial model (Kris, 11 December 2026)
+## The model: five pillars (decided by Kris, 1 January 2027)
 
-Rare Intelligence is built around four interconnected pillars. This is Kris's model, recorded as given; the right-hand column is how each pillar is named in public copy.
+Rare Intelligence is organised around five pillars. This is the single model. It replaces the four-pillar commercial model of 11 December 2026, which is kept below for the record only.
 
-| Pillar (internal name) | What it is | How it earns | Public name |
+| Pillar | What it is | How it earns | Public wording |
 | --- | --- | --- | --- |
-| **Intelligence** | Research briefings, therapeutic pipeline updates, regulatory developments and landscape analysis | Audience building, credibility and potential subscriptions | Briefings and analysis |
-| **Education and training** | Specialist masterclasses, short courses, webinars and professional development programmes | Paid registrations, commissioned training and institutional programmes | Education |
-| **Capacity building** | Tailored programmes for patient organisations, research teams, industry and emerging rare disease leaders | Commissioned workshops, sponsored programmes and organisational capability development | Capability |
-| **Strategic advisory** | Bespoke landscape analysis, engagement strategy, organisational development and research implementation, delivered through Kris Pierce Consulting | Consultancy contracts and retained advisory services | Advisory, through Kris Pierce Consulting |
+| **Rare Disease Intelligence** | Research analysis, therapeutic pipelines, specialist publications and briefings | Audience growth and premium briefings | Briefings and analysis |
+| **Rare Disease Academy** | Masterclasses, tailored training, workshops, professional development and organisational capacity building | Paid courses, commissioned training and workshops | Rare Disease Academy (name check pending) |
+| **AI and Digital Capability** | AI literacy, practical workflows, responsible AI governance, research tools and digital transformation for rare disease organisations | Paid training and implementation support | AI and digital capability |
+| **Policy and Access** | Regulatory analysis, HTA education, international policy analysis and treatment access | Educational programmes and commissioned analysis | Policy and access |
+| **Patient and Community Capability** | Patient organisation development, research partnerships, engagement strategy, governance and advocacy capability | Commissioned programmes | Patient and community capability |
 
-**Notes for applying it**
-- "Intelligence" is the internal name of the first pillar. In public copy the word stays in the name only (see `03-BRAND-VOICE.md`, section 3); the pillar is described as briefings and analysis.
-- Strategic advisory is a Kris Pierce Consulting service. Rare Intelligence refers to it; it does not sell it under its own name or voice.
+**Rules for applying it**
+- "Intelligence" stays in names only (see `03-BRAND-VOICE.md`, section 3). The first pillar keeps its name as a title; when describing the work, say briefings and analysis. The same goes for "premium intelligence products", "regulatory intelligence" and "commissioned intelligence" in Kris's original wording: write premium briefings, regulatory analysis and commissioned analysis.
+- Bespoke advisory and strategic consulting sit with Kris Pierce Consulting, subject to conflict checks (confirmed in the 13 December 2026 update below). Rare Intelligence refers to them; it does not sell them under its own name or voice.
 - Sponsored programmes and commissioned work carry the funding disclosure set out in `03-BRAND-VOICE.md`, section 7.
-- The first three pillars map to the website's three programme tiles. The fourth is not yet on the website.
+- The 13 December 2026 positioning (peer education, facilitated workshops, tailored team training) describes how the pillars are delivered and which offer leads. "From Evidence to Action" is the first offer, under Policy and Access.
 
-## The five pillars (Kris, 11 December 2026, sent after the commercial model)
-
-Recorded as given.
-
-| Pillar | What it is | How it earns |
-| --- | --- | --- |
-| **Rare Disease Intelligence** | Research analysis, therapeutic pipelines, specialist publications and intelligence briefings | Audience growth and premium intelligence products |
-| **Rare Disease Academy** | Masterclasses, tailored training, workshops, professional development and organisational capacity building | Paid courses, commissioned training and workshops |
-| **AI and Digital Capability** | AI literacy, practical workflows, responsible AI governance, research tools and digital transformation for rare disease organisations | Paid training, implementation support and advisory services |
-| **Policy and Access** | Regulatory intelligence, HTA education, international policy analysis and treatment access | Educational programmes and commissioned intelligence |
-| **Patient and Community Capability** | Patient organisation development, research partnerships, engagement strategy, governance and advocacy capability | Commissioned programmes and strategic consulting |
-
-**Open decision: how the two models fit together.** The four-pillar model sorts by what is sold (briefings, education, tailored programmes, advisory). The five-pillar model mixes two of those (Intelligence, Academy) with three subject areas (AI and digital, policy and access, patient and community). Recommendation, for Kris to decide: keep both, as two axes. Products: briefings and analysis; Academy; tailored programmes; advisory through Kris Pierce Consulting. Subject areas: science and pipelines; policy and access; AI and digital; patient and community. Every offer is then one product in one subject area.
-
-**Also open**
+**Still open**
 - "Rare Disease Academy" is a new name. Check it is free to use before it appears publicly.
-- Where "strategic consulting" and "advisory services" appear in the five-pillar model, decide whether they are sold by Rare Intelligence or by Kris Pierce Consulting, as the four-pillar model says.
-- The public-copy rule still applies: "intelligence" in the name only. "Premium intelligence products", "regulatory intelligence" and "commissioned intelligence" need public wording such as premium briefings, regulatory analysis and commissioned analysis.
+- The website shows six areas (Science, Policy, Access, Community, Genomics, Responsible AI) and three ways to learn. It has not been changed to the five pillars; Kris to decide whether it should be.
+
+### Superseded: four-pillar commercial model (Kris, 11 December 2026)
+
+Kept for the record. Do not use it to structure new work.
+
+| Pillar | What it was | How it earned |
+| --- | --- | --- |
+| Intelligence | Research briefings, therapeutic pipeline updates, regulatory developments and landscape analysis | Audience building, credibility and potential subscriptions |
+| Education and training | Specialist masterclasses, short courses, webinars and professional development programmes | Paid registrations, commissioned training and institutional programmes |
+| Capacity building | Tailored programmes for patient organisations, research teams, industry and emerging rare disease leaders | Commissioned workshops, sponsored programmes and organisational capability development |
+| Strategic advisory | Bespoke landscape analysis, engagement strategy, organisational development and research implementation, delivered through Kris Pierce Consulting | Consultancy contracts and retained advisory services |
 
 ## Positioning update (Kris, 13 December 2026)
 
@@ -229,6 +226,6 @@ A facilitated Advocacy Ask Lab. Using a fictional rare disease scenario, partici
 
 ### Open decisions raised by this update
 
-- Does this replace the four-pillar and five-pillar models above, or sit inside them as the first offer?
+- Settled 1 January 2027: this sits inside the five-pillar model as its delivery approach and first offer.
 - Website, `PRODUCT.md` and `LINKEDIN-COMPANY-PAGE.md` updated to this positioning on 13 December 2026 at Kris's request.
 - Workshop name: settled as "From Evidence to Action" for public use; "advocacy ask lab" describes the format (13 December 2026).
