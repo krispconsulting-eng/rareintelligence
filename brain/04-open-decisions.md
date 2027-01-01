@@ -14,6 +14,10 @@ Waiting on Kris. When one is answered, move the answer to the file where it belo
 8. **Photography.** Commissioned or licensed; photo of Kris first.
 9. **Old files.** Whether to delete the outdated files listed in `05-where-things-live.md`.
 
+## Ideas raised, not yet scoped
+
+- **A community for exchange within rare disease** (Kris, 1 January 2027). To settle before any build: who it is for, what members exchange, where it is hosted, who moderates, and how it avoids duplicating existing peak body and patient organisation networks.
+
 ## Placeholders still to fill
 
 - ABN (the footer currently has none).
