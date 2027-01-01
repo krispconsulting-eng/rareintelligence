@@ -80,6 +80,47 @@
     }
   }
 
+  // Hero figures: digits roll up to each number, then the next one takes its place every 6 s.
+  // Pausable; with reduced motion nothing moves and the button steps through by hand.
+  var rolls = document.getElementById('rolls');
+  if (rolls) {
+    var figs = Array.prototype.slice.call(rolls.querySelectorAll('.roll')), at = 0, held = false, over = false, seen = true;
+    var rb = document.getElementById('roll-pause');
+    var spin = function (li) {
+      li.querySelectorAll('.reel > span').forEach(function (r) {
+        r.style.transition = 'none'; r.style.transform = 'none'; void r.offsetWidth; r.style.transition = '';
+        r.style.transform = 'translateY(-' + (r.children.length - 1) + 'em)';
+      });
+    };
+    var show = function (k) { figs[at].classList.remove('on'); at = k % figs.length; figs[at].classList.add('on'); rolls.setAttribute('data-tone', at); if (!reduce) spin(figs[at]); };
+    rb.hidden = false;
+    if (reduce) {
+      rb.setAttribute('aria-label', 'Next figure'); rb.firstChild.innerHTML = '&rarr;';
+      rb.addEventListener('click', function () { show(at + 1); });
+    } else {
+      figs.forEach(function (li) {
+        var el = li.querySelector('[data-roll]'), v = el.getAttribute('data-roll'); el.textContent = '';
+        v.split('').forEach(function (d) {
+          var reel = document.createElement('span'), col = document.createElement('span'); reel.className = 'reel';
+          for (var j = 0; j <= 10 + (+d); j++) { var c = document.createElement('i'); c.textContent = j % 10; col.appendChild(c); }
+          reel.appendChild(col); el.appendChild(reel);
+        });
+      });
+      // Each reel is as wide as the digit it lands on, measured once the typeface has loaded
+      var fit = function () { rolls.querySelectorAll('.reel').forEach(function (r) { r.style.width = r.firstChild.lastChild.getBoundingClientRect().width + 'px'; }); };
+      fit(); window.addEventListener('resize', fit);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      spin(figs[0]);
+      rb.addEventListener('click', function () {
+        held = !held; rb.setAttribute('aria-label', held ? 'Play figures' : 'Pause figures');
+        rb.firstChild.innerHTML = held ? '&#9654;' : '&#10074;&#10074;';
+      });
+      rolls.addEventListener('mouseenter', function () { over = true; }); rolls.addEventListener('mouseleave', function () { over = false; });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; }).observe(rolls);
+      setInterval(function () { if (!held && !over && seen && !document.hidden) show(at + 1); }, 6000);
+    }
+  }
+
   // Carousel: five cards in view on a loop, centre card enlarged; auto-advances every 6 s unless paused or motion is reduced
   var track = document.getElementById('car-track');
   if (track) {
