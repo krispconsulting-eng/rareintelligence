@@ -92,7 +92,7 @@
         r.style.transform = 'translateY(-' + (r.children.length - 1) + 'em)';
       });
     };
-    var show = function (k) { figs[at].classList.remove('on'); at = k % figs.length; figs[at].classList.add('on'); if (!reduce) spin(figs[at]); };
+    var show = function (k) { figs[at].classList.remove('on'); at = k % figs.length; figs[at].classList.add('on'); rolls.setAttribute('data-tone', at); if (!reduce) spin(figs[at]); };
     rb.hidden = false;
     if (reduce) {
       rb.setAttribute('aria-label', 'Next figure'); rb.firstChild.innerHTML = '&rarr;';
