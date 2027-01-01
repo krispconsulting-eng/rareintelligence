@@ -13,6 +13,7 @@
 | `brand/logo/`, `brand/illustration/`, `brand/system/` | Logo files, illustrations, brand system reference pages |
 | `brand/social/`, `brand/newsletter/`, `brand/automations/` | Social tiles and images, Rare Signal, scheduled tasks and CRM |
 | `.claude/skills/rare-intelligence/`, `brand/skill/` | The brand skill and its uploadable zip |
+| `partnerships/` | Draft approaches to partner organisations |
 | `PRODUCT.md`, `LINKEDIN-COMPANY-PAGE.md` | Product summary; LinkedIn page copy |
 | `PUBLISHING.md`, `WEBSITE-PLAYBOOK.md` | How to publish with GitHub and Vercel |
 
