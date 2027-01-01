@@ -16,7 +16,7 @@ Waiting on Kris. When one is answered, move the answer to the file where it belo
 
 ## Ideas raised, not yet scoped
 
-- **A community for exchange within rare disease** (Kris, 1 January 2027). On hold until Kris has asked GAA, and possibly Rare Diseases NSW, whether they want to partner. Kris holds a role at Rare Diseases NSW, so that approach needs the conflict handled openly, in line with the independence policy. Draft approach for GAA: `partnerships/gaa-community-approach.md`, not yet sent. To settle with partners before any build: who it is for, what members exchange, where it is hosted, who moderates, and how it avoids duplicating existing peak body and patient organisation networks.
+- **A community for exchange within rare disease** (Kris, 1 January 2027). On hold until Kris has asked GAA, and possibly Rare Diseases NSW, whether they want to partner. Kris holds a role at Rare Diseases NSW, so that approach needs the conflict handled openly, in line with the independence policy. Draft approach for GAA: `partnerships/gaa-community-approach.md`, not yet sent. Kris intends to seek sponsorship or funding once a partnership is agreed; any funder is named, buys no say over content or membership, and the independence policy applies. To settle with partners before any build: who it is for, what members exchange, where it is hosted, who moderates, and how it avoids duplicating existing peak body and patient organisation networks.
 
 ## Placeholders still to fill
 
