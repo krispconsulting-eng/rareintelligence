@@ -43,18 +43,11 @@ Areas of expertise:
 
 ## Brand Personality
 
-Senior, independent and precise. A trusted colleague, not a guru: direct, specific, grounded, warm, anti-hype. Never "transformative / revolutionary / game-changing." Restraint is the brand: one vivid-teal accent against a disciplined cool-blue palette (Deep Signal), no warm hues. It should sit comfortably beside a university, a regulator or a pharmaceutical company without looking like a start-up.
+Composed and authoritative. A trusted colleague, not a guru: direct, specific, grounded, warm, anti-hype. It should sit comfortably beside a university, a regulator or a pharmaceutical company without looking like a start-up.
 
-## Anti-references
+## Design
 
-Not hype-driven AI marketing. No warm hues anywhere in the palette. No borders, hairlines or divider rules. The zebra texture belongs to print, slides, social and banners, never to web pages. Gradients are punctuation (bands, headers, footers), never full-page wallpaper.
-
-## Design Principles
-
-- Deep Signal system (`assets/css/brand.css` is the single source of truth) governs colour, type and texture: extend it, don't reinvent it.
-- Name the tool, the workflow, the time saved: concrete over abstract, per `CONTENT.md`'s voice reminder.
-- Restraint as identity: one accent colour, depth through tone not lines, gradients as punctuation only.
-- Content marked with real facts vs. placeholders (see `CONTENT.md` 🔴 items) must not ship as final until replaced with real data.
+The visual system is `brand/04-BRAND-SYSTEM.md`; tokens are in `assets/css/ri.css`. No borders or lines. Every number sourced. Current decisions are in `brain/`.
 
 ## Compliance
 
@@ -62,4 +55,4 @@ The audience now includes pharmaceutical companies. Pharmaceutical-adjacent cont
 
 ## Accessibility & Inclusion
 
-Default to WCAG 2.1 AA. Part of the audience is patients, carers and advocates, some under stress, on mobile and with varying digital literacy, so prioritise clarity and low cognitive load over visual flourish. `prefers-reduced-motion` must be respected (the site already uses scroll-reveal via `main.js`).
+Default to WCAG 2.1 AA. Part of the audience is patients, carers and advocates, some under stress, on mobile and with varying digital literacy, so prioritise clarity and low cognitive load over visual flourish. `prefers-reduced-motion` must be respected (the site uses scroll-reveal via `assets/js/ri.js`).

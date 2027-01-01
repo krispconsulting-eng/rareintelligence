@@ -38,7 +38,7 @@ Authoritative, independent, clear, specific, calm, grounded, practical, forward-
 
 ### What Rare Intelligence offers
 
-Five pillars (decided by Kris, 1 January 2027). This is the single model; the earlier four-pillar model is retired.
+Five pillars (decided by Kris, 1 January 2027). This is the single model.
 
 | Pillar | What it is | Say it as |
 |---|---|---|
@@ -159,7 +159,7 @@ One hero statistic per view, in Instrument Serif, very large, Blue on light or W
 
 Approved figures:
 - More than 300 million people worldwide live with a rare disease. Nguengang Wakap et al., European Journal of Human Genetics, 2020.
-- On the website, pending Kris's check against the sources: 72% of rare diseases are genetic; 70% begin in childhood (same paper); 1 in 12 Australians, around two million people (National Strategic Action Plan for Rare Diseases, 2020).
+- On the website, Australian figures only: about two million Australians live with a rare disease (Department of Health); diagnosis figures from Molster et al., Orphanet Journal of Rare Diseases, 2016. Copy them from the live page, with their sources.
 
 Any other figure needs a source before use.
 
@@ -224,4 +224,4 @@ The newsletter is **Rare Signal**, from Rare Intelligence: "What's emerging in r
 
 ## Keeping this current
 
-The source of truth is the `brand/` folder of the rareintelligence repository. `references/voice.md` and `references/visual-system.md` are copies of `brand/03-BRAND-VOICE.md` and `brand/04-BRAND-SYSTEM.md`: when those change, copy them across again.
+Current decisions and open questions are in the `brain/` folder of the rareintelligence repository; read it first. The source of truth for detail is the `brand/` folder. `references/voice.md` and `references/visual-system.md` are copies of `brand/03-BRAND-VOICE.md` and `brand/04-BRAND-SYSTEM.md`: when those change, copy them across again.

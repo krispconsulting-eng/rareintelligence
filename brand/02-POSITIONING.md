@@ -165,7 +165,7 @@ These are the three things every asset must reinforce. They map to the brand sta
 
 ## The model: five pillars (decided by Kris, 1 January 2027)
 
-Rare Intelligence is organised around five pillars. This is the single model. It replaces the four-pillar commercial model of 11 December 2026, which is kept below for the record only.
+Rare Intelligence is organised around five pillars. This is the single model.
 
 | Pillar | What it is | How it earns | Public wording |
 | --- | --- | --- | --- |
@@ -184,17 +184,6 @@ Rare Intelligence is organised around five pillars. This is the single model. It
 **Still open**
 - "Rare Disease Academy" is a new name. Check it is free to use before it appears publicly.
 - The website shows six areas (Science, Policy, Access, Community, Genomics, Responsible AI) and three ways to learn. It has not been changed to the five pillars; Kris to decide whether it should be.
-
-### Superseded: four-pillar commercial model (Kris, 11 December 2026)
-
-Kept for the record. Do not use it to structure new work.
-
-| Pillar | What it was | How it earned |
-| --- | --- | --- |
-| Intelligence | Research briefings, therapeutic pipeline updates, regulatory developments and landscape analysis | Audience building, credibility and potential subscriptions |
-| Education and training | Specialist masterclasses, short courses, webinars and professional development programmes | Paid registrations, commissioned training and institutional programmes |
-| Capacity building | Tailored programmes for patient organisations, research teams, industry and emerging rare disease leaders | Commissioned workshops, sponsored programmes and organisational capability development |
-| Strategic advisory | Bespoke landscape analysis, engagement strategy, organisational development and research implementation, delivered through Kris Pierce Consulting | Consultancy contracts and retained advisory services |
 
 ## Positioning update (Kris, 13 December 2026)
 
