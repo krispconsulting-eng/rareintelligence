@@ -310,7 +310,8 @@ section { padding: 144px 0; }
 .roll-btn { width: 44px; height: 44px; margin-top: 20px; border: 0; border-radius: 999px; background: var(--ri-ink-2); color: var(--ri-white); font: 600 13px var(--ri-font-sans); cursor: pointer; }
 .roll-btn:hover { background: var(--ri-blue); }
 .hero :focus-visible { outline-color: var(--ri-sky); }
-@media (max-width: 1240px) { .rolls { position: static; width: auto; margin-top: 64px; } }
+@media (max-width: 1240px) { .hero .lead { max-width: 44vw; } }
+@media (max-width: 860px) { .hero .lead { max-width: 560px; } .rolls { position: static; width: auto; margin-top: 64px; } }
 
 /* Scaled-down home page */
 .areas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 24px; }
