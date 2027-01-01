@@ -29,7 +29,7 @@ Each step unblocks the one after it.
 
 ### A. Make it safe to trade (this fortnight)
 
-1. **Trade mark searches** for "Rare Intelligence" and "Rare Signal" with IP Australia (class 41; 35 and 42 if relevant). The names are now public, so this is the most urgent item. Include "Rare Disease Academy" before that name is used.
+1. **Trade mark searches** for "Rare Intelligence" and "Rare Signal" with IP Australia (class 41; 35 and 42 if relevant). The names are now public, so this is the most urgent item.
 2. **Business name.** Confirm "Rare Intelligence" is registered under the Kris Pierce Consulting entity, so invoices and contracts can carry it. **[Check]**
 3. **Domain and email.** Choose the custom domain and set up a hello@ address on it. The site still sits on a Vercel address and uses the Kris Pierce Consulting inbox. **[Decision]**
 

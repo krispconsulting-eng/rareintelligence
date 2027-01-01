@@ -43,7 +43,7 @@ Five pillars (decided by Kris, 1 January 2027). This is the single model.
 | Pillar | What it is | Say it as |
 |---|---|---|
 | Rare Disease Intelligence | Research analysis, therapeutic pipelines, specialist publications and briefings | Briefings and analysis |
-| Rare Disease Academy | Masterclasses, tailored training, workshops, professional development, organisational capacity building | Rare Disease Academy (check the name is free before first public use) |
+| Rare Disease Academy | Masterclasses, tailored training, workshops, professional development, organisational capacity building | Education and training. The Academy name is parked: do not use it publicly |
 | AI and Digital Capability | AI literacy, practical workflows, responsible AI governance, research tools, digital transformation for rare disease organisations | AI and digital capability |
 | Policy and Access | Regulatory analysis, HTA education, international policy analysis, treatment access | Policy and access |
 | Patient and Community Capability | Patient organisation development, research partnerships, engagement strategy, governance, advocacy capability | Patient and community capability |

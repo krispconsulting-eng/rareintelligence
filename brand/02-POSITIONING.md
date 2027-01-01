@@ -170,7 +170,7 @@ Rare Intelligence is organised around five pillars. This is the single model.
 | Pillar | What it is | How it earns | Public wording |
 | --- | --- | --- | --- |
 | **Rare Disease Intelligence** | Research analysis, therapeutic pipelines, specialist publications and briefings | Audience growth and premium briefings | Briefings and analysis |
-| **Rare Disease Academy** | Masterclasses, tailored training, workshops, professional development and organisational capacity building | Paid courses, commissioned training and workshops | Rare Disease Academy (name check pending) |
+| **Rare Disease Academy** | Masterclasses, tailored training, workshops, professional development and organisational capacity building | Paid courses, commissioned training and workshops | Education and training (the Academy name is parked) |
 | **AI and Digital Capability** | AI literacy, practical workflows, responsible AI governance, research tools and digital transformation for rare disease organisations | Paid training and implementation support | AI and digital capability |
 | **Policy and Access** | Regulatory analysis, HTA education, international policy analysis and treatment access | Educational programmes and commissioned analysis | Policy and access |
 | **Patient and Community Capability** | Patient organisation development, research partnerships, engagement strategy, governance and advocacy capability | Commissioned programmes | Patient and community capability |
@@ -182,7 +182,7 @@ Rare Intelligence is organised around five pillars. This is the single model.
 - The 13 December 2026 positioning (peer education, facilitated workshops, tailored team training) describes how the pillars are delivered and which offer leads. "From Evidence to Action" is the first offer, under Policy and Access.
 
 **Still open**
-- "Rare Disease Academy" is a new name. Check it is free to use before it appears publicly.
+- "Rare Disease Academy" is parked as a public name (Kris, 1 January 2027). Use "education and training" until Kris reopens it; a name check comes first when she does.
 - The website shows six areas (Science, Policy, Access, Community, Genomics, Responsible AI) and three ways to learn. It has not been changed to the five pillars; Kris to decide whether it should be.
 
 ## Positioning update (Kris, 13 December 2026)

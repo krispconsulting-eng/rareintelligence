@@ -18,7 +18,7 @@ The single model. (Kris, 1 January 2027)
 | Pillar | What it is | How it earns | Say it as |
 |---|---|---|---|
 | Rare Disease Intelligence | Research analysis, therapeutic pipelines, specialist publications and briefings | Audience growth and premium briefings | Briefings and analysis |
-| Rare Disease Academy | Masterclasses, tailored training, workshops, professional development, organisational capacity building | Paid courses, commissioned training and workshops | Rare Disease Academy (name check pending) |
+| Rare Disease Academy | Masterclasses, tailored training, workshops, professional development, organisational capacity building | Paid courses, commissioned training and workshops | Education and training. The Academy name is parked: do not use it publicly (Kris, 1 January 2027) |
 | AI and Digital Capability | AI literacy, practical workflows, responsible AI governance, research tools, digital transformation | Paid training and implementation support | AI and digital capability |
 | Policy and Access | Regulatory analysis, HTA education, international policy analysis, treatment access | Educational programmes and commissioned analysis | Policy and access |
 | Patient and Community Capability | Patient organisation development, research partnerships, engagement strategy, governance, advocacy capability | Commissioned programmes | Patient and community capability |
