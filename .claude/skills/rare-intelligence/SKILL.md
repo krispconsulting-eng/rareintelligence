@@ -38,18 +38,19 @@ Authoritative, independent, clear, specific, calm, grounded, practical, forward-
 
 ### What Rare Intelligence offers
 
-Four pillars. Use the public names in copy.
+Five pillars (decided by Kris, 1 January 2027). This is the single model.
 
-| Public name | What it is |
-|---|---|
-| Briefings and analysis | Research briefings, therapeutic pipeline updates, regulatory developments, landscape analysis |
-| Education | Masterclasses, short courses, webinars, professional development programmes |
-| Capability | Tailored programmes for patient organisations, research teams, industry and emerging leaders |
-| Advisory, through Kris Pierce Consulting | Bespoke landscape analysis, engagement strategy, organisational development, research implementation. A Kris Pierce Consulting service: refer to it, never write it in the Rare Intelligence voice as a Rare Intelligence product |
+| Pillar | What it is | Say it as |
+|---|---|---|
+| Rare Disease Intelligence | Research analysis, therapeutic pipelines, specialist publications and briefings | Briefings and analysis |
+| Rare Disease Academy | Masterclasses, tailored training, workshops, professional development, organisational capacity building | Education and training. The Academy name is parked: do not use it publicly |
+| AI and Digital Capability | AI literacy, practical workflows, responsible AI governance, research tools, digital transformation for rare disease organisations | AI and digital capability |
+| Policy and Access | Regulatory analysis, HTA education, international policy analysis, treatment access | Policy and access |
+| Patient and Community Capability | Patient organisation development, research partnerships, engagement strategy, governance, advocacy capability | Patient and community capability |
 
-Internally the first pillar is called "Intelligence"; in public copy call it briefings and analysis.
+The first pillar keeps "Intelligence" as a title only; describe the work as briefings and analysis. Bespoke advisory and strategic consulting belong to Kris Pierce Consulting: refer to them, never write them in the Rare Intelligence voice as a Rare Intelligence product.
 
-Subject areas the work covers: science and therapeutic pipelines; policy and access (regulation, HTA, treatment access); AI and digital capability; patient and community capability. How products and subject areas are presented together is still being decided: see `brand/02-POSITIONING.md` and ask before naming a pillar structure publicly.
+The pillars are delivered through peer education, facilitated workshops and tailored team training. The website currently shows six areas and three ways to learn, not the five pillars: ask before restructuring public copy around the pillars.
 
 ### Hard rules
 
@@ -158,7 +159,7 @@ One hero statistic per view, in Instrument Serif, very large, Blue on light or W
 
 Approved figures:
 - More than 300 million people worldwide live with a rare disease. Nguengang Wakap et al., European Journal of Human Genetics, 2020.
-- On the website, pending Kris's check against the sources: 72% of rare diseases are genetic; 70% begin in childhood (same paper); 1 in 12 Australians, around two million people (National Strategic Action Plan for Rare Diseases, 2020).
+- On the website, Australian figures only: about two million Australians live with a rare disease (Department of Health); diagnosis figures from Molster et al., Orphanet Journal of Rare Diseases, 2016. Copy them from the live page, with their sources.
 
 Any other figure needs a source before use.
 
@@ -223,4 +224,4 @@ The newsletter is **Rare Signal**, from Rare Intelligence: "What's emerging in r
 
 ## Keeping this current
 
-The source of truth is the `brand/` folder of the rareintelligence repository. `references/voice.md` and `references/visual-system.md` are copies of `brand/03-BRAND-VOICE.md` and `brand/04-BRAND-SYSTEM.md`: when those change, copy them across again.
+Current decisions and open questions are in the `brain/` folder of the rareintelligence repository; read it first. The source of truth for detail is the `brand/` folder. `references/voice.md` and `references/visual-system.md` are copies of `brand/03-BRAND-VOICE.md` and `brand/04-BRAND-SYSTEM.md`: when those change, copy them across again.
