@@ -36,16 +36,15 @@ p { margin: 0 0 16px; }
 .muted { color: var(--ri-slate); }
 
 /* Buttons and links */
-.btn { display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 28px; border-radius: 999px; background: var(--ri-blue); color: var(--ri-white) !important; font: 600 15px var(--ri-font-sans); text-decoration: none; border: 0; cursor: pointer; transition: background var(--ri-dur-fast) var(--ri-ease-standard), transform var(--ri-dur-fast) var(--ri-ease-standard); }
+.btn { display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 28px; border-radius: 999px; background: var(--ri-blue); color: var(--ri-white) !important; font: 600 15px var(--ri-font-sans); text-decoration: none; border: 0; cursor: pointer; transition: background var(--ri-dur-fast) var(--ri-ease-standard), transform 160ms var(--ri-ease-out); }
 .btn:hover { background: var(--ri-blue-deep); }
-.btn:active { transform: translateY(1px); }
+.btn:active { transform: scale(0.97); }
 .btn-sky { background: var(--ri-sky); color: var(--ri-ink) !important; }
 .btn-sky:hover { background: var(--ri-white); }
 .btn-ink { background: var(--ri-ink); }
 .btn-ink:hover { background: var(--ri-ink-2); }
 .link-arrow { color: var(--ri-white); font-weight: 600; font-size: 15px; text-decoration: none; display: inline-flex; gap: 10px; align-items: center; }
 .link-arrow span, .tile-cta span { display: inline-block; transition: transform var(--ri-dur-fast) var(--ri-ease-standard); }
-.link-arrow:hover span, .tile:hover .tile-cta span { transform: translateX(6px); }
 
 /* Header: transparent over the hero, white once scrolled */
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--ri-white); transition: background 300ms var(--ri-ease-standard); }
@@ -151,8 +150,9 @@ section { padding: 144px 0; }
 .car-label { display: block; font: 500 12px/1 var(--ri-font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ri-blue); margin-bottom: 10px; }
 .car-text { display: block; font: 400 var(--pt)/1.2 var(--ri-font-serif); }
 .car-controls { display: flex; gap: 10px; margin-top: 32px; }
-.car-btn { width: 44px; height: 44px; border: 0; border-radius: var(--ri-radius-sm); background: var(--ri-paper); color: var(--ri-ink); font: 600 15px var(--ri-font-sans); cursor: pointer; transition: background var(--ri-dur-fast) var(--ri-ease-standard); }
+.car-btn { width: 44px; height: 44px; border: 0; border-radius: var(--ri-radius-sm); background: var(--ri-paper); color: var(--ri-ink); font: 600 15px var(--ri-font-sans); cursor: pointer; transition: background var(--ri-dur-fast) var(--ri-ease-standard), transform 160ms var(--ri-ease-out); }
 .car-btn:hover { background: var(--ri-stone); }
+.car-btn:active { transform: scale(0.97); }
 @media (max-width: 1100px) {
   .carousel { --cw: 340px; --ch: 460px; --s1: .7; --s2: .7; --x1: 322px; --x2: 600px; --x3: 600px; --w0: 76px; --pt: 22px; }
   .car-card[data-pos="-2"], .car-card[data-pos="2"] { opacity: 0; pointer-events: none; }
@@ -176,12 +176,18 @@ section { padding: 144px 0; }
 .section-head { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: end; margin-bottom: 64px; }
 .section-head .lead { margin: 0; }
 .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.tile { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; min-height: 600px; padding: 24px; border-radius: var(--ri-radius); text-decoration: none; color: var(--ri-ink); transition: transform 500ms var(--ri-ease-out), background 300ms var(--ri-ease-standard); }
-.tile:hover { transform: translateY(-8px); }
+.tile { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; min-height: 600px; padding: 24px; border-radius: var(--ri-radius); text-decoration: none; color: var(--ri-ink); transition: transform 250ms var(--ri-ease-out), background 200ms var(--ri-ease-standard); }
+.tile:active { transform: scale(0.97); transition-duration: 160ms; }
 .tile > * { position: relative; }
 .tile-num { align-self: flex-start; font: 500 13px/1 var(--ri-font-mono); letter-spacing: .14em; padding: 16px 16px 0; }
-.tile-word { position: absolute !important; left: 32px; top: 64px; font: italic 400 clamp(120px, 11.5vw, 190px)/.9 var(--ri-font-serif); letter-spacing: -0.04em; white-space: nowrap; transition: transform 700ms var(--ri-ease-out); }
-.tile:hover .tile-word { transform: translateX(12px); }
+.tile-word { position: absolute !important; left: 32px; top: 64px; font: italic 400 clamp(120px, 11.5vw, 190px)/.9 var(--ri-font-serif); letter-spacing: -0.04em; white-space: nowrap; transition: transform 300ms var(--ri-ease-out); }
+/* Hover movement only where hover is real: touch fires a false hover on tap */
+@media (hover: hover) and (pointer: fine) {
+  .tile:hover { transform: translateY(-8px); }
+  .tile:active { transform: translateY(-8px) scale(0.97); }
+  .tile:hover .tile-word { transform: translateX(12px); }
+  .link-arrow:hover span, .tile:hover .tile-cta span { transform: translateX(6px); }
+}
 .tile-body { display: block; padding: 32px 28px 28px; background: var(--ri-white); border-radius: var(--ri-radius-sm); }
 .tile-title { display: block; font: 400 44px/1 var(--ri-font-serif); letter-spacing: -0.02em; margin-bottom: 16px; }
 .tile-text { display: block; font-size: 16px; line-height: 1.6; color: var(--ri-slate); margin-bottom: 24px; }
@@ -259,8 +265,15 @@ section { padding: 144px 0; }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-  .reveal, .rl .w { opacity: 1; transform: none; }
+  /* Stop the decorative loops (hero glow, marquee) */
+  *, *::before, *::after { animation: none !important; }
+  /* Drop movement, keep the colour feedback on hover and press */
+  .btn, .car-btn, .tile, .tile-word, .link-arrow span, .tile-cta span, .car-card, .car-panel, .fig-bar span {
+    transition: background-color 200ms ease, color 200ms ease, opacity 200ms ease !important;
+  }
+  .btn:active, .car-btn:active, .tile:hover, .tile:active, .tile:hover .tile-word,
+  .link-arrow:hover span, .tile:hover .tile-cta span { transform: none !important; }
+  .reveal, .rl .w { opacity: 1; transform: none; transition: none; }
   .fig.reveal:not(.in) .fig-bar span { transform: none; }
 }
 
