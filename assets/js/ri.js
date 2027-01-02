@@ -80,18 +80,40 @@
     }
   }
 
-  // Hero figures: each one fades into the next every 8 s while the ring sweeps to its share.
+  // Hero figures: each one fades into the next every 8 s while that many people in a crowd of 100 light up, left to right.
   // Pausable; with reduced motion the button steps through by hand.
   var rolls = document.getElementById('rolls');
   if (rolls) {
     var figs = Array.prototype.slice.call(rolls.querySelectorAll('.roll')), at = 0, held = false, over = false, seen = true;
     var rb = document.getElementById('roll-pause');
-    var arc = document.getElementById('roll-arc');
-    var sweep = function () { arc.style.strokeDashoffset = 100 - figs[at].getAttribute('data-share'); };
+    // Five plain silhouettes on a 20 x 40 cell, mixed through a 20 x 5 crowd. Columns fill first, so the lit block reads as a share.
+    var FOLK = [
+      '<circle cx="10" cy="6" r="4"/><rect x="4.5" y="11.5" width="11" height="14" rx="4"/><rect x="6" y="20" width="3.5" height="18" rx="1.7"/><rect x="10.5" y="20" width="3.5" height="18" rx="1.7"/>',
+      '<circle cx="10" cy="6" r="4"/><path d="M10 11.5c-3.4 0-4.5 1.8-5 4.6L3 28.4c-.1.7.3 1.1 1 1.1h12c.7 0 1.1-.4 1-1.100L15 16.100c-.5-2.8-1.6-4.6-5-4.600z"/><rect x="6.3" y="27" width="2.8" height="11" rx="1.4"/><rect x="10.9" y="27" width="2.8" height="11" rx="1.4"/>',
+      '<circle cx="10" cy="17" r="3.7"/><rect x="5.5" y="21.8" width="9" height="10" rx="3.5"/><rect x="6.5" y="28" width="3" height="10" rx="1.5"/><rect x="10.5" y="28" width="3" height="10" rx="1.5"/>',
+      '<circle cx="10" cy="10" r="3.9"/><rect x="4.7" y="15.2" width="10.6" height="12" rx="4"/><rect x="6.1" y="22" width="3.4" height="16" rx="1.7"/><rect x="10.5" y="22" width="3.4" height="16" rx="1.7"/>',
+      '<circle cx="8" cy="11" r="3.8"/><rect x="4.8" y="16" width="7" height="12" rx="3.2"/><rect x="6" y="24.5" width="10" height="3.4" rx="1.7"/><rect x="13.4" y="24.5" width="2.6" height="12" rx="1.3"/><circle cx="7.5" cy="31.5" r="5.6" fill="none" stroke="currentColor" stroke-width="1.8"/>'
+    ];
+    var TINT = [1,2,3,2,1,3,3,1,2,1,3], MIX = [0,1,3,0,2,1,0,3,1,4,0,3,1,2,0,1,3], crowd = document.getElementById('crowd'), html = '';
+    for (var j = 0; j < 100; j++) {
+      var col = Math.floor(j / 5), row = j % 5;
+      html += '<g transform="translate(' + col * 20 + ' ' + row * 40 + ')"><g class="p t' + TINT[(j * 3 + col * 2) % 11] + '" style="--col:' + col + '">' + FOLK[MIX[(j * 5 + col) % MIX.length]] + '</g></g>';
+    }
+    crowd.innerHTML = html;
+    var folk = Array.prototype.slice.call(crowd.querySelectorAll('.p'));
+    var light = function () {
+      var n = +figs[at].getAttribute('data-share');
+      folk.forEach(function (p, j) {
+        p.classList.toggle('lit', j < n);
+        // A small hop as the colour reaches each person
+        if (!reduce && j < n && p.animate) p.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(-5px)' }, { transform: 'translateY(0)' }], { duration: 520, delay: Math.floor(j / 5) * 45, easing: 'ease-in-out' });
+      });
+    };
     var icon = function (d) { rb.querySelector('path').setAttribute('d', d); };
     var PAUSE = 'M2 1h3v10H2zM7 1h3v10H7z', PLAY = 'M2 1l9 5-9 5z', NEXT = 'M0 5h8L5 2l1-1 5 5-5 5-1-1 3-3H0z';
-    var show = function (k) { figs[at].classList.remove('on'); at = k % figs.length; figs[at].classList.add('on'); rolls.setAttribute('data-tone', at); sweep(); };
+    var show = function (k) { figs[at].classList.remove('on'); at = k % figs.length; figs[at].classList.add('on'); rolls.setAttribute('data-tone', at); light(); };
     rb.hidden = false;
+    setTimeout(light, reduce ? 0 : 500);
     if (reduce) {
       rb.setAttribute('aria-label', 'Next figure'); icon(NEXT);
       rb.addEventListener('click', function () { show(at + 1); });
